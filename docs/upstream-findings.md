@@ -1,0 +1,110 @@
+# Upstream findings
+
+Issues discovered in Microsoft Presidio while building the port, at commit `760d6c8`.
+Recorded here because each one constrains the port; the first two are also worth
+reporting upstream.
+
+---
+
+## 1. Presidio uses the `regex` module, not stdlib `re`
+
+Not a bug, but the single most consequential fact for this port, and easy to miss —
+both `pattern.py:4` and `pattern_recognizer.py:6` do:
+
+```python
+import regex as re
+```
+
+The [`regex`](https://pypi.org/project/regex/) PyPI module is deliberately more
+permissive and more featureful than the standard library. Differences that matter here:
+
+| | stdlib `re` | `regex` module |
+| --- | --- | --- |
+| Global inline flags mid-pattern (`\b(?i)...`) | `error` since 3.11 | accepted |
+| `finditer(timeout=...)` | not supported | supported (Presidio relies on this) |
+| Unicode `\w` / `\b` | unicode by default | unicode by default, V0/V1 modes |
+| Atomic groups, possessive quantifiers, `\p{...}`, variable-length lookbehind | unsupported | supported |
+
+**Consequence for the port:** the JavaScript translation layer must target `regex`
+semantics. JS `RegExp` is stricter than both — it rejects things `regex` silently
+accepts (see §2, §3) — so translation cannot be a pass-through, and a pattern
+compiling in JS is *not* evidence it behaves as Presidio does.
+
+---
+
+## 2. `UsDriverLicenseRecognizer` — missing `[` makes one alternation branch dead
+
+`predefined_recognizers/country_specific/us/us_driver_license_recognizer.py:32`, in the
+"Driver License - Alphanumeric (weak)" pattern:
+
+```
+...|X[0-9]{8}|A-Z]{2}[0-9]{2,5}|[A-Z]{2}[0-9]{3,7}|...
+                ^ missing opening bracket
+```
+
+`A-Z]{2}` is almost certainly meant to be `[A-Z]{2}`. As written, `regex` parses it as
+the literal characters `A`, `-`, `Z`, then `]` repeated twice — so the branch matches the
+string `"A-Z]]12"` and **not** `"AB12"`:
+
+```python
+>>> regex.search(r'A-Z]{2}[0-9]{2,5}', 'A-Z]]12')   # <re.Match ...>
+>>> regex.search(r'A-Z]{2}[0-9]{2,5}', 'AB12')      # None
+```
+
+The branch is dead code, silently reducing US driver-license recall. Python accepts it
+without warning; JavaScript surfaces it as `Lone quantifier brackets` under the `u` flag,
+which is how it was found.
+
+**Port decision:** reproduce Presidio's behaviour exactly (literal `A-Z]]`), so the corpus
+stays green. Do not silently "fix" it — that would be a behavioural divergence hidden
+inside a port. Revisit if upstream accepts a fix.
+
+---
+
+## 3. `ItDriverLicenseRecognizer` — inline flag mid-pattern
+
+`predefined_recognizers/country_specific/italy/it_driver_license_recognizer.py`:
+
+```
+\b(?i)(([A-Z]{2}\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\b
+```
+
+The `(?i)` sits after `\b` rather than at position 0. Under stdlib `re` on Python 3.11+
+this raises:
+
+```
+re.error: global flags not at the start of the expression at position 2
+```
+
+It works only because Presidio uses the `regex` module (§1). This is fragile — it is a
+latent failure if the import ever changes — and inconsistent with the other 11 patterns
+carrying inline flags, all of which put them at position 0.
+
+**Port decision:** the translation layer hoists global inline flags from any position to
+JS flags. Behaviour is preserved; the fragility is not inherited.
+
+---
+
+## 4. Regex compatibility surface (measured)
+
+Across the 170 unique patterns in the corpus:
+
+| | |
+| --- | --- |
+| Compile unchanged as JS `RegExp` with `imsu` | 156 |
+| Need inline-flag hoisting | 12 |
+| Rejected by the `u` flag | 2 |
+
+The two `u`-flag rejections are §2 (`A-Z]{2}`, lone bracket) and a `deny_list` pattern
+containing `A\ B` — an escaped space, which is an illegal identity escape in unicode mode
+but fine without it.
+
+Absent entirely, which is better than expected: no `(?P<name>)` named groups, no `(?P=name)`
+backreferences, no `\A` / `\Z` anchors, no atomic groups, no conditionals, no `\p{...}`
+properties.
+
+**Open risk — not yet measured:** `\w`, `\b`, and `\d` are Unicode-aware in the `regex`
+module but ASCII-only in JavaScript without the `u` flag. Since dropping `u` is what makes
+§2's malformed pattern parse, the two requirements conflict. This will show up as corpus
+failures on non-ASCII recognizers (German, Italian, Spanish, Portuguese, Thai, Korean) and
+must be resolved per-pattern rather than globally.

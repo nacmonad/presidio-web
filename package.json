@@ -1,0 +1,9 @@
+{
+  "name": "presidio-wasm-monorepo",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "pnpm -r build",
+    "conformance": "pnpm --filter presidio-wasm conformance"
+  }
+}

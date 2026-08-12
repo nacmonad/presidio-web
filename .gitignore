@@ -11,3 +11,6 @@ dist/
 
 # os
 .DS_Store
+
+# generated intermediate (regenerate with `make regex-spans`)
+fixtures/regex-spans.json

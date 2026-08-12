@@ -1,0 +1,22 @@
+{
+  "name": "presidio-wasm",
+  "version": "0.0.0",
+  "description": "Browser-native PII detection: a TypeScript port of Microsoft Presidio's analyzer",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test dist/**/*.test.js",
+    "conformance": "node dist/conformance/run.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.10.0"
+  }
+}

@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -28,3 +28,12 @@ normalize:
 
 clean:
 	rm -rf $(VENV) $(dir $(RAW))
+
+## Dump per-pattern Python match spans for the regex differential test.
+regex-spans:
+	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.dump_spans
+
+## Validate the JS regex translation against Python, pattern by pattern.
+regex-diff: regex-spans
+	@pnpm --filter presidio-wasm build >/dev/null
+	@node packages/presidio-wasm/dist/conformance/regex-diff.js
