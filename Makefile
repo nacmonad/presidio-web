@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -42,3 +42,7 @@ regex-diff: regex-spans
 validation-diff:
 	@pnpm --filter presidio-wasm build >/dev/null
 	@node packages/presidio-wasm/dist/conformance/validation-diff.js
+
+## Regenerate the IBAN country pattern table from the pinned submodule.
+gen-iban:
+	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.gen_iban_patterns

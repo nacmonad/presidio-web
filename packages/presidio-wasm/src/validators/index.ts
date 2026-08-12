@@ -12,6 +12,7 @@
 
 import { luhn, allSameDigit } from '../checksums.js';
 import { sanitizeValue, type ValidationResult } from '../types.js';
+import { validateIban } from '../recognizers/iban.js';
 
 export type Validator = (text: string, config: Record<string, unknown>) => ValidationResult;
 
@@ -26,6 +27,10 @@ const onlyDigits = (text: string): string => text.replace(/\D/g, '');
 export const NO_OPINION: Validator = () => null;
 
 export const validators: Record<string, RecognizerValidators> = {
+  IbanRecognizer: {
+    validate: validateIban,
+  },
+
   CreditCardRecognizer: {
     validate: (text, config) => {
       const pairs = (config.replacement_pairs as [string, string][]) ?? [
