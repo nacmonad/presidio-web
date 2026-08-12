@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -46,3 +46,7 @@ validation-diff:
 ## Regenerate the IBAN country pattern table from the pinned submodule.
 gen-iban:
 	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.gen_iban_patterns
+
+## Regenerate India RTO district tables.
+gen-in-vehicle:
+	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.gen_in_vehicle

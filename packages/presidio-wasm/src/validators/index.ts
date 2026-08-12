@@ -13,6 +13,16 @@
 import { luhn, allSameDigit } from '../checksums.js';
 import { sanitizeValue, type ValidationResult } from '../types.js';
 import { validateIban } from '../recognizers/iban.js';
+import * as au from './au.js';
+import * as de from './de.js';
+import * as eu from './eu.js';
+import * as misc from './misc.js';
+import * as tuu from './tr-uk-us.js';
+import * as za from './za.js';
+import * as asia from './asia.js';
+import { validateCrypto } from './crypto.js';
+import { validateInVehicleRegistration } from './in-vehicle.js';
+import { verhoeff, isPalindrome } from '../checksums.js';
 
 export type Validator = (text: string, config: Record<string, unknown>) => ValidationResult;
 
@@ -27,8 +37,84 @@ const onlyDigits = (text: string): string => text.replace(/\D/g, '');
 export const NO_OPINION: Validator = () => null;
 
 export const validators: Record<string, RecognizerValidators> = {
-  IbanRecognizer: {
-    validate: validateIban,
+  IbanRecognizer: { validate: validateIban },
+
+  AbaRoutingRecognizer: {
+    validate: (text, config) => {
+      const pairs = (config.replacement_pairs as [string, string][]) ?? [['-', '']];
+      const v = sanitizeValue(text, pairs);
+      const weights = [3, 7, 1, 3, 7, 1, 3, 7, 1];
+      let total = 0;
+      for (let i = 0; i < 9; i++) total += Number(v[i]) * weights[i];
+      return total % 10 === 0;
+    },
+  },
+
+  AuAbnRecognizer: { validate: au.validateAuAbn },
+  AuAcnRecognizer: { validate: au.validateAuAcn },
+  AuMedicareRecognizer: { validate: au.validateAuMedicare },
+  AuTfnRecognizer: { validate: au.validateAuTfn },
+
+  DeBsnrRecognizer: { validate: de.validateDeBsnr },
+  DeHealthInsuranceRecognizer: { validate: de.validateDeHealthInsurance },
+  DeIdCardRecognizer: { validate: de.validateDeIdCard },
+  DeLanrRecognizer: { validate: de.validateDeLanr },
+  DePassportRecognizer: { validate: de.validateDePassport },
+  DeSocialSecurityRecognizer: { validate: de.validateDeSocialSecurity },
+  DeTaxIdRecognizer: { validate: de.validateDeTaxId },
+  DeVatIdRecognizer: { validate: de.validateDeVatId },
+
+  EsNieRecognizer: { validate: eu.validateEsNie },
+  EsNifRecognizer: { validate: eu.validateEsNif },
+  FiPersonalIdentityCodeRecognizer: { validate: eu.validateFiPersonalIdentityCode },
+  ItFiscalCodeRecognizer: { validate: eu.validateItFiscalCode },
+  ItVatCodeRecognizer: { validate: eu.validateItVatCode },
+  NhsRecognizer: { validate: eu.validateNhs },
+
+  PhTinRecognizer: { invalidate: (t, c) => !misc.isValidPhTin(t, c) },
+  PlPeselRecognizer: { validate: misc.validatePlPesel },
+  SePersonnummerRecognizer: { validate: misc.validateSePersonnummer },
+  SeOrganisationsnummerRecognizer: { validate: misc.validateSeOrganisationsnummer },
+  ThTninRecognizer: { validate: misc.validateThTnin },
+
+  TrNationalIdRecognizer: { validate: tuu.validateTrNationalId },
+  TrLicensePlateRecognizer: { validate: tuu.validateTrLicensePlate },
+  UkDrivingLicenceRecognizer: { validate: tuu.validateUkDrivingLicence },
+  UkVehicleRegistrationRecognizer: { validate: tuu.validateUkVehicleRegistration },
+  UsNpiRecognizer: { validate: tuu.validateUsNpi, invalidate: tuu.invalidateUsNpi },
+  MedicalLicenseRecognizer: { validate: tuu.validateMedicalLicense },
+
+  ZaIdNumberRecognizer: { validate: za.validateZaIdNumber },
+  ZaTrafficRegisterNumberRecognizer: { validate: za.validateZaTrafficRegisterNumber },
+  ZaLicensePlateRecognizer: { validate: za.validateZaLicensePlate },
+  ZaDriverLicenseRecognizer: { validate: za.validateZaDriverLicense },
+  ZaPassportRecognizer: { validate: za.validateZaPassport },
+  ZaIncomeTaxNumberRecognizer: { validate: za.validateZaIncomeTaxNumber },
+  ZaVatNumberRecognizer: { validate: za.validateZaVatNumber },
+  ZaCompanyRegistrationRecognizer: { validate: asia.validateZaCompanyRegistration },
+
+  InGstinRecognizer: { validate: asia.validateInGstin },
+  KrBrnRecognizer: { validate: asia.validateKrBrn },
+  KrRrnRecognizer: { validate: asia.validateKrRrn },
+  KrFrnRecognizer: { validate: asia.validateKrFrn },
+  KrDriverLicenseRecognizer: { validate: asia.validateKrDriverLicense },
+  SgUenRecognizer: { validate: asia.validateSgUen },
+
+  CryptoRecognizer: { validate: (t) => validateCrypto(t) },
+  InVehicleRegistrationRecognizer: { validate: validateInVehicleRegistration },
+
+  NgNinRecognizer: {
+    validate: (text) => text.length === 11 && /^\d+$/.test(text) && verhoeff(text),
+  },
+
+  InAadhaarRecognizer: {
+    validate: (text, config) => {
+      const pairs = (config.replacement_pairs as [string, string][]) ?? [['-', ''], [' ', ''], [':', '']];
+      const v = sanitizeValue(text, pairs);
+      return (
+        v.length === 12 && /^\d+$/.test(v) && Number(v[0]) >= 2 && verhoeff(v) && !isPalindrome(v)
+      );
+    },
   },
 
   CreditCardRecognizer: {

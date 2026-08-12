@@ -72,3 +72,86 @@ export function weightedSum(digits: number[], weights: number[]): number {
 export function allSameDigit(value: string): boolean {
   return value.length > 0 && [...value].every((ch) => ch === value[0]);
 }
+
+/**
+ * ISO 7064 MOD 11,10. Used by German tax IDs (Steuer-IdNr) and VAT IDs.
+ *
+ * Returns the expected check digit for the given digit string.
+ */
+export function iso7064Mod11_10(digits: string): number {
+  let product = 10;
+  for (const ch of digits) {
+    let total = (Number(ch) + product) % 10;
+    if (total === 0) total = 10;
+    product = (total * 2) % 11;
+  }
+  const check = 11 - product;
+  return check === 10 ? 0 : check;
+}
+
+/**
+ * ICAO Doc 9303 check digit: weights 7,3,1 repeating, letters A-Z mapped to 10-35.
+ * Used by German ID cards and passports.
+ *
+ * Returns null when a character is neither a digit nor A-Z.
+ */
+export function icao9303CheckDigit(body: string): number | null {
+  const weights = [7, 3, 1];
+  let total = 0;
+  for (let i = 0; i < body.length; i++) {
+    const ch = body[i];
+    let value: number;
+    if (ch >= '0' && ch <= '9') value = ch.charCodeAt(0) - 48;
+    else if (ch >= 'A' && ch <= 'Z') value = ch.charCodeAt(0) - 65 + 10;
+    else return null;
+    total += value * weights[i % 3];
+  }
+  return total % 10;
+}
+
+/** Sum a number's decimal digits, e.g. 14 -> 5. Used by Luhn-like doubling steps. */
+export function digitSum(n: number): number {
+  return n >= 10 ? Math.floor(n / 10) + (n % 10) : n;
+}
+
+// Verhoeff algorithm tables (dihedral group D5). Used by India's Aadhaar and
+// Nigeria's NIN.
+const VERHOEFF_D = [
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  [1, 2, 3, 4, 0, 6, 7, 8, 9, 5],
+  [2, 3, 4, 0, 1, 7, 8, 9, 5, 6],
+  [3, 4, 0, 1, 2, 8, 9, 5, 6, 7],
+  [4, 0, 1, 2, 3, 9, 5, 6, 7, 8],
+  [5, 9, 8, 7, 6, 0, 4, 3, 2, 1],
+  [6, 5, 9, 8, 7, 1, 0, 4, 3, 2],
+  [7, 6, 5, 9, 8, 2, 1, 0, 4, 3],
+  [8, 7, 6, 5, 9, 3, 2, 1, 0, 4],
+  [9, 8, 7, 6, 5, 4, 3, 2, 1, 0],
+];
+const VERHOEFF_P = [
+  [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  [1, 5, 7, 6, 2, 8, 3, 0, 9, 4],
+  [5, 8, 0, 3, 7, 9, 6, 1, 4, 2],
+  [8, 9, 1, 6, 0, 4, 3, 5, 2, 7],
+  [9, 4, 5, 3, 1, 2, 6, 8, 7, 0],
+  [4, 2, 8, 6, 5, 7, 3, 9, 0, 1],
+  [2, 7, 9, 3, 8, 0, 6, 4, 1, 5],
+  [7, 0, 4, 6, 9, 1, 3, 2, 5, 8],
+];
+
+/** Verhoeff check: true when the number (including its check digit) is valid. */
+export function verhoeff(value: string): boolean {
+  let c = 0;
+  const reversed = [...value].reverse();
+  for (let i = 0; i < reversed.length; i++) {
+    const digit = reversed[i].charCodeAt(0) - 48;
+    if (digit < 0 || digit > 9) return false;
+    c = VERHOEFF_D[c][VERHOEFF_P[i % 8][digit]];
+  }
+  return c === 0;
+}
+
+/** True when the string reads the same forwards and backwards. */
+export function isPalindrome(value: string): boolean {
+  return value === [...value].reverse().join('');
+}

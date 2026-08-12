@@ -1,0 +1,81 @@
+# TODO
+
+Tracking file. Detail for the upstream items lives in [docs/upstream-findings.md](docs/upstream-findings.md).
+
+## Upstream PR candidates (microsoft/presidio)
+
+Found while porting; each is independently useful to upstream regardless of this project.
+
+- [ ] **`UsDriverLicenseRecognizer`: missing `[` makes an alternation branch dead.**
+      `us_driver_license_recognizer.py:32` has `|A-Z]{2}[0-9]{2,5}|` where `[A-Z]{2}` is
+      intended. As written it matches the literal `"A-Z]]12"` and never `"AB12"`, so the
+      branch silently reduces recall. Python accepts it without warning.
+      *Fix is one character. Should include a test asserting `AB12345` matches.*
+
+- [ ] **`ItDriverLicenseRecognizer`: inline flag not at position 0.**
+      Its pattern is `\b(?i)(...)`, which raises
+      `error: global flags not at the start of the expression` under stdlib `re` on
+      Python 3.11+. It works only because Presidio imports the `regex` module. Latent
+      failure if that import ever changes, and inconsistent with the other 11 patterns
+      carrying inline flags, all of which put them at position 0.
+      *Fix: move `(?i)` to the front, or drop it since `global_regex_flags` already
+      includes IGNORECASE.*
+
+- [ ] **`IbanRecognizer`: the tri-state `None` branch has no test coverage.**
+      All 420 IBAN cases extracted from the suite return `True` or `False`. The `None`
+      branch is reachable and meaningful — a checksum-valid but lowercase IBAN
+      (`al47212110090000000235698741`) returns `None`, because the per-country format
+      regex is compiled with `DOTALL|MULTILINE` and deliberately without `IGNORECASE`,
+      so its literal `(AL)` cannot match. Presidio therefore declines to rule either way.
+      *This is the branch most likely to be broken by a refactor without any test
+      failing, and collapsing it to `False` would delete valid IBANs rather than
+      mis-score them.*
+      *Fix: add parametrized cases for lowercase and mixed-case checksum-valid IBANs.
+      Ours are in `packages/presidio-wasm/src/recognizers/iban.test.ts`.*
+
+Not upstream-worthy, recorded for context: Presidio imports `regex` rather than stdlib
+`re` (`pattern.py:4`, `pattern_recognizer.py:6`). Deliberate — it needs
+`finditer(timeout=)` — but undocumented and consequential for anyone reimplementing.
+
+## Decisions needed
+
+- [ ] **`EmailRecognizer` — bundle a Public Suffix List, or approximate?**
+      Its `validate_result` is `tldextract.extract(text).fqdn != ""`, and `tldextract`
+      resolves against the real [Public Suffix List](https://publicsuffix.org/). A
+      faithful port therefore needs the PSL, which is ~250 KB — material for a library
+      whose whole premise is running in the browser.
+      Deliberately left unimplemented rather than faked. All 4 corpus cases return
+      `True`, and they would pass a naive "contains a dot and a plausible TLD" check —
+      but that check would agree with the corpus while disagreeing with `tldextract` on
+      real input, which is the worst outcome: a green conformance run hiding a
+      behavioural difference. The corpus cannot distinguish the two, so the decision has
+      to be made on the merits, not on a test result.
+      Options: (a) bundle the PSL, (b) bundle a trimmed ICANN-only PSL, (c) make it an
+      injectable dependency so callers choose, (d) document the divergence and ship the
+      approximation.
+
+- [ ] **`ZaIdNumberRecognizer` is time-dependent.** It resolves the birth-date century
+      with `date.today().year % 100` and rejects future dates, so its answers change as
+      the clock advances. The captured corpus for it has a shelf life; the same applies
+      to `SgUenRecognizer` format B and `ZaCompanyRegistrationRecognizer`, which compare
+      against the current year. Consider injecting a clock so the corpus can be pinned
+      to its capture date.
+
+## Port
+
+- [x] Stage 2: 48 of 49 recognizers ported, 1,007 cases, zero mismatches.
+      Only `EmailRecognizer` outstanding, pending the PSL decision above.
+- [ ] Stage 3: `Pattern` / `PatternRecognizer` / registry, wiring stages 1–3 together.
+- [ ] Stage 4: browser lemmatizer + `LemmaContextAwareEnhancer`. Main technical risk;
+      target data is in `fixtures/context.json`.
+- [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
+- [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
+      it is currently the only pattern falling back to ASCII-only character classes.
+
+## Corpus
+
+- [ ] 23 quarantined cases. Most are upstream tests that monkeypatch internals and are
+      correctly excluded, but `test_analyzer_engine.py`'s 5 entries use mocked NLP
+      engines whose config is not fingerprintable — revisit when stage 5 lands.
+- [ ] Branch-coverage audit for the rest of stage 2, as done for IBAN: the corpus proves
+      agreement only on paths Presidio's own tests exercise.
