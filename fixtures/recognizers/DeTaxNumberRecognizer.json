@@ -1,0 +1,351 @@
+{
+  "case_count": 14,
+  "recognizer": "DeTaxNumberRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 14,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [],
+          "text": "0081508150001"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(0[1-9]|1[0-6])\\d{11}\\b",
+                "pattern_name": "Steuernummer ELSTER (bundeseinheitlich, 13-stellig)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer ELSTER (bundeseinheitlich, 13-stellig)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "0181508150000"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [],
+          "text": "028150815012"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(0[1-9]|1[0-6])\\d{11}\\b",
+                "pattern_name": "Steuernummer ELSTER (bundeseinheitlich, 13-stellig)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer ELSTER (bundeseinheitlich, 13-stellig)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "0281508150123"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(0[1-9]|1[0-6])\\d{11}\\b",
+                "pattern_name": "Steuernummer ELSTER (bundeseinheitlich, 13-stellig)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer ELSTER (bundeseinheitlich, 13-stellig)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "0981508150999"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "(?<!\\w)\\d{2,3}/\\d{3,4}/\\d{4,5}(?!\\w)",
+                "pattern_name": "Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "12/345/6789"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "(?<!\\w)\\d{2,3}/\\d{3,4}/\\d{4,5}(?!\\w)",
+                "pattern_name": "Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "12/3456/7890"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "(?<!\\w)\\d{2,3}/\\d{3,4}/\\d{4,5}(?!\\w)",
+                "pattern_name": "Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "123/3456/7890"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "(?<!\\w)\\d{3}/\\d{3}/\\d{5}(?!\\w)",
+                "pattern_name": "Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)`",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "123/456/78901"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(0[1-9]|1[0-6])\\d{11}\\b",
+                "pattern_name": "Steuernummer ELSTER (bundeseinheitlich, 13-stellig)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer ELSTER (bundeseinheitlich, 13-stellig)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "1681508150001"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [],
+          "text": "1781508150001"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "(?<!\\w)\\d{3}/\\d{3}/\\d{5}(?!\\w)",
+                "pattern_name": "Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)`",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "987/654/32100"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "(?<!\\w)\\d{3}/\\d{3}/\\d{5}(?!\\w)",
+                "pattern_name": "Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)`",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 8
+            }
+          ],
+          "text": "St.-Nr. 123/456/78901 bitte angeben."
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "DE_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(0[1-9]|1[0-6])\\d{11}\\b",
+                "pattern_name": "Steuernummer ELSTER (bundeseinheitlich, 13-stellig)",
+                "recognizer": "DeTaxNumberRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxNumberRecognizer` using pattern `Steuernummer ELSTER (bundeseinheitlich, 13-stellig)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 14
+            }
+          ],
+          "text": "Steuernummer: 0981508150999 wurde vergeben."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Steuernummer ELSTER (bundeseinheitlich, 13-stellig)",
+            "regex": "\\b(0[1-9]|1[0-6])\\d{11}\\b",
+            "score": 0.5
+          },
+          {
+            "name": "Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)",
+            "regex": "(?<!\\w)\\d{3}/\\d{3}/\\d{5}(?!\\w)",
+            "score": 0.4
+          },
+          {
+            "name": "Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)",
+            "regex": "(?<!\\w)\\d{2,3}/\\d{3,4}/\\d{4,5}(?!\\w)",
+            "score": 0.2
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "3191dc5f38b2",
+      "context_words": [
+        "einkommensteuer",
+        "finanzamt",
+        "gewerbesteuer",
+        "körperschaftsteuer",
+        "st-nr",
+        "st.-nr",
+        "steuer nr",
+        "steuer-nr",
+        "steuerbescheid",
+        "steuernummer",
+        "steuerveranlagung",
+        "umsatzsteuer"
+      ],
+      "supported_entities": [
+        "DE_TAX_NUMBER"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

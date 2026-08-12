@@ -1,0 +1,183 @@
+{
+  "case_count": 7,
+  "recognizer": "AbaRoutingRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 7,
+      "cases": [
+        {
+          "entities_requested": [
+            "ABA_ROUTING_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "ABA_ROUTING_NUMBER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[0123678]\\d{3}-\\d{4}-\\d\\b",
+                "pattern_name": "ABA routing number",
+                "recognizer": "AbaRoutingRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AbaRoutingRecognizer` using pattern `ABA routing number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "0711-0130-7"
+        },
+        {
+          "entities_requested": [
+            "ABA_ROUTING_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ABA_ROUTING_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[0123678]\\d{8}\\b",
+                "pattern_name": "ABA routing number (weak)",
+                "recognizer": "AbaRoutingRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AbaRoutingRecognizer` using pattern `ABA routing number (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "121000358"
+        },
+        {
+          "entities_requested": [
+            "ABA_ROUTING_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ABA_ROUTING_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[0123678]\\d{8}\\b",
+                "pattern_name": "ABA routing number (weak)",
+                "recognizer": "AbaRoutingRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AbaRoutingRecognizer` using pattern `ABA routing number (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "121042882"
+        },
+        {
+          "entities_requested": [
+            "ABA_ROUTING_NUMBER"
+          ],
+          "results": [],
+          "text": "1234-0000-0"
+        },
+        {
+          "entities_requested": [
+            "ABA_ROUTING_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "ABA_ROUTING_NUMBER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[0123678]\\d{3}-\\d{4}-\\d\\b",
+                "pattern_name": "ABA routing number",
+                "recognizer": "AbaRoutingRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AbaRoutingRecognizer` using pattern `ABA routing number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3222-7162-7"
+        },
+        {
+          "entities_requested": [
+            "ABA_ROUTING_NUMBER"
+          ],
+          "results": [],
+          "text": "421042111"
+        },
+        {
+          "entities_requested": [
+            "ABA_ROUTING_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "ABA_ROUTING_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[0123678]\\d{8}\\b",
+                "pattern_name": "ABA routing number (weak)",
+                "recognizer": "AbaRoutingRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AbaRoutingRecognizer` using pattern `ABA routing number (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 19
+            }
+          ],
+          "text": "routing number is: 101205681"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "ABA routing number (weak)",
+            "regex": "\\b[0123678]\\d{8}\\b",
+            "score": 0.05
+          },
+          {
+            "name": "ABA routing number",
+            "regex": "\\b[0123678]\\d{3}-\\d{4}-\\d\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "64a58f279b46",
+      "context_words": [
+        "aba",
+        "abarouting",
+        "association",
+        "bankrouting",
+        "routing"
+      ],
+      "supported_entities": [
+        "ABA_ROUTING_NUMBER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

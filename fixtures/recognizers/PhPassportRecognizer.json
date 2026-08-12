@@ -1,0 +1,343 @@
+{
+  "case_count": 17,
+  "recognizer": "PhPassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 17,
+      "cases": [
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": "1234567A"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "AA0000000"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": "E1234567"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": "EB 1234567"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "EB1234567"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": "EB12345678"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 42,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 33
+            }
+          ],
+          "text": "My Philippine passport number is P1234567A."
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": "P1234567 A"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": "P12345678A"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "P1234567A"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            },
+            {
+              "end": 23,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 14
+            }
+          ],
+          "text": "P1234567A and EB1234567"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [],
+          "text": "P123456A"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 10
+            }
+          ],
+          "text": "Passport: EB1234567 is valid."
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "Z0000000Z"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "eb1234567"
+        },
+        {
+          "entities_requested": [
+            "PH_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PH_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+                "pattern_name": "PH Passport (weak: 1L7D1L or 2L7D)",
+                "recognizer": "PhPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhPassportRecognizer` using pattern `PH Passport (weak: 1L7D1L or 2L7D)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "p1234567a"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "PH Passport (weak: 1L7D1L or 2L7D)",
+            "regex": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "3e5aaaa3c5e7",
+      "context_words": [
+        "dfa",
+        "pasaporte",
+        "pasaporte number",
+        "passport",
+        "passport id",
+        "passport no",
+        "passport no.",
+        "passport number",
+        "passport#",
+        "philippine passport",
+        "philippines passport",
+        "travel document"
+      ],
+      "supported_entities": [
+        "PH_PASSPORT"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

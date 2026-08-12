@@ -1,0 +1,438 @@
+{
+  "case_count": 18,
+  "recognizer": "CreditCardRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 18,
+      "cases": [
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "122000000000003"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [],
+          "text": "1748503543012"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "30569309025904"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3528000700000000"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [],
+          "text": "36168002586008"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "371449635398431"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [],
+          "text": "4012-8888-8888-1882"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            },
+            {
+              "end": 36,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 17
+            },
+            {
+              "end": 56,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 37
+            }
+          ],
+          "text": "4012888888881881 4012-8888-8888-1881 4012 8888 8888 1881"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "4111111111111111"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "4484070000000000"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "4917300800000000"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "5019717010103742"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "5555555555554444"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "6011000400000000"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "6759649826438453"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [],
+          "text": "my credit card number is 36168002586008"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [],
+          "text": "my credit card number is 4012-8888-8888-1882"
+        },
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "CREDIT_CARD",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+                "pattern_name": "All Credit Cards (weak)",
+                "recognizer": "CreditCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 16
+            }
+          ],
+          "text": "my credit card: 122000000000003"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "All Credit Cards (weak)",
+            "regex": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "885727618a03",
+      "context_words": [
+        "amex",
+        "card",
+        "cc ",
+        "credit",
+        "diners",
+        "discover",
+        "instapayment",
+        "jcb",
+        "maestro",
+        "mastercard",
+        "visa"
+      ],
+      "supported_entities": [
+        "CREDIT_CARD"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

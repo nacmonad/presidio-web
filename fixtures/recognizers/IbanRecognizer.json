@@ -1,0 +1,5159 @@
+{
+  "case_count": 328,
+  "recognizer": "IbanRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 328,
+      "cases": [
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AB150120690000003111141"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AD12 0001 2030 2003 5910 0100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AD12 0001 2030 2003 5910 0101"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AD1200012030200359100100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AD12000A203020035910010"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AD12000A2030200359100100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AE07 0331 2345 6789 0123 456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AE07 0331 2345 6789 0123 457"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AE07 A331 2345 6789 0123 456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AE070331234567890123456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AL47 2121 1009 0000 0002 3569 8740"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AL47 2121 1009 0000 0002 3569 8741"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AL47 212A 1009 0000 0002 3569 874"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AL47 212A 1009 0000 0002 3569 8741"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AL47212110090000000235698741 ALL CAPS"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AM47212110090000000235698740"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AT61 1904 3002 3457 320"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AT61 1904 3002 3457 3201"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AT61 1904 3002 3457 3202"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AT61 1904 A002 3457 3201"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AT611904300234573201"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AZ21 NABZ 0000 0000 1370 1000 1944"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AZ21NABZ000000001370100019"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AZ21NABZ0000000013701000194"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AZ21NABZ00000000137010001944"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "AZ21NABZ00000000137010001945"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BA39 1290 0794 0102 8494"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BA39 1290 0794 0102 8495"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BA39 A290 0794 0102 8494"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BA39129007940102849"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BA391290079401028494"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BE6853900754703"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BE68539007547034"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BE71 0961 2345 6760"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BE71 0961 2345 6769"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BE71 A961 2345 6769"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BG80 BNBG 9661 1020 3456 78"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BG80 BNBG 9661 1020 3456 79"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BG80 BNBG 9661 A020 3456 78"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BG80BNBG9661102034567"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BG80BNBG96611020345678"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BH67 BMAG 0000 1299 1234 56"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BH67BMA100001299123456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BH67BMAG0000129912345"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BH67BMAG00001299123456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BH67BMAG00001299123457"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 36,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BR97 0036 0305 0000 1000 9795 493P 1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BR97 0036 0305 0000 1000 9795 493P 2"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BR97 0036 A305 0000 1000 9795 493P 1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BR9700360305000010009795493P"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BR9700360305000010009795493P1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BY13 NBRB 3600 9000 0000 2Z00 AB0"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BY13 NBRB 3600 9000 0000 2Z00 AB00"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BY13NBRB3600900000002Z00AB00"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BY13NBRB3600900000002Z00AB01"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "BY13NBRBA600900000002Z00AB00"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CH93 0076 2011 6238 5295 7"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CH93 0076 2011 6238 5295 8"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CH93 0076 2011 6238 5295 9"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CH93 A076 2011 6238 5295 7"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CH9300762011623852957"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CR05 0152 0200 1026 2840 6"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CR05 0152 0200 1026 2840 66"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CR05 0152 0200 1026 2840 67"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CR05 0152 0200 1026 2840 6A"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CR05015202001026284066"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CY17 0020 0128 0000 0012 0052 760"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CY17 0020 0128 0000 0012 0052 7600"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CY17 0020 0128 0000 0012 0052 7601"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CY17 0020 0128 0000 0012 0052 7601 failed"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CY17 0020 A128 0000 0012 0052 7600"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CY17002001280000001200527600"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CZ65 0800 0000 1920 0014 539"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CZ65 0800 0000 1920 0014 5390"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CZ65 0800 0000 1920 0014 5399"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "CZ65 0800 A000 1920 0014 5399"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CZ6508000000192000145399"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE89 3704 0044 0532 0130 00"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DE89 3704 0044 0532 0130 01"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DE89 A704 0044 0532 0130 00"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE89370400440532013000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DK50 0040 0440 1162 4"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DK50 0040 0440 1162 43"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DK50 0040 0440 1162 44"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DK50 0040 A440 1162 43"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DK5000400440116243"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DO28 BAGR 0000 0001 2124 5361 132"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DO28 BAGR 0000 0001 2124 5361 1324"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DO28 BAGR 0000 0001 2124 5361 1325"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "DO28 BAGR A000 0001 2124 5361 1324"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DO28BAGR00000001212453611324"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "Dalla's Pizza | 3843 Peartree Road, Bamblee, SD 20241 440-600-5124"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 58,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 24
+            }
+          ],
+          "text": "Dash as iban separator: AL47-2121-1009-0000-0002-3569-8741"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "EE38 2200 2210  014 5686"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "EE38 2200 2210 2014 5685"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "EE38 A200 2210 2014 5685"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "EE382200221020145685"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 36,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "EG38 0019 0005 0000 0000 2631 8000 2"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "EG380019000500000000263180002"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "EG380019000500000000263180003"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "EG38A019000500000000263180002"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "ES91 2100 0418 4502 0005 1332"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "ES91 2100 0418 4502 0005 1333"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "ES91 A100 0418 4502 0005 1332"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "ES9121000418450200051332"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "FI21 1234 5600 0007 85"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "FI21 1234 5600 0007 86"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "FI21 A234 5600 0007 85"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "FI2112345600000785"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "FO62 6460 0001 6316 34"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "FO62 6460 0001 6316 35"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "FO62 A460 0001 6316 34"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "FO6264600001631634"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "FR14 2004 1010 0505 0001 3M02 606"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "FR14 2004 1010 0505 0001 3M02 607"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "FR14 A004 1010 0505 0001 3M02 606"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "FR1420041010050500013M02606"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "G T82 TRAJ 0102 0000 0012 1002 9690"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GB29 1WBK 6016 1331 9268 19"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GB29 NWBK 6016 1331 9268 10"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GB29 NWBK 6016 1331 9268 19"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GB29NWBK60161331926819"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GE29 NB00 0000 0101 9049 17"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GE29 NB00 0000 0101 9049 18"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GE29 NBA0 0000 0101 9049 17"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GE29NB0000000101904917"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GI75 NWBK 0000 0000 7099 453"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GI75 NWBK 0000 0000 7099 454"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GI75 aWBK 0000 0000 7099 453"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GI75NWBK000000007099453"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GL89 6471 0001 0002 06"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GL89 6471 0001 0002 07"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GL89 A471 0001 0002 06"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GL8964710001000206"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GR16 0110 1250 0000 0001 2300 695"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GR16 0110 1250 0000 0001 2300 696"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GR16 A110 1250 0000 0001 2300 695"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GR1601101250000000012300695"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GT82 TRAJ 0102 0000 0012 1002 9690"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "GT82 TRAJ 0102 0000 0012 1002 9691"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GT82TRAJ01020000001210029690"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "HR12 001 0051 8630 0016 A"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "HR12 1001 0051 8630 0016 0"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "HR12 1001 0051 8630 0016 1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "HR121001005186300016"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "HR1210010051863000160"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "HU42 1177 3016 1111 1018 0000 0000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "HU42 1177 3016 1111 1018 0000 0001"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "HU42 A177 3016 1111 1018 0000 0000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "HU42117730161111101800000000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IE29 AIBK 9311 5212 3456 78"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IE29 AIBK 9311 5212 3456 79"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IE29 AIBK A311 5212 3456 78"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IE29AIBK93115212345678"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IL15 0120 6900 0000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IL15 0120 6900 0000 3111 0120 6900 0000 3111 141"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IL150120690000003111141"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IL62 0108 0000 0009 9999 990"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IL62 0108 0000 0009 9999 999"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IL62 A108 0000 0009 9999 999"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IL620108000000099999999"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IQ98 NBIQ 8501 2345 6789 012"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IQ98NBIQ850123456789012"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IQ98NBIQ850123456789013"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IS14 0159 2600 7654 5510 7303 30"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IS14 0159 2600 7654 5510 7303 39"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IS14 A159 2600 7654 5510 7303 39"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IS140159260076545510730339"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IT60 X054 2811 1010 0000 0123 456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IT60 X054 2811 1010 0000 0123 457"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "IT60 XW54 2811 1010 0000 0123 456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "IT60X0542811101000000123456"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 37,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "JO94 CBJO 0010 0000 0000 0131 0003 02"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "JO94 CBJO 0010 0000 0000 0131 0003 03"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "JO94 CBJO A010 0000 0000 0131 0003 02"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "JO94CBJO0010000000000131000302"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 37,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "KW81 CBKU 0000 0000 0000 1234 5601 01"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "KW81 CBKU 0000 0000 0000 1234 5601 02"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "KW81 aBKU 0000 0000 0000 1234 5601 01"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "KW81CBKU0000000000001234560101"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "KZ86 125K ZT50 0410 0100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "KZ86 125K ZT50 0410 0101"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "KZ86 A25K ZT50 0410 0100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "KZ86125KZT5004100100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LB62 0999 0000 0001 0019 0122 9114"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LB62 0999 0000 0001 0019 0122 9115"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LB62 A999 0000 0001 0019 0122 9114"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LB62099900000001001901229114"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 39,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LC55 HEMM 0001 0001 0012 0012 0002 3015"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LC55HEMM000100010012001200023015"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LC55HEMM000100010012001200023016"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LI21 0881 0000 2324 013A A"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LI21 0881 0000 2324 013A B"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LI21 A881 0000 2324 013A A"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LI21088100002324013AA"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LT12 1000 0111 0100 1000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LT12 1000 0111 0100 1001"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LT12 A000 0111 0100 1000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LT121000011101001000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LU28 0019 4006 4475 0000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LU28 0019 4006 4475 0001"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LU28 A019 4006 4475 0000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LU280019400644750000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LV80 BANK 0000 4351 9500 1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LV80 BANK 0000 4351 9500 2"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LV80 bANK 0000 4351 9500 1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LV80BANK0000435195001"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LY83 0020 4800 0020 1001 2036 1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LY83002048000020100120361"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "LY83002048000020100120362"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MC58 1122 2000 0101 2345 6789 030"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MC58 1122 2000 0101 2345 6789 031"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MC58 A122 2000 0101 2345 6789 030"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MC5811222000010123456789030"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MD24 AG00 0225 1000 1310 416"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MD24 AG00 0225 1000 1310 4168"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MD24 AG00 0225 1000 1310 4169"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MD24AG000225100013104168"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "ME25 5050 0001 2345 6789 51"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "ME25 5050 0001 2345 6789 52"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "ME25 A050 0001 2345 6789 51"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "ME25505000012345678951"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MK07 2501 2000 0058 984"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MK07 2501 2000 0058 985"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MK07 A501 2000 0058 984"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MK07250120000058984"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MR13 0002 0001 0100 0012 3456 753"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MR13 0002 0001 0100 0012 3456 754"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MR13 A002 0001 0100 0012 3456 753"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MR1300020001010000123456753"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 38,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MT84 MALT 0110 0001 2345 MTLC AST0 01S"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MT84 MALT 0110 0001 2345 MTLC AST0 01T"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MT84 MALT A110 0001 2345 MTLC AST0 01S"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MT84MALT011000012345MTLCAST001S"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 37,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MU17 BOMM 0101 1010 3030 0200 000M UR"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MU17 BOMM 0101 1010 3030 0200 000M US"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "MU17 BOMM A101 1010 3030 0200 000M UR"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "MU17BOMM0101101030300200000MUR"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "NL91 1BNA 0417 1643 00"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "NL91 ABNA 0417 1643 00"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "NL91 ABNA 0417 1643 01"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "NL91ABNA0417164300"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "NO93 8601 1117 947"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "NO93 8601 1117 948"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "NO93 A601 1117 947"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "NO9386011117947"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PK36 SCBL 0000 0011 2345 6702"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PK36 SCBL 0000 0011 2345 6703"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PK36 SCBL A000 0011 2345 6702"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PK36SCBL0000001123456702"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PL61 1090 1014 0000 0712 1981 2874"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PL61 1090 1014 0000 0712 1981 2875"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PL61 A090 1014 0000 0712 1981 2874"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PL61109010140000071219812874"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 36,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PS92 PALS 0000 0000 0400 1234 5670 2"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PS92 PALS 0000 0000 0400 1234 5670 3"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PS92 PALS A000 0000 0400 1234 5670 2"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PS92PALS000000000400123456702"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PT50 0002 0123 1234 5678 9015 4"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PT50 0002 0123 1234 5678 9015 5"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "PT50 A002 0123 1234 5678 9015 4"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PT50000201231234567890154"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "QA58 0OHB 0000 1234 5678 90AB CDEF G"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 36,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "QA58 DOHB 0000 1234 5678 90AB CDEF G"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "QA58 DOHB 0000 1234 5678 90AB CDEF H"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "QA58DOHB00001234567890ABCDEFG"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "RO49 0AAA 1B31 0075 9384 0000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "RO49 AAAA 1B31 0075 9384 0000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "RO49 AAAA 1B31 0075 9384 0001"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "RO49AAAA1B31007593840000"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "RS35 2600 0560 1001 6113 70"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "RS35 2600 0560 1001 6113 79"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "RS35 A600 0560 1001 6113 79"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "RS35260005601001611379"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SA03 8000 0000 6080 1016 7510"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SA03 8000 0000 6080 1016 7519"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SA03 A000 0000 6080 1016 7519"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SA0380000000608010167519"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 38,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SC18 SSCB 1101 0000 0000 0000 1497 USD"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SC18SSCB11010000000000001497USD"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SC18SSCB11010000000000001497USE"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SE45 5000 0000 0583 9825 7466"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SE45 5000 0000 0583 9825 7467"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SE45 A000 0000 0583 9825 7466"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SE4550000000058398257466"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SI56 2633 0001 2039 086"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SI56 2633 0001 2039 087"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SI56 A633 0001 2039 086"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SI56263300012039086"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SK31 1200 0000 1987 4263 7541"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SK31 1200 0000 1987 4263 7542"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SK31 A200 0000 1987 4263 7541"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SK3112000000198742637541"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SM86 0032 2509 8000 0000 0270 100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SM86 U032 2509 8000 0000 0270 100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "SM86 U032 2509 8000 0000 0270 101"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "SM86U0322509800000000270100"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "Slash as iban separator: AL47/2121/1009/0000/0002/3569/8741"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "TL38 0080 0123 4567 8910 157"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "TL38 0080 0123 4567 8910 158"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "TL38 A080 0123 4567 8910 157"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "TL380080012345678910157"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "TN59 1000 6035 1835 9847 8831"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "TN59 A000 6035 1835 9847 8831"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "TN5910006035183598478831"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "TR33 0006 1005 1978 6457 8413 26"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "TR33 0006 1005 1978 6457 8413 27"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "TR33 A006 1005 1978 6457 8413 26"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "TR330006100519786457841326"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 36,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "UA21 3223 1300 0002 6007 2335 6600 1"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "UA213223130000026007233566001"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "UA213223130000026007233566002"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "UA21A223130000026007233566001"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "VA59 0011 2300 0012 3456 78"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "VA59 0011 2300 0012 3456 79"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "VA59 A011 2300 0012 3456 78"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "VA59001123000012345678"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "VG96 VPVG 0000 0123 4567 8901"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "VG96 VPVG 0000 0123 4567 8902"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "VG96 VPVG A000 0123 4567 8901"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "VG96VPVG0000012345678901"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "XK05 1212 0123 4567 8906"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "XK05 1212 0123 4567 8907"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [],
+          "text": "XK05 A212 0123 4567 8906"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "XK051212012345678906"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 43,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 15
+            },
+            {
+              "end": 73,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 45
+            }
+          ],
+          "text": "list of ibans: AL47212110090000000235698741, AL47212110090000000235698741"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 45,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 16
+            }
+          ],
+          "text": "this is an iban VG96 VPVG 0000 0123 4567 8901 X in a sentence"
+        },
+        {
+          "entities_requested": [
+            "IBAN_CODE"
+          ],
+          "results": [
+            {
+              "end": 45,
+              "entity_type": "IBAN_CODE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+                "pattern_name": "IBAN Generic",
+                "recognizer": "IbanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 16
+            }
+          ],
+          "text": "this is an iban VG96 VPVG 0000 0123 4567 8901 in a sentence"
+        }
+      ],
+      "config": {
+        "BOSEOS": [],
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "exact_match": false,
+        "global_regex_flags": 24,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "IBAN Generic",
+            "regex": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "ea6fe3f72649",
+      "context_words": [
+        "bank",
+        "iban",
+        "transaction"
+      ],
+      "supported_entities": [
+        "IBAN_CODE"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

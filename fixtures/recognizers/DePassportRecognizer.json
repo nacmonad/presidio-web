@@ -1,0 +1,311 @@
+{
+  "case_count": 15,
+  "recognizer": "DePassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 15,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [],
+          "text": "901234567"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [],
+          "text": "C0123456"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "C01234565"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [],
+          "text": "C01234567"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [],
+          "text": "C012345678"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "C01X00T41"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CZ6311T03"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "F12345671"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [],
+          "text": "F12345678"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "G00000002"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "L01X00T44"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [],
+          "text": "L01X00T47"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 10
+            }
+          ],
+          "text": "Pass-Nr.: F12345671"
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 10
+            }
+          ],
+          "text": "Reisepass C01234565 ausgestellt am 01.01.2020."
+        },
+        {
+          "entities_requested": [
+            "DE_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PASSPORT",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Reisepassnummer (Strict ICAO charset)",
+                "recognizer": "DePassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePassportRecognizer` using pattern `Reisepassnummer (Strict ICAO charset)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "c01234565"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Reisepassnummer (Strict ICAO charset)",
+            "regex": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+            "score": 0.4
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "4f47a922e341",
+      "context_words": [
+        "ausweisdokument",
+        "bundesrepublik deutschland",
+        "dokumentennummer",
+        "mrz",
+        "pass",
+        "pass-nr",
+        "passnummer",
+        "passport",
+        "passport number",
+        "reisepass",
+        "reisepassnummer"
+      ],
+      "supported_entities": [
+        "DE_PASSPORT"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

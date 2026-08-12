@@ -1,0 +1,444 @@
+{
+  "case_count": 24,
+  "recognizer": "TrNationalIdRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 24,
+      "cases": [
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "00000000000"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "02531814694"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "10000000145"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "10000000146"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "11798724308"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "12345678900"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "123456789012"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "36493665440"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "53857632436"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "62286775983"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "64625294480"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "76543210780"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "76543210794"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "79059236630"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "83219500748"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "94357219628"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "97485249605"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 43,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 32
+            }
+          ],
+          "text": "Başvuru sahibinin TCKN numarası 10000000146 olarak tescil edilmiştir."
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 14
+            },
+            {
+              "end": 51,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 40
+            }
+          ],
+          "text": "Birinci kişi: 10000000146, ikinci kişi: 76543210794"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 14
+            }
+          ],
+          "text": "TC Kimlik No: 10000000146"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "Turkish ID 10000000146"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "TR_NATIONAL_ID",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[1-9][0-9]{10}\\b",
+                "pattern_name": "TR_NATIONAL_ID",
+                "recognizer": "TrNationalIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrNationalIdRecognizer` using pattern `TR_NATIONAL_ID`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 21
+            }
+          ],
+          "text": "Türk kimlik numarası 36493665440"
+        },
+        {
+          "entities_requested": [
+            "TR_NATIONAL_ID"
+          ],
+          "results": [],
+          "text": "abcdefghijk"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "TR_NATIONAL_ID",
+            "regex": "\\b[1-9][0-9]{10}\\b",
+            "score": 0.3
+          }
+        ],
+        "replacement_pairs": [],
+        "version": "0.0.1"
+      },
+      "config_hash": "ba61af841024",
+      "context_words": [
+        "kimlik no",
+        "kimlik numarası",
+        "national id",
+        "nüfus cüzdanı",
+        "tc kimlik",
+        "tc no",
+        "tckn",
+        "turkish id",
+        "türk kimlik"
+      ],
+      "supported_entities": [
+        "TR_NATIONAL_ID"
+      ],
+      "supported_language": "tr"
+    }
+  ]
+}

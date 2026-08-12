@@ -1,0 +1,132 @@
+{
+  "case_count": 8,
+  "recognizer": "AuTfnRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 8,
+      "cases": [
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [],
+          "text": "123 456\n789"
+        },
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [],
+          "text": "51 824 753 5564"
+        },
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [],
+          "text": "5282475355632"
+        },
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [],
+          "text": "52824753556AF"
+        },
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [],
+          "text": "824 753 557"
+        },
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [],
+          "text": "824753557"
+        },
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "AU_TFN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+                "pattern_name": "TFN (Medium)",
+                "recognizer": "AuTfnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuTfnRecognizer` using pattern `TFN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "876 543 210"
+        },
+        {
+          "entities_requested": [
+            "AU_TFN"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "AU_TFN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "TFN (Low)",
+                "recognizer": "AuTfnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuTfnRecognizer` using pattern `TFN (Low)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "876543210"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "TFN (Medium)",
+            "regex": "\\b\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+            "score": 0.1
+          },
+          {
+            "name": "TFN (Low)",
+            "regex": "\\b\\d{9}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "6ae6d0a8abca",
+      "context_words": [
+        "tax file number",
+        "tfn"
+      ],
+      "supported_entities": [
+        "AU_TFN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

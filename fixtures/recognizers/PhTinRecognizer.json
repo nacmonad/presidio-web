@@ -1,0 +1,293 @@
+{
+  "case_count": 12,
+  "recognizer": "PhTinRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 12,
+      "cases": [
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b(\\d{9}|\\d{12})\\b",
+                "pattern_name": "TIN (Very Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Very Low)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 9
+            }
+          ],
+          "text": "BIR TIN: 000123456000"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [],
+          "text": "Invalid TIN 000-123-457-000"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [],
+          "text": "Invalid TIN 600-000-000"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+                "pattern_name": "TIN (Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Low)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 10
+            }
+          ],
+          "text": "My TIN is 000-123-456-000"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [],
+          "text": "Not a TIN 123456789"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+                "pattern_name": "TIN (Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Low)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 11
+            }
+          ],
+          "text": "Please use 000-123-456-000 as your ID"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+                "pattern_name": "TIN (Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Low)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 4
+            }
+          ],
+          "text": "TIN 000-123-456"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+                "pattern_name": "TIN (Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Low)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 5
+            }
+          ],
+          "text": "TIN: 000-123-456-000"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b(\\d{9}|\\d{12})\\b",
+                "pattern_name": "TIN (Very Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Very Low)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 5
+            }
+          ],
+          "text": "TIN: 000123456"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+                "pattern_name": "TIN (Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Low)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 8
+            }
+          ],
+          "text": "Tax ID: 000-123-456-001"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 50,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b(\\d{9}|\\d{12})\\b",
+                "pattern_name": "TIN (Very Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Very Low)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 41
+            }
+          ],
+          "text": "my bir taxpayer identification number is 000123456"
+        },
+        {
+          "entities_requested": [
+            "PH_TIN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "PH_TIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+                "pattern_name": "TIN (Low)",
+                "recognizer": "PhTinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PhTinRecognizer` using pattern `TIN (Low)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 10
+            }
+          ],
+          "text": "my tin is 000-123-456-000"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "TIN (Low)",
+            "regex": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+            "score": 0.05
+          },
+          {
+            "name": "TIN (Very Low)",
+            "regex": "\\b(\\d{9}|\\d{12})\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "b5cef7070eb9",
+      "context_words": [
+        "bir",
+        "rdo",
+        "revenue district office",
+        "tax id",
+        "taxpayer id",
+        "taxpayer identification number",
+        "tin"
+      ],
+      "supported_entities": [
+        "PH_TIN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

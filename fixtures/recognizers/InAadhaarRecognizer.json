@@ -1,0 +1,293 @@
+{
+  "case_count": 13,
+  "recognizer": "InAadhaarRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 13,
+      "cases": [
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [],
+          "text": "1234 5678 9012"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [],
+          "text": "1234-5678-9012"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [],
+          "text": "123456789012"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [],
+          "text": "1234:5678:9012"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+                "pattern_name": "AADHAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3123 4567 8909"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+                "pattern_name": "AADHAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3123-4567-8909"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{12}\\b",
+                "pattern_name": "AADHAAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "312345678909"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+                "pattern_name": "AADHAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3123:4567:8909"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+                "pattern_name": "AADHAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3998 7654 3211"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+                "pattern_name": "AADHAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3998-7654-3211"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{12}\\b",
+                "pattern_name": "AADHAAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "399876543211"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+                "pattern_name": "AADHAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3998:7654:3211"
+        },
+        {
+          "entities_requested": [
+            "IN_AADHAAR"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IN_AADHAAR",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[0-9]{12}\\b",
+                "pattern_name": "AADHAAR (Very Weak)",
+                "recognizer": "InAadhaarRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InAadhaarRecognizer` using pattern `AADHAAR (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 21
+            }
+          ],
+          "text": "My Aadhaar number is 400123456787 with a lot of text beyond it"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "AADHAAR (Very Weak)",
+            "regex": "\\b[0-9]{12}\\b",
+            "score": 0.01
+          },
+          {
+            "name": "AADHAR (Very Weak)",
+            "regex": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "1b76a3d9c6e5",
+      "context_words": [
+        "aadhaar",
+        "uidai"
+      ],
+      "supported_entities": [
+        "IN_AADHAAR"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

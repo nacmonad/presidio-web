@@ -1,0 +1,285 @@
+{
+  "case_count": 13,
+  "recognizer": "DeLanrRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 13,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [],
+          "text": "100000401"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "100000601"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [],
+          "text": "12345660"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "123456601"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [],
+          "text": "1234566010"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [],
+          "text": "123456901"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [],
+          "text": "234567601"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "234567701"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "555555501"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "987654401"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "999999901"
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "Arztnummer 987654401 auf dem Rezept."
+        },
+        {
+          "entities_requested": [
+            "DE_LANR"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "DE_LANR",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Lebenslange Arztnummer LANR (9 digits)",
+                "recognizer": "DeLanrRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeLanrRecognizer` using pattern `Lebenslange Arztnummer LANR (9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 6
+            }
+          ],
+          "text": "LANR: 123456601 des behandelnden Arztes."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Lebenslange Arztnummer LANR (9 digits)",
+            "regex": "\\b\\d{9}\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "43c66687bc48",
+      "context_words": [
+        "arzt nr",
+        "arzt-nr",
+        "arzt-nummer",
+        "arztnummer",
+        "behandelnder arzt",
+        "facharzt",
+        "hausarzt",
+        "kassenarzt",
+        "kassenärztliche vereinigung",
+        "kbv",
+        "kv-nummer",
+        "lanr",
+        "lebenslange arztnummer",
+        "niedergelassener arzt",
+        "rezept",
+        "verschreibung",
+        "vertragsarzt"
+      ],
+      "supported_entities": [
+        "DE_LANR"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

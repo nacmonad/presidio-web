@@ -1,0 +1,167 @@
+{
+  "case_count": 8,
+  "recognizer": "ZaVatNumberRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 8,
+      "cases": [
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [],
+          "text": "3020269678"
+        },
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [],
+          "text": "402026967"
+        },
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ZA_VAT_NUMBER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b4\\d{9}\\b",
+                "pattern_name": "South African VAT Number",
+                "recognizer": "ZaVatNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaVatNumberRecognizer` using pattern `South African VAT Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "4020269678"
+        },
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [],
+          "text": "40202696789"
+        },
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ZA_VAT_NUMBER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b4\\d{9}\\b",
+                "pattern_name": "South African VAT Number",
+                "recognizer": "ZaVatNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaVatNumberRecognizer` using pattern `South African VAT Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "4170229407"
+        },
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "ZA_VAT_NUMBER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b4\\d{9}\\b",
+                "pattern_name": "South African VAT Number",
+                "recognizer": "ZaVatNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaVatNumberRecognizer` using pattern `South African VAT Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 22
+            }
+          ],
+          "text": "SARS vat registration 4100168758"
+        },
+        {
+          "entities_requested": [
+            "ZA_VAT_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "ZA_VAT_NUMBER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b4\\d{9}\\b",
+                "pattern_name": "South African VAT Number",
+                "recognizer": "ZaVatNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaVatNumberRecognizer` using pattern `South African VAT Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "VAT number 4250281542 on invoice."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "South African VAT Number",
+            "regex": "\\b4\\d{9}\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "bd0149e1ea8b",
+      "context_words": [
+        "sars",
+        "tax invoice",
+        "value added tax",
+        "vat",
+        "vat number",
+        "vat registration"
+      ],
+      "supported_entities": [
+        "ZA_VAT_NUMBER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

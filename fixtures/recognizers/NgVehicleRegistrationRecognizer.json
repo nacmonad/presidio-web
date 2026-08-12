@@ -1,0 +1,292 @@
+{
+  "case_count": 13,
+  "recognizer": "NgVehicleRegistrationRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 13,
+      "cases": [
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "123-456AB"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AB-1234CD"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AB-12CD"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "ABCD-123EF"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "ABJ-001AA"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "APP 456CV"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "APP-456CV"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "APP456CV"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "KJA-999PZ"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 8
+            },
+            {
+              "end": 31,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 22
+            }
+          ],
+          "text": "Plates: APP-456CV and KJA-999PZ"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 20
+            }
+          ],
+          "text": "The plate number is ABJ-123XY for this vehicle"
+        },
+        {
+          "entities_requested": [
+            "NG_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "NG_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+                "pattern_name": "Nigeria Vehicle Registration",
+                "recognizer": "NgVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgVehicleRegistrationRecognizer` using pattern `Nigeria Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "app-456cv"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Nigeria Vehicle Registration",
+            "regex": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "5641d466cde3",
+      "context_words": [
+        "license plate",
+        "number plate",
+        "plate",
+        "plate number",
+        "registration",
+        "vehicle",
+        "vehicle registration"
+      ],
+      "supported_entities": [
+        "NG_VEHICLE_REGISTRATION"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

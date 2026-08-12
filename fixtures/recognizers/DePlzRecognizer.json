@@ -1,0 +1,285 @@
+{
+  "case_count": 13,
+  "recognizer": "DePlzRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 13,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [],
+          "text": "00000"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [],
+          "text": "01000"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "01001"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [],
+          "text": "1011"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "10115"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [],
+          "text": "101150"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "22085"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "80331"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "99998"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [],
+          "text": "99999"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 4
+            }
+          ],
+          "text": "PLZ 80331"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 5
+            }
+          ],
+          "text": "PLZ: 10115"
+        },
+        {
+          "entities_requested": [
+            "DE_PLZ"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "DE_PLZ",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+                "pattern_name": "Postleitzahl (5 digits, very low base confidence – context required)",
+                "recognizer": "DePlzRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DePlzRecognizer` using pattern `Postleitzahl (5 digits, very low base confidence – context required)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 13
+            }
+          ],
+          "text": "Postleitzahl 80331 München"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Postleitzahl (5 digits, very low base confidence – context required)",
+            "regex": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "055e08fb212f",
+      "context_words": [
+        "adresse",
+        "bundesland",
+        "dorf",
+        "gemeinde",
+        "hausnummer",
+        "lieferadresse",
+        "ort",
+        "plz",
+        "postanschrift",
+        "postfach",
+        "postleitzahl",
+        "rechnungsadresse",
+        "stadt",
+        "strasse",
+        "straße",
+        "wohnanschrift",
+        "wohnort"
+      ],
+      "supported_entities": [
+        "DE_PLZ"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "case_count": 9,
+  "recognizer": "NgNinRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 9,
+      "cases": [
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "NG_NIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{11}\\b",
+                "pattern_name": "NIN (Very Weak)",
+                "recognizer": "NgNinRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgNinRecognizer` using pattern `NIN (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "01234567895"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [],
+          "text": "12345678901"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [],
+          "text": "123456789012"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "NG_NIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{11}\\b",
+                "pattern_name": "NIN (Very Weak)",
+                "recognizer": "NgNinRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgNinRecognizer` using pattern `NIN (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "12345678902"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [],
+          "text": "1234567890a"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [],
+          "text": "991234567890288"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "NG_NIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{11}\\b",
+                "pattern_name": "NIN (Very Weak)",
+                "recognizer": "NgNinRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgNinRecognizer` using pattern `NIN (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 10
+            },
+            {
+              "end": 46,
+              "entity_type": "NG_NIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{11}\\b",
+                "pattern_name": "NIN (Very Weak)",
+                "recognizer": "NgNinRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgNinRecognizer` using pattern `NIN (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 35
+            }
+          ],
+          "text": "My NIN is 12345678902 and yours is 55512345672"
+        },
+        {
+          "entities_requested": [
+            "NG_NIN"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "NG_NIN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{11}\\b",
+                "pattern_name": "NIN (Very Weak)",
+                "recognizer": "NgNinRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `NgNinRecognizer` using pattern `NIN (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 5
+            }
+          ],
+          "text": "NIN: 98765432102"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "NIN (Very Weak)",
+            "regex": "\\b\\d{11}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "247469673405",
+      "context_words": [
+        "national identification number",
+        "national identity",
+        "national identity number",
+        "nigeria id",
+        "nigerian identification",
+        "nimc",
+        "nin"
+      ],
+      "supported_entities": [
+        "NG_NIN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

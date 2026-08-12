@@ -1,0 +1,182 @@
+{
+  "case_count": 10,
+  "recognizer": "AuAcnRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 10,
+      "cases": [
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "AU_ACN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+                "pattern_name": "ACN (Medium)",
+                "recognizer": "AuAcnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuAcnRecognizer` using pattern `ACN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "000 000 019"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "AU_ACN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "ACN (Low)",
+                "recognizer": "AuAcnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuAcnRecognizer` using pattern `ACN (Low)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "000000180"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "AU_ACN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+                "pattern_name": "ACN (Medium)",
+                "recognizer": "AuAcnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuAcnRecognizer` using pattern `ACN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "005 499 981"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "AU_ACN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "ACN (Low)",
+                "recognizer": "AuAcnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuAcnRecognizer` using pattern `ACN (Low)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "006249976"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [],
+          "text": "123 456\n789"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [],
+          "text": "51 824 753 5564"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [],
+          "text": "5282475355632"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [],
+          "text": "52824753556AF"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [],
+          "text": "824 753 557"
+        },
+        {
+          "entities_requested": [
+            "AU_ACN"
+          ],
+          "results": [],
+          "text": "824753557"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "ACN (Medium)",
+            "regex": "\\b\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+            "score": 0.1
+          },
+          {
+            "name": "ACN (Low)",
+            "regex": "\\b\\d{9}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "0206df2b6eec",
+      "context_words": [
+        "acn",
+        "australian company number"
+      ],
+      "supported_entities": [
+        "AU_ACN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

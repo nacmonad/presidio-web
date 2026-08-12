@@ -1,0 +1,528 @@
+{
+  "case_count": 16,
+  "recognizer": "HuggingFaceNerRecognizer",
+  "variant_count": 6,
+  "variants": [
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [],
+          "results": [],
+          "text": "some text"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": -1,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "test-sample-model",
+        "ner_pipeline": null,
+        "threshold": 0.3,
+        "tokenizer_name": "test-sample-model",
+        "version": "0.0.1"
+      },
+      "config_hash": "2b7a7d3f3fe1",
+      "context_words": [],
+      "supported_entities": [
+        "DATE_TIME",
+        "LOCATION",
+        "MISC",
+        "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [],
+          "text": "test"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": -1,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "test-model",
+        "threshold": 0.3,
+        "tokenizer_name": "test-model",
+        "version": "0.0.1"
+      },
+      "config_hash": "50032e8d5ae4",
+      "context_words": [],
+      "supported_entities": [
+        "DATE_TIME",
+        "LOCATION",
+        "MISC",
+        "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by dslim/bert-base-NER (label: PER)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 17
+            }
+          ],
+          "text": "Taewoong Kim and Jane Doe"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": -1,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "dslim/bert-base-NER",
+        "threshold": 0.5,
+        "tokenizer_name": "dslim/bert-base-NER",
+        "version": "0.0.1"
+      },
+      "config_hash": "5c2c5e4ca190",
+      "context_words": [],
+      "supported_entities": [
+        "DATE_TIME",
+        "LOCATION",
+        "MISC",
+        "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by custom/model (label: CUSTOM_PERSON)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 0
+            }
+          ],
+          "text": "Taewoong Kim is here"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": -1,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "custom/model",
+        "threshold": 0.3,
+        "tokenizer_name": "custom/model",
+        "version": "0.0.1"
+      },
+      "config_hash": "8bf7982185a6",
+      "context_words": [],
+      "supported_entities": [
+        "PERSON"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 6,
+      "cases": [
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [],
+          "text": "   "
+        },
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.95,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.95,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by dslim/bert-base-NER (label: PER)",
+                "validation_result": null
+              },
+              "score": 0.95,
+              "start": 11
+            }
+          ],
+          "text": "My name is Taewoong Kim and my phone is 555-1234"
+        },
+        {
+          "entities_requested": [
+            "LOCATION",
+            "PERSON"
+          ],
+          "results": [],
+          "text": "No entities in this text"
+        },
+        {
+          "entities_requested": [
+            "LOCATION"
+          ],
+          "results": [],
+          "text": "Taewoong Kim is here"
+        },
+        {
+          "entities_requested": [
+            "LOCATION",
+            "ORGANIZATION",
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.92,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.92,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by dslim/bert-base-NER (label: PER)",
+                "validation_result": null
+              },
+              "score": 0.92,
+              "start": 0
+            },
+            {
+              "end": 30,
+              "entity_type": "LOCATION",
+              "explanation": {
+                "original_score": 0.88,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.88,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as LOCATION by dslim/bert-base-NER (label: LOC)",
+                "validation_result": null
+              },
+              "score": 0.88,
+              "start": 22
+            },
+            {
+              "end": 53,
+              "entity_type": "ORGANIZATION",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as ORGANIZATION by dslim/bert-base-NER (label: ORG)",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 44
+            }
+          ],
+          "text": "Taewoong Kim lives in New York and works at Microsoft"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": -1,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "dslim/bert-base-NER",
+        "threshold": 0.3,
+        "tokenizer_name": "dslim/bert-base-NER",
+        "version": "0.0.1"
+      },
+      "config_hash": "da9e2507fd39",
+      "context_words": [],
+      "supported_entities": [
+        "DATE_TIME",
+        "LOCATION",
+        "MISC",
+        "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 6,
+      "cases": [
+        {
+          "entities_requested": [
+            "LOCATION",
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 3,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by test-sample-model (label: PER)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 2
+            },
+            {
+              "end": 9,
+              "entity_type": "LOCATION",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as LOCATION by test-sample-model (label: LOC)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 8
+            }
+          ],
+          "text": "A A A A A A A A A A A A A A A A A A A A"
+        },
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.95,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.95,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by test-sample-model (label: PER)",
+                "validation_result": null
+              },
+              "score": 0.95,
+              "start": 4
+            }
+          ],
+          "text": "A A A A A A A A A A A A A A A A A A A A"
+        },
+        {
+          "entities_requested": [
+            "LOCATION"
+          ],
+          "results": [],
+          "text": "test"
+        },
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by test-sample-model (original label: B-PER, normalized: PER)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 0
+            },
+            {
+              "end": 9,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by test-sample-model (original label: I-PER, normalized: PER)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 5
+            }
+          ],
+          "text": "test"
+        },
+        {
+          "entities_requested": [
+            "UNKNOWN_ENT"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "UNKNOWN_ENT",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as UNKNOWN_ENT by test-sample-model (label: UNKNOWN_ENT)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 0
+            }
+          ],
+          "text": "test"
+        },
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.95,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.95,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by test-sample-model (label: PS)",
+                "validation_result": null
+              },
+              "score": 0.95,
+              "start": 6
+            }
+          ],
+          "text": "내 이름은 김태웅이고 전화번호는 010-1234-5678이야"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": -1,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "test-sample-model",
+        "threshold": 0.3,
+        "tokenizer_name": "test-sample-model",
+        "version": "0.0.1"
+      },
+      "config_hash": "fe786d55736d",
+      "context_words": [],
+      "supported_entities": [
+        "DATE_TIME",
+        "LOCATION",
+        "MISC",
+        "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "ko"
+    }
+  ]
+}

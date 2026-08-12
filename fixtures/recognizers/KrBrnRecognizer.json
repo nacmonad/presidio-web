@@ -1,0 +1,181 @@
+{
+  "case_count": 9,
+  "recognizer": "KrBrnRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 9,
+      "cases": [
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "KR_BRN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<!\\d)\\d{3}-\\d{2}-\\d{5}(?!\\d)",
+                "pattern_name": "BRN (Weak)",
+                "recognizer": "KrBrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrBrnRecognizer` using pattern `BRN (Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "104-82-13138"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [],
+          "text": "104-86-56658"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "KR_BRN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<!\\d)\\d{3}-\\d{2}-\\d{5}(?!\\d)",
+                "pattern_name": "BRN (Weak)",
+                "recognizer": "KrBrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrBrnRecognizer` using pattern `BRN (Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "104-86-56659"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "KR_BRN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<!\\d)\\d{10}(?!\\d)",
+                "pattern_name": "BRN (Very weak)",
+                "recognizer": "KrBrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrBrnRecognizer` using pattern `BRN (Very weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1048656659"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [],
+          "text": "110-81-4127"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [],
+          "text": "110-81-412722"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [],
+          "text": "110-81-4127A"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [],
+          "text": "123-45-67890"
+        },
+        {
+          "entities_requested": [
+            "KR_BRN"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "KR_BRN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<!\\d)\\d{10}(?!\\d)",
+                "pattern_name": "BRN (Very weak)",
+                "recognizer": "KrBrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrBrnRecognizer` using pattern `BRN (Very weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 10
+            }
+          ],
+          "text": "My BRN is 1048656659"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "BRN (Weak)",
+            "regex": "(?<!\\d)\\d{3}-\\d{2}-\\d{5}(?!\\d)",
+            "score": 0.1
+          },
+          {
+            "name": "BRN (Very weak)",
+            "regex": "(?<!\\d)\\d{10}(?!\\d)",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "a5817fcb596c",
+      "context_words": [
+        "BRN",
+        "Business Registration Number",
+        "Korean BRN",
+        "business number",
+        "tax registration number",
+        "사업자",
+        "사업자등록번호",
+        "사업자번호"
+      ],
+      "supported_entities": [
+        "KR_BRN"
+      ],
+      "supported_language": "ko"
+    }
+  ]
+}

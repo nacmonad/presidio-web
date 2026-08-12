@@ -1,0 +1,142 @@
+{
+  "case_count": 3,
+  "recognizer": "ItIdentityCardRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 3,
+      "cases": [
+        {
+          "entities_requested": [
+            "IT_IDENTITY_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "IT_IDENTITY_CARD",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "(?i)\\b\\d{7}[A-Z]{2}\\b",
+                "pattern_name": "Electronic Identity Card (CIE) 2.0 (very weak)",
+                "recognizer": "ItIdentityCardRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItIdentityCardRecognizer` using pattern `Electronic Identity Card (CIE) 2.0 (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            }
+          ],
+          "text": "1234567Aa"
+        },
+        {
+          "entities_requested": [
+            "IT_IDENTITY_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "IT_IDENTITY_CARD",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "(?i)\\b[A-Z]{2}\\s?\\d{7}\\b",
+                "pattern_name": "Paper-based Identity Card (very weak)",
+                "recognizer": "ItIdentityCardRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItIdentityCardRecognizer` using pattern `Paper-based Identity Card (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            },
+            {
+              "end": 20,
+              "entity_type": "IT_IDENTITY_CARD",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "(?i)\\b[A-Z]{2}\\s?\\d{7}\\b",
+                "pattern_name": "Paper-based Identity Card (very weak)",
+                "recognizer": "ItIdentityCardRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItIdentityCardRecognizer` using pattern `Paper-based Identity Card (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 10
+            }
+          ],
+          "text": "AA1234567 aa 1234567"
+        },
+        {
+          "entities_requested": [
+            "IT_IDENTITY_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "IT_IDENTITY_CARD",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "(?i)\\b[A-Z]{2}\\d{5}[A-Z]{2}\\b",
+                "pattern_name": "Electronic Identity Card (CIE) 3.0 (very weak)",
+                "recognizer": "ItIdentityCardRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItIdentityCardRecognizer` using pattern `Electronic Identity Card (CIE) 3.0 (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            }
+          ],
+          "text": "AA12345aa"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Paper-based Identity Card (very weak)",
+            "regex": "(?i)\\b[A-Z]{2}\\s?\\d{7}\\b",
+            "score": 0.01
+          },
+          {
+            "name": "Electronic Identity Card (CIE) 2.0 (very weak)",
+            "regex": "(?i)\\b\\d{7}[A-Z]{2}\\b",
+            "score": 0.01
+          },
+          {
+            "name": "Electronic Identity Card (CIE) 3.0 (very weak)",
+            "regex": "(?i)\\b[A-Z]{2}\\d{5}[A-Z]{2}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "04a23541f50d",
+      "context_words": [
+        "carta",
+        "cie",
+        "documento",
+        "elettronica",
+        "espatrio",
+        "identità",
+        "riconoscimento"
+      ],
+      "supported_entities": [
+        "IT_IDENTITY_CARD"
+      ],
+      "supported_language": "it"
+    }
+  ]
+}

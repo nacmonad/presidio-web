@@ -1,0 +1,1011 @@
+{
+  "case_count": 31,
+  "recognizer": "PatternRecognizer",
+  "variant_count": 14,
+  "variants": [
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 3,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(MrS|mR)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 0
+            },
+            {
+              "end": 19,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(MrS|mR)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 17
+            }
+          ],
+          "text": "Mrs. smith \n\nand Mr. Jones were sitting in the room."
+        }
+      ],
+      "config": {
+        "deny_list": [
+          "MrS",
+          "mR"
+        ],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 10,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "deny_list",
+            "regex": "(?:^|(?<=\\W))(MrS|mR)(?:(?=\\W)|$)",
+            "score": 1.0
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "1476aa7d1995",
+      "context_words": [],
+      "supported_entities": [
+        "TITLE"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 11,
+      "cases": [
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 6,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 3
+            }
+          ],
+          "text": "...Mr...PLUM..."
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [],
+          "text": "..MMr...PLUM..."
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [],
+          "text": "MMrrrMrs."
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 3,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "Mr. PLUM"
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [],
+          "text": "Mrr PLUM..."
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 1
+            }
+          ],
+          "text": "\\Mr.\\ PLUM..."
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 1
+            },
+            {
+              "end": 18,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 14
+            }
+          ],
+          "text": "\\Mr.\\ PLUM...,Mrs. Plum"
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 1
+            }
+          ],
+          "text": "\\Mrs."
+        },
+        {
+          "call_args": {
+            "regex_flags": 2
+          },
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "mrs. Kennedy"
+        },
+        {
+          "call_args": {
+            "regex_flags": 16
+          },
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [],
+          "text": "mrs. Kennedy"
+        }
+      ],
+      "config": {
+        "deny_list": [
+          "Mr.",
+          "Mrs."
+        ],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "deny_list",
+            "regex": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+            "score": 1.0
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "2dbaa5b12f89",
+      "context_words": [],
+      "supported_entities": [
+        "TITLE"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "TEST",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\d+",
+                "pattern_name": "test",
+                "recognizer": "MetadataTest",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MetadataTest` using pattern `test`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 5
+            }
+          ],
+          "text": "Test 123"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "test",
+            "regex": "\\d+",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "2f997e645e01",
+      "context_words": [],
+      "supported_entities": [
+        "TEST"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 4,
+      "cases": [
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 3,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(A\\ B|B\\ C)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 0
+            },
+            {
+              "end": 7,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(A\\ B|B\\ C)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 4
+            }
+          ],
+          "text": "A B B C"
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 3,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(A\\ B|B\\ C)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "A B C"
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 3,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(A\\ B|B\\ C)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "A B is an entity"
+        },
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [],
+          "text": "A is not an entity"
+        }
+      ],
+      "config": {
+        "deny_list": [
+          "A B",
+          "B C"
+        ],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "deny_list",
+            "regex": "(?:^|(?<=\\W))(A\\ B|B\\ C)(?:(?=\\W)|$)",
+            "score": 1.0
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "3fa6d9f520db",
+      "context_words": [],
+      "supported_entities": [
+        "TITLE"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "TEST",
+              "explanation": {
+                "original_score": 0.7,
+                "pattern": "\\b[A-Z]{4}\\b",
+                "pattern_name": "pattern2",
+                "recognizer": "MultiPatternTest",
+                "score": 0.7,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MultiPatternTest` using pattern `pattern2`",
+                "validation_result": null
+              },
+              "score": 0.7,
+              "start": 15
+            },
+            {
+              "end": 10,
+              "entity_type": "TEST",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{3}\\b",
+                "pattern_name": "pattern1",
+                "recognizer": "MultiPatternTest",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MultiPatternTest` using pattern `pattern1`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 7
+            }
+          ],
+          "text": "Number 123 and CAPS word"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 24,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "pattern1",
+            "regex": "\\b\\d{3}\\b",
+            "score": 0.6
+          },
+          {
+            "name": "pattern2",
+            "regex": "\\b[A-Z]{4}\\b",
+            "score": 0.7
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "5e0d9444a5c4",
+      "context_words": [],
+      "supported_entities": [
+        "TEST"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 1.0,
+                "pattern": "(?:^|(?<=\\W))(A\\.,\\.\\\\\\.B)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 1.0,
+              "start": 3
+            }
+          ],
+          "text": "Hi A.,.\\.B Hi"
+        }
+      ],
+      "config": {
+        "deny_list": [
+          "A.,.\\.B"
+        ],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "deny_list",
+            "regex": "(?:^|(?<=\\W))(A\\.,\\.\\\\\\.B)(?:(?=\\W)|$)",
+            "score": 1.0
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "6d4eb22e8d41",
+      "context_words": [],
+      "supported_entities": [
+        "TITLE"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "ROCKET"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [],
+          "text": "hi, this is a cool ROCKET"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "rocketpattern",
+            "regex": "\\\\s+(rocket)",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "7050189a7e5d",
+      "context_words": [
+        "cool"
+      ],
+      "supported_entities": [
+        "ROCKET"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TITLE",
+              "explanation": {
+                "original_score": 0.64,
+                "pattern": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+                "pattern_name": "deny_list",
+                "recognizer": "TitlesRecognizer",
+                "score": 0.64,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TitlesRecognizer` using pattern `deny_list`",
+                "validation_result": null
+              },
+              "score": 0.64,
+              "start": 0
+            }
+          ],
+          "text": "Mrs. Kennedy"
+        }
+      ],
+      "config": {
+        "deny_list": [
+          "Mr.",
+          "Mrs."
+        ],
+        "deny_list_score": 0.64,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "deny_list",
+            "regex": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+            "score": 0.64
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "9c4e848864e3",
+      "context_words": [],
+      "supported_entities": [
+        "TITLE"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [],
+          "text": "Test 123"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "slow",
+            "regex": "\\d+",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "9dae8b30eb5b",
+      "context_words": [],
+      "supported_entities": [
+        "TEST"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TEST",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "[a-z]+",
+                "pattern_name": "fast",
+                "recognizer": "PatternRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PatternRecognizer` using pattern `fast`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "test123"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "slow",
+            "regex": "\\d+",
+            "score": 0.5
+          },
+          {
+            "name": "fast",
+            "regex": "[a-z]+",
+            "score": 0.6
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "b9fd93a94a7b",
+      "context_words": [],
+      "supported_entities": [
+        "TEST"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 4,
+      "cases": [
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [],
+          "text": "TEST"
+        },
+        {
+          "call_args": {
+            "regex_flags": 0
+          },
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [],
+          "text": "TEST"
+        },
+        {
+          "call_args": {
+            "regex_flags": 2
+          },
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TEST",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "test",
+                "pattern_name": "test",
+                "recognizer": "PatternRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PatternRecognizer` using pattern `test`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "TEST"
+        },
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TEST",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "test",
+                "pattern_name": "test",
+                "recognizer": "PatternRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `PatternRecognizer` using pattern `test`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "test"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 0,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "test",
+            "regex": "test",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "bdfa37a05580",
+      "context_words": [],
+      "supported_entities": [
+        "TEST"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [],
+          "text": "abc"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "test_pattern",
+            "regex": "\\d*",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "c77e8fec0d07",
+      "context_words": [],
+      "supported_entities": [
+        "TEST"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        {
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [],
+          "text": "TEST"
+        },
+        {
+          "call_args": {
+            "regex_flags": 2
+          },
+          "entities_requested": [
+            "TEST"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "TEST",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "test",
+                "pattern_name": "test_pattern",
+                "recognizer": "FlagTest",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `FlagTest` using pattern `test_pattern`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 0
+            }
+          ],
+          "text": "TEST"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 0,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "test_pattern",
+            "regex": "test",
+            "score": 0.8
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "d58fae9a7ee1",
+      "context_words": [],
+      "supported_entities": [
+        "TEST"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "TITLE"
+          ],
+          "results": [],
+          "text": "Mrs. smith \n\nand Mr. Jones were sitting in the room."
+        }
+      ],
+      "config": {
+        "deny_list": [
+          "MrS",
+          "mR"
+        ],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 8,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "deny_list",
+            "regex": "(?:^|(?<=\\W))(MrS|mR)(?:(?=\\W)|$)",
+            "score": 1.0
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "ede8633783e7",
+      "context_words": [],
+      "supported_entities": [
+        "TITLE"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

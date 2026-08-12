@@ -1,0 +1,197 @@
+{
+  "case_count": 9,
+  "recognizer": "ZaCompanyRegistrationRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 9,
+      "cases": [
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [],
+          "text": "2009/19924/23"
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "ZA_COMPANY_REGISTRATION",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b(?:19|20)\\d{2}/\\d{6}/\\d{2}\\b",
+                "pattern_name": "South African Company Registration (modern)",
+                "recognizer": "ZaCompanyRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaCompanyRegistrationRecognizer` using pattern `South African Company Registration (modern)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "2009/199240/23"
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [],
+          "text": "2009/199240/234"
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "ZA_COMPANY_REGISTRATION",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b(?:19|20)\\d{2}/\\d{6}/\\d{2}\\b",
+                "pattern_name": "South African Company Registration (modern)",
+                "recognizer": "ZaCompanyRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaCompanyRegistrationRecognizer` using pattern `South African Company Registration (modern)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "2014/256030/07"
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [],
+          "text": "99/199240/23"
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "ZA_COMPANY_REGISTRATION",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b(?:19|20)\\d{2}/\\d{6}/\\d{2}\\b",
+                "pattern_name": "South African Company Registration (modern)",
+                "recognizer": "ZaCompanyRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaCompanyRegistrationRecognizer` using pattern `South African Company Registration (modern)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 18
+            }
+          ],
+          "text": "CIPC registration 2020/804826/07"
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "ZA_COMPANY_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?:CK|K|T|W|B|M|N|NR)\\d{4}/\\d{6}\\b",
+                "pattern_name": "South African Company Registration (legacy)",
+                "recognizer": "ZaCompanyRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaCompanyRegistrationRecognizer` using pattern `South African Company Registration (legacy)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CK2001/123456"
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "ZA_COMPANY_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(?:CK|K|T|W|B|M|N|NR)\\d{4}/\\d{6}\\b",
+                "pattern_name": "South African Company Registration (legacy)",
+                "recognizer": "ZaCompanyRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaCompanyRegistrationRecognizer` using pattern `South African Company Registration (legacy)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 18
+            }
+          ],
+          "text": "Close corporation CK1998/654321 registered."
+        },
+        {
+          "entities_requested": [
+            "ZA_COMPANY_REGISTRATION"
+          ],
+          "results": [],
+          "text": "hello world"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "South African Company Registration (modern)",
+            "regex": "\\b(?:19|20)\\d{2}/\\d{6}/\\d{2}\\b",
+            "score": 0.4
+          },
+          {
+            "name": "South African Company Registration (legacy)",
+            "regex": "\\b(?:CK|K|T|W|B|M|N|NR)\\d{4}/\\d{6}\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "3e3522796175",
+      "context_words": [
+        "cipc",
+        "close corporation",
+        "company reg",
+        "company registration",
+        "enterprise number",
+        "registration number"
+      ],
+      "supported_entities": [
+        "ZA_COMPANY_REGISTRATION"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

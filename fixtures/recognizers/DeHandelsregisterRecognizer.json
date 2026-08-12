@@ -1,0 +1,323 @@
+{
+  "case_count": 13,
+  "recognizer": "DeHandelsregisterRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 13,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 20
+            }
+          ],
+          "text": "Amtsgericht München HRB 12345."
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [],
+          "text": "HR 12345"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "HRA 12345"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "HRA12345"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 5,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "HRB 1"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "HRB 123456"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [],
+          "text": "HRB 1234567"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "HRB 999999"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "HRB123456"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [],
+          "text": "HRC 12345"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 23
+            }
+          ],
+          "text": "Handelsregisternummer: HRB 123456"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 15
+            }
+          ],
+          "text": "eingetragen im HRA 99999 Köln"
+        },
+        {
+          "entities_requested": [
+            "DE_HANDELSREGISTER"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_HANDELSREGISTER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bHR[AB]\\s*\\d{1,6}\\b",
+                "pattern_name": "Handelsregisternummer HRA/HRB",
+                "recognizer": "DeHandelsregisterRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHandelsregisterRecognizer` using pattern `Handelsregisternummer HRA/HRB`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "hrb 12345"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Handelsregisternummer HRA/HRB",
+            "regex": "\\bHR[AB]\\s*\\d{1,6}\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "213883ee161b",
+      "context_words": [
+        "ag",
+        "amtsgericht",
+        "einzelkauffrau",
+        "einzelkaufmann",
+        "firma",
+        "gesellschaft",
+        "gmbh",
+        "handelsregister",
+        "handelsregisterblattnummer",
+        "handelsregistereintrag",
+        "handelsregisternummer",
+        "hr-nummer",
+        "hra",
+        "hrb",
+        "kg",
+        "ohg",
+        "registerauszug",
+        "registergericht",
+        "ug"
+      ],
+      "supported_entities": [
+        "DE_HANDELSREGISTER"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

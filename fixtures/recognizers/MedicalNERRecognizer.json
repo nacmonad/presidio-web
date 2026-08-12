@@ -1,0 +1,197 @@
+{
+  "case_count": 7,
+  "recognizer": "MedicalNERRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 7,
+      "cases": [
+        {
+          "entities_requested": [
+            "MEDICAL_DISEASE_DISORDER"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_DISEASE_DISORDER"
+          ],
+          "results": [],
+          "text": "   "
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_DISEASE_DISORDER"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "MEDICAL_DISEASE_DISORDER",
+              "explanation": {
+                "original_score": 0.95,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "MedicalNERRecognizer",
+                "score": 0.95,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as MEDICAL_DISEASE_DISORDER by blaze999/Medical-NER (label: DISEASE_DISORDER)",
+                "validation_result": null
+              },
+              "score": 0.95,
+              "start": 0
+            }
+          ],
+          "text": "Diabetes treated with metformin."
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_DISEASE_DISORDER"
+          ],
+          "results": [],
+          "text": "No medical entities here."
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_DISEASE_DISORDER",
+            "MEDICAL_MEDICATION"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "MEDICAL_DISEASE_DISORDER",
+              "explanation": {
+                "original_score": 0.95,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "MedicalNERRecognizer",
+                "score": 0.95,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as MEDICAL_DISEASE_DISORDER by blaze999/Medical-NER (label: DISEASE_DISORDER)",
+                "validation_result": null
+              },
+              "score": 0.95,
+              "start": 24
+            },
+            {
+              "end": 62,
+              "entity_type": "MEDICAL_MEDICATION",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "MedicalNERRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as MEDICAL_MEDICATION by blaze999/Medical-NER (label: MEDICATION)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 53
+            }
+          ],
+          "text": "The patient presents with diabetes and is prescribed metformin."
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_DISEASE_DISORDER"
+          ],
+          "results": [
+            {
+              "end": 3,
+              "entity_type": "UNKNOWN_LABEL",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "MedicalNERRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as UNKNOWN_LABEL by blaze999/Medical-NER (label: UNKNOWN_LABEL)",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 0
+            },
+            {
+              "end": 12,
+              "entity_type": "MEDICAL_DISEASE_DISORDER",
+              "explanation": {
+                "original_score": 0.95,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "MedicalNERRecognizer",
+                "score": 0.95,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as MEDICAL_DISEASE_DISORDER by blaze999/Medical-NER (label: DISEASE_DISORDER)",
+                "validation_result": null
+              },
+              "score": 0.95,
+              "start": 4
+            }
+          ],
+          "text": "foo diabetes"
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_DISEASE_DISORDER",
+            "MEDICAL_MEDICATION"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "MEDICAL_MEDICATION",
+              "explanation": {
+                "original_score": 0.95,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "MedicalNERRecognizer",
+                "score": 0.95,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as MEDICAL_MEDICATION by blaze999/Medical-NER (label: MEDICATION)",
+                "validation_result": null
+              },
+              "score": 0.95,
+              "start": 10
+            }
+          ],
+          "text": "maybe not metformin"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": -1,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "blaze999/Medical-NER",
+        "threshold": 0.3,
+        "tokenizer_name": "blaze999/Medical-NER",
+        "version": "0.0.1"
+      },
+      "config_hash": "c3cdb67279b1",
+      "context_words": [],
+      "supported_entities": [
+        "MEDICAL_BIOLOGICAL_ATTRIBUTE",
+        "MEDICAL_BIOLOGICAL_STRUCTURE",
+        "MEDICAL_CLINICAL_EVENT",
+        "MEDICAL_DISEASE_DISORDER",
+        "MEDICAL_FAMILY_HISTORY",
+        "MEDICAL_HISTORY",
+        "MEDICAL_MEDICATION",
+        "MEDICAL_THERAPEUTIC_PROCEDURE"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

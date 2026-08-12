@@ -1,0 +1,87 @@
+{
+  "case_count": 3,
+  "recognizer": "ConcreteLMRecognizer",
+  "variant_count": 2,
+  "variants": [
+    {
+      "case_count": 2,
+      "cases": [
+        {
+          "entities_requested": [],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "PERSON",
+              "explanation": null,
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "John"
+        },
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "PERSON",
+              "explanation": null,
+              "score": 0.9,
+              "start": 11
+            }
+          ],
+          "text": "My name is John Doe"
+        }
+      ],
+      "config": {
+        "enable_generic_consolidation": true,
+        "is_loaded": true,
+        "labels_to_ignore": [],
+        "min_score": 0.5,
+        "model_id": null,
+        "temperature": null,
+        "version": "1.0.0"
+      },
+      "config_hash": "241def4484b5",
+      "context_words": [],
+      "supported_entities": [
+        "EMAIL_ADDRESS",
+        "GENERIC_PII_ENTITY",
+        "PERSON"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "CREDIT_CARD"
+          ],
+          "results": [],
+          "text": "test"
+        }
+      ],
+      "config": {
+        "enable_generic_consolidation": true,
+        "is_loaded": true,
+        "labels_to_ignore": [],
+        "min_score": 0.5,
+        "mock_entities": [],
+        "model_id": null,
+        "temperature": null,
+        "version": "1.0.0"
+      },
+      "config_hash": "42d0cd91180a",
+      "context_words": [],
+      "supported_entities": [
+        "EMAIL_ADDRESS",
+        "GENERIC_PII_ENTITY",
+        "PERSON"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

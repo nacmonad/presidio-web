@@ -1,0 +1,251 @@
+{
+  "case_count": 10,
+  "recognizer": "EsNifRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 10,
+      "cases": [
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "01111111G"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1111111-G"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1111111G"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "12345678Z"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [],
+          "text": "12345678a"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "12345678z"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [],
+          "text": "401-023-2138"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "55555555-K"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "55555555K"
+        },
+        {
+          "entities_requested": [
+            "ES_NIF"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIF",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIF",
+                "recognizer": "EsNifRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNifRecognizer` using pattern `NIF`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "55555555k"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "NIF",
+            "regex": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "0e6e8ff9fc3e",
+      "context_words": [
+        "DNI",
+        "NIF",
+        "documento nacional de identidad",
+        "identificación"
+      ],
+      "supported_entities": [
+        "ES_NIF"
+      ],
+      "supported_language": "es"
+    }
+  ]
+}

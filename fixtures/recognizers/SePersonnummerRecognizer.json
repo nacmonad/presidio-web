@@ -1,0 +1,404 @@
+{
+  "case_count": 18,
+  "recognizer": "SePersonnummerRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 18,
+      "cases": [
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "189004119807"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [],
+          "text": "18970c17-9809"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [],
+          "text": "189x09179809"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [],
+          "text": "19000309-3393"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [],
+          "text": "19001309-2393"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "191005059801"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "198712202384"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "19910924-2397 är mitt pnr."
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "199109242397 är mitt pnr."
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "199201232387"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [],
+          "text": "200504422381"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "20110925-2385"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "201109252385"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "871220-2384"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "9201232387"
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 23
+            }
+          ],
+          "text": "Here's my personnummer 200109022392."
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 42,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+                "pattern_name": "Swedish Personnummer (Medium)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 30
+            }
+          ],
+          "text": "My personal identity code is: 189110089811. Thank you."
+        },
+        {
+          "entities_requested": [
+            "SE_PERSONNUMMER"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "SE_PERSONNUMMER",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(\\d{6,8})([-+]?)\\d{4}",
+                "pattern_name": "Swedish Personnummer (Very Weak)",
+                "recognizer": "SePersonnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SePersonnummerRecognizer` using pattern `Swedish Personnummer (Very Weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 21
+            }
+          ],
+          "text": "My swedish id code is199003052397."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Swedish Personnummer (Medium)",
+            "regex": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+            "score": 0.5
+          },
+          {
+            "name": "Swedish Personnummer (Very Weak)",
+            "regex": "(\\d{6,8})([-+]?)\\d{4}",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "cc6334bdf234",
+      "context_words": [
+        "personal identity number",
+        "personnummer",
+        "samordningsnummer",
+        "ssn",
+        "svensk id",
+        "svenskt personnummer"
+      ],
+      "supported_entities": [
+        "SE_PERSONNUMMER"
+      ],
+      "supported_language": "sv"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "case_count": 11,
+  "recognizer": "SeOrganisationsnummerRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 11,
+      "cases": [
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [],
+          "text": "19000309-3393"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [],
+          "text": "19001309-2393"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "SE_ORGANISATIONSNUMMER",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{6}[-]?\\d{4}\\b",
+                "pattern_name": "Swedish Organisationsnummer (Medium)",
+                "recognizer": "SeOrganisationsnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SeOrganisationsnummerRecognizer` using pattern `Swedish Organisationsnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "212000-0142"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "SE_ORGANISATIONSNUMMER",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{6}[-]?\\d{4}\\b",
+                "pattern_name": "Swedish Organisationsnummer (Medium)",
+                "recognizer": "SeOrganisationsnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SeOrganisationsnummerRecognizer` using pattern `Swedish Organisationsnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "2120000142"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "SE_ORGANISATIONSNUMMER",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{6}[-]?\\d{4}\\b",
+                "pattern_name": "Swedish Organisationsnummer (Medium)",
+                "recognizer": "SeOrganisationsnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SeOrganisationsnummerRecognizer` using pattern `Swedish Organisationsnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "556703-7485"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "SE_ORGANISATIONSNUMMER",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{6}[-]?\\d{4}\\b",
+                "pattern_name": "Swedish Organisationsnummer (Medium)",
+                "recognizer": "SeOrganisationsnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SeOrganisationsnummerRecognizer` using pattern `Swedish Organisationsnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "556703-7485 tillhör vårt företag."
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "SE_ORGANISATIONSNUMMER",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{6}[-]?\\d{4}\\b",
+                "pattern_name": "Swedish Organisationsnummer (Medium)",
+                "recognizer": "SeOrganisationsnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SeOrganisationsnummerRecognizer` using pattern `Swedish Organisationsnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "556703-7485 är vårt orgnummer."
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [],
+          "text": "556703-7r85"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "SE_ORGANISATIONSNUMMER",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{6}[-]?\\d{4}\\b",
+                "pattern_name": "Swedish Organisationsnummer (Medium)",
+                "recognizer": "SeOrganisationsnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SeOrganisationsnummerRecognizer` using pattern `Swedish Organisationsnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "5567037485"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [],
+          "text": "55670x-7485"
+        },
+        {
+          "entities_requested": [
+            "SE_ORGANISATIONSNUMMER"
+          ],
+          "results": [
+            {
+              "end": 41,
+              "entity_type": "SE_ORGANISATIONSNUMMER",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b\\d{6}[-]?\\d{4}\\b",
+                "pattern_name": "Swedish Organisationsnummer (Medium)",
+                "recognizer": "SeOrganisationsnummerRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `SeOrganisationsnummerRecognizer` using pattern `Swedish Organisationsnummer (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 30
+            }
+          ],
+          "text": "Our company identity code is: 212000-0142. Thank you."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Swedish Organisationsnummer (Medium)",
+            "regex": "\\b\\d{6}[-]?\\d{4}\\b",
+            "score": 0.6
+          },
+          {
+            "name": "Swedish Organisationsnummer (Weak)",
+            "regex": "\\d{6}[-]?\\d{4}",
+            "score": 0.2
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "c4bc16734199",
+      "context_words": [
+        "företagsnummer",
+        "org nr",
+        "organisationsnummer",
+        "orgnr"
+      ],
+      "supported_entities": [
+        "SE_ORGANISATIONSNUMMER"
+      ],
+      "supported_language": "sv"
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "case_count": 18,
+  "recognizer": "KrRrnRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 18,
+      "cases": [
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "000402-6214431"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "000505-3637892"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "0005053637892"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "001332-1234567"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "0013321234567"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "050912-2000019"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "0509122000019"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "051102-9234110"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "760413-5212134"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "960111-10214131"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "960121+1021413"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "960121-1021413"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "960121-1234567"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "9601211021413"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "9601211234567"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [],
+          "text": "960303-0021413"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 18
+            }
+          ],
+          "text": "His Korean RRN is 960121-1234567"
+        },
+        {
+          "entities_requested": [
+            "KR_RRN"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "KR_RRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+                "pattern_name": "RRN (Medium)",
+                "recognizer": "KrRrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrRrnRecognizer` using pattern `RRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "His RRN is 9601211021413"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "RRN (Medium)",
+            "regex": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "d49ebbc4141a",
+      "context_words": [
+        "Korean RRN",
+        "Korean Resident Registration Number",
+        "RRN",
+        "Resident Registration Number",
+        "rrn",
+        "rrn#"
+      ],
+      "supported_entities": [
+        "KR_RRN"
+      ],
+      "supported_language": "ko"
+    }
+  ]
+}

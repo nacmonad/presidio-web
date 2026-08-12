@@ -1,0 +1,301 @@
+{
+  "case_count": 10,
+  "recognizer": "UsItinRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 10,
+      "cases": [
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (medium)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "911-53-1234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (medium)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "911-64-1234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (medium)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "911-70-1234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b|\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (very weak)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            },
+            {
+              "end": 21,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b|\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (very weak)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 11
+            }
+          ],
+          "text": "911-701234 91170-1234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "results": [],
+          "text": "911-89-1234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b",
+                "pattern_name": "Itin (weak)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (weak)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "911701234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (medium)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 11
+            }
+          ],
+          "text": "my itin is 911-70-1234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b",
+                "pattern_name": "Itin (weak)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (weak)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 9
+            }
+          ],
+          "text": "my itin: 911701234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "results": [],
+          "text": "my tax id 911-89-1234"
+        },
+        {
+          "entities_requested": [
+            "US_ITIN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b|\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (very weak)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 18
+            },
+            {
+              "end": 39,
+              "entity_type": "US_ITIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b|\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+                "pattern_name": "Itin (very weak)",
+                "recognizer": "UsItinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsItinRecognizer` using pattern `Itin (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 29
+            }
+          ],
+          "text": "my taxpayer id is 911-701234 91170-1234"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Itin (very weak)",
+            "regex": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b|\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+            "score": 0.05
+          },
+          {
+            "name": "Itin (weak)",
+            "regex": "\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b",
+            "score": 0.3
+          },
+          {
+            "name": "Itin (medium)",
+            "regex": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "c871d8c988e1",
+      "context_words": [
+        "individual",
+        "itin",
+        "payer",
+        "tax",
+        "taxid",
+        "taxpayer",
+        "tin"
+      ],
+      "supported_entities": [
+        "US_ITIN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "case_count": 16,
+  "recognizer": "DeIdCardRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 16,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [],
+          "text": "123456789"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bT\\d{8}\\b",
+                "pattern_name": "Personalausweisnummer alt (T + 8 Ziffern)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer alt (T + 8 Ziffern)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 12
+            }
+          ],
+          "text": "Ausweis Nr. T22000129 gültig bis 2025."
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer nPA (ICAO charset + check digit)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "C01234565"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [],
+          "text": "C01234567"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer nPA (ICAO charset + check digit)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CZ6311T03"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer nPA (ICAO charset + check digit)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "G00000002"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer nPA (ICAO charset + check digit)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "L01X00T44"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [],
+          "text": "L01X00T47"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer nPA (ICAO charset + check digit)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 17
+            }
+          ],
+          "text": "Personalausweis: L01X00T44."
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bT\\d{8}\\b",
+                "pattern_name": "Personalausweisnummer alt (T + 8 Ziffern)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer alt (T + 8 Ziffern)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "T00000000"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [],
+          "text": "T2200012"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bT\\d{8}\\b",
+                "pattern_name": "Personalausweisnummer alt (T + 8 Ziffern)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer alt (T + 8 Ziffern)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "T22000129"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [],
+          "text": "T220001290"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bT\\d{8}\\b",
+                "pattern_name": "Personalausweisnummer alt (T + 8 Ziffern)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer alt (T + 8 Ziffern)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "T99999999"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+                "pattern_name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer nPA (ICAO charset + check digit)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "l01x00t44"
+        },
+        {
+          "entities_requested": [
+            "DE_ID_CARD"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_ID_CARD",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bT\\d{8}\\b",
+                "pattern_name": "Personalausweisnummer alt (T + 8 Ziffern)",
+                "recognizer": "DeIdCardRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeIdCardRecognizer` using pattern `Personalausweisnummer alt (T + 8 Ziffern)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "t22000129"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+            "regex": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+            "score": 0.4
+          },
+          {
+            "name": "Personalausweisnummer alt (T + 8 Ziffern)",
+            "regex": "\\bT\\d{8}\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "f8e29387f749",
+      "context_words": [
+        "ausweis",
+        "ausweisdokument",
+        "ausweisnummer",
+        "bundespersonalausweis",
+        "dokumentennummer",
+        "identity card",
+        "national id",
+        "neuer personalausweis",
+        "npa",
+        "pauwsg",
+        "personalausweis",
+        "personalausweisgesetz",
+        "personalausweisnummer",
+        "seriennummer"
+      ],
+      "supported_entities": [
+        "DE_ID_CARD"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

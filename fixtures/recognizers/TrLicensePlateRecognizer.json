@@ -1,0 +1,425 @@
+{
+  "case_count": 18,
+  "recognizer": "TrLicensePlateRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 18,
+      "cases": [
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "00 ABC 123"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "01 A 12"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "06 A 123"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "07 AB 123"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "16 B 1234"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "34 ABC 1234"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "34 abc 1234"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "34ABC1234"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "35 JK 12"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "81 A 12"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "82 ABC 123"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "99 ABC 123"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 13
+            }
+          ],
+          "text": "Araç plakası 34 ABC 1234 olarak kayıtlıdır."
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 14
+            }
+          ],
+          "text": "License plate 34 ABC 1234"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 6
+            },
+            {
+              "end": 30,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 21
+            }
+          ],
+          "text": "Plaka 34 ABC 1234 ve 06 JK 567"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "TR_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+                "pattern_name": "TR License Plate (space)",
+                "recognizer": "TrLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `TrLicensePlateRecognizer` using pattern `TR License Plate (space)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 15
+            }
+          ],
+          "text": "Plaka numarası 06 A 123 olarak kayıtlı"
+        },
+        {
+          "entities_requested": [
+            "TR_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "hello world"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "TR License Plate (space)",
+            "regex": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+            "score": 0.3
+          },
+          {
+            "name": "TR License Plate (hyphen)",
+            "regex": "\\b(0[1-9]|[1-7][0-9]|8[0-1])-[A-PR-VY-Z]{1,3}-\\d{2,4}\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "7abfd2ec5d8f",
+      "context_words": [
+        "araç plakası",
+        "kayıt",
+        "kayıt plakası",
+        "license plate",
+        "number plate",
+        "plaka",
+        "plaka numarası",
+        "plate",
+        "taşıt plakası",
+        "tr plaka"
+      ],
+      "supported_entities": [
+        "TR_LICENSE_PLATE"
+      ],
+      "supported_language": "tr"
+    }
+  ]
+}

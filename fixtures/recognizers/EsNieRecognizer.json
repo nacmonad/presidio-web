@@ -1,0 +1,330 @@
+{
+  "case_count": 15,
+  "recognizer": "EsNieRecognizer",
+  "variant_count": 2,
+  "variants": [
+    {
+      "case_count": 14,
+      "cases": [
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [],
+          "text": "58063915Q"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 10
+            }
+          ],
+          "text": "Mi NIE es X9613851N"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 55,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 45
+            }
+          ],
+          "text": "Mi Número de identificación de extranjero es Y8063915-Z"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [],
+          "text": "W8063915Q"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "X9613851N"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "Y8063915-Z"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [],
+          "text": "Y8063915Q"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "Y8063915Z"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [],
+          "text": "Y806391Q"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "Z8078221M"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "Z8078221M en mi NIE"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "x9613851n"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [],
+          "text": "x9613851q"
+        },
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_NIE",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+                "pattern_name": "NIE",
+                "recognizer": "EsNieRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsNieRecognizer` using pattern `NIE`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "z8078221m"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "NIE",
+            "regex": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "201292e94426",
+      "context_words": [
+        "NIE",
+        "número de identificación de extranjero"
+      ],
+      "supported_entities": [
+        "ES_NIE"
+      ],
+      "supported_language": "es"
+    },
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "ES_NIE"
+          ],
+          "results": [],
+          "text": "XABCDEFG"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "NIE_LOOSE",
+            "regex": "\\b[X-Z][0-9A-Za-z]{6}[A-Z]\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "daab3c68a6e3",
+      "context_words": [
+        "NIE",
+        "número de identificación de extranjero"
+      ],
+      "supported_entities": [
+        "ES_NIE"
+      ],
+      "supported_language": "es"
+    }
+  ]
+}

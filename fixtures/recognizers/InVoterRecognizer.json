@@ -1,0 +1,180 @@
+{
+  "case_count": 7,
+  "recognizer": "InVoterRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 7,
+      "cases": [
+        {
+          "entities_requested": [
+            "IN_VOTER"
+          ],
+          "results": [],
+          "text": "A8923571WZ"
+        },
+        {
+          "entities_requested": [
+            "IN_VOTER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_VOTER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b([A-Za-z]{1}[ABCDGHJKMNPRSYabcdghjkmnprsy]{1}[A-Za-z]{1}([0-9]){7})\\b",
+                "pattern_name": "VOTER",
+                "recognizer": "InVoterRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVoterRecognizer` using pattern `VOTER`",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "KSD1287349"
+        },
+        {
+          "entities_requested": [
+            "IN_VOTER"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "IN_VOTER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b([A-Za-z]{1}[ABCDGHJKMNPRSYabcdghjkmnprsy]{1}[A-Za-z]{1}([0-9]){7})\\b",
+                "pattern_name": "VOTER",
+                "recognizer": "InVoterRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVoterRecognizer` using pattern `VOTER`",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 23
+            }
+          ],
+          "text": "You can vote with your CPJ4467918 number"
+        },
+        {
+          "entities_requested": [
+            "IN_VOTER"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IN_VOTER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b([A-Za-z]{1}[ABCDGHJKMNPRSYabcdghjkmnprsy]{1}[A-Za-z]{1}([0-9]){7})\\b",
+                "pattern_name": "VOTER",
+                "recognizer": "InVoterRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVoterRecognizer` using pattern `VOTER`",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 10
+            }
+          ],
+          "text": "my voter: DBJ2289013"
+        },
+        {
+          "entities_requested": [
+            "IN_VOTER"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "IN_VOTER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b([A-Za-z]){3}([0-9]){7}\\b",
+                "pattern_name": "VOTER",
+                "recognizer": "InVoterRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVoterRecognizer` using pattern `VOTER`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 5
+            }
+          ],
+          "text": "this MUP5632811"
+        },
+        {
+          "entities_requested": [
+            "IN_VOTER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_VOTER",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b([A-Za-z]){3}([0-9]){7}\\b",
+                "pattern_name": "VOTER",
+                "recognizer": "InVoterRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVoterRecognizer` using pattern `VOTER`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "uzb2345117"
+        },
+        {
+          "entities_requested": [
+            "IN_VOTER"
+          ],
+          "results": [],
+          "text": "zxdf8923q1"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "VOTER",
+            "regex": "\\b([A-Za-z]{1}[ABCDGHJKMNPRSYabcdghjkmnprsy]{1}[A-Za-z]{1}([0-9]){7})\\b",
+            "score": 0.4
+          },
+          {
+            "name": "VOTER",
+            "regex": "\\b([A-Za-z]){3}([0-9]){7}\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "bcd50a4d1c68",
+      "context_words": [
+        "elector photo identity card",
+        "epic",
+        "voter"
+      ],
+      "supported_entities": [
+        "IN_VOTER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

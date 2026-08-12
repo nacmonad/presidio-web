@@ -1,0 +1,193 @@
+{
+  "case_count": 11,
+  "recognizer": "DeTaxIdRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 11,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [],
+          "text": "02345678901"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [],
+          "text": "11111111111"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [],
+          "text": "11112345678"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [],
+          "text": "12345678901"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_TAX_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-9]\\d{10}\\b",
+                "pattern_name": "Steueridentifikationsnummer (High)",
+                "recognizer": "DeTaxIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxIdRecognizer` using pattern `Steueridentifikationsnummer (High)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "12345678903"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [],
+          "text": "123456789030"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [],
+          "text": "98765432100"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_TAX_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-9]\\d{10}\\b",
+                "pattern_name": "Steueridentifikationsnummer (High)",
+                "recognizer": "DeTaxIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxIdRecognizer` using pattern `Steueridentifikationsnummer (High)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "98765432106"
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "DE_TAX_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-9]\\d{10}\\b",
+                "pattern_name": "Steueridentifikationsnummer (High)",
+                "recognizer": "DeTaxIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxIdRecognizer` using pattern `Steueridentifikationsnummer (High)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 6
+            }
+          ],
+          "text": "IdNr. 98765432106 liegt vor."
+        },
+        {
+          "entities_requested": [
+            "DE_TAX_ID"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "DE_TAX_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-9]\\d{10}\\b",
+                "pattern_name": "Steueridentifikationsnummer (High)",
+                "recognizer": "DeTaxIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeTaxIdRecognizer` using pattern `Steueridentifikationsnummer (High)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 17
+            }
+          ],
+          "text": "Meine Steuer-ID: 12345678903."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Steueridentifikationsnummer (High)",
+            "regex": "\\b[1-9]\\d{10}\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "462f909d8317",
+      "context_words": [
+        "bzst",
+        "idnr",
+        "persönliche identifikationsnummer",
+        "steuer identifikation",
+        "steuer-id",
+        "steuer-idnr",
+        "steuerid",
+        "steueridentifikationsnummer",
+        "steuerliche identifikation",
+        "steuerliche identifikationsnummer",
+        "steuernummer"
+      ],
+      "supported_entities": [
+        "DE_TAX_ID"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

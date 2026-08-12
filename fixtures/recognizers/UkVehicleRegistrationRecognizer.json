@@ -1,0 +1,496 @@
+{
+  "case_count": 27,
+  "recognizer": "UkVehicleRegistrationRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 27,
+      "cases": [
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[A-HJ-NPR-TV-Y]\\d{1,3}[- ]?[A-HJ-PR-Y][A-HJ-PR-Z]{2}\\b",
+                "pattern_name": "UK Vehicle Registration (prefix)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (prefix)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "A123 BCD"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AB00 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AB35 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AB49 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AB51 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AB51 AIB"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AB70 DEF"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AB80 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.15,
+                "pattern": "\\b[A-HJ-PR-Z]{3}[- ]?\\d{1,3}[- ]?[A-HJ-NPR-TV-Y]\\b",
+                "pattern_name": "UK Vehicle Registration (suffix)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 0.15,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (suffix)`",
+                "validation_result": null
+              },
+              "score": 0.15,
+              "start": 0
+            }
+          ],
+          "text": "ABC 123D"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "ABC 123I"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "ABC 123Z"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 6,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.15,
+                "pattern": "\\b[A-HJ-PR-Z]{3}[- ]?\\d{1,3}[- ]?[A-HJ-NPR-TV-Y]\\b",
+                "pattern_name": "UK Vehicle Registration (suffix)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 0.15,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (suffix)`",
+                "validation_result": null
+              },
+              "score": 0.15,
+              "start": 0
+            }
+          ],
+          "text": "ABC 1D"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "AQ51 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BD62XYZ"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.15,
+                "pattern": "\\b[A-HJ-PR-Z]{3}[- ]?\\d{1,3}[- ]?[A-HJ-NPR-TV-Y]\\b",
+                "pattern_name": "UK Vehicle Registration (suffix)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 0.15,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (suffix)`",
+                "validation_result": null
+              },
+              "score": 0.15,
+              "start": 0
+            }
+          ],
+          "text": "DEF456G"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "I123 BCD"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "IB51 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 6,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[A-HJ-NPR-TV-Y]\\d{1,3}[- ]?[A-HJ-PR-Y][A-HJ-PR-Z]{2}\\b",
+                "pattern_name": "UK Vehicle Registration (prefix)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (prefix)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "K1 ABC"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "LN14-HGT"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[A-HJ-NPR-TV-Y]\\d{1,3}[- ]?[A-HJ-PR-Y][A-HJ-PR-Z]{2}\\b",
+                "pattern_name": "UK Vehicle Registration (prefix)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (prefix)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "M456DEF"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 14
+            }
+          ],
+          "text": "My car reg is AB51 ABC and it expires"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "O123 BCD"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 9
+            },
+            {
+              "end": 29,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 22
+            }
+          ],
+          "text": "Vehicles AB51 ABC and BD62XYZ were seen"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "XXXAB51ABCYYY"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "UK_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+                "pattern_name": "UK Vehicle Registration (current)",
+                "recognizer": "UkVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkVehicleRegistrationRecognizer` using pattern `UK Vehicle Registration (current)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "aa02 aaa"
+        },
+        {
+          "entities_requested": [
+            "UK_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "hello world"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "UK Vehicle Registration (current)",
+            "regex": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+            "score": 0.3
+          },
+          {
+            "name": "UK Vehicle Registration (prefix)",
+            "regex": "\\b[A-HJ-NPR-TV-Y]\\d{1,3}[- ]?[A-HJ-PR-Y][A-HJ-PR-Z]{2}\\b",
+            "score": 0.2
+          },
+          {
+            "name": "UK Vehicle Registration (suffix)",
+            "regex": "\\b[A-HJ-PR-Z]{3}[- ]?\\d{1,3}[- ]?[A-HJ-NPR-TV-Y]\\b",
+            "score": 0.15
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "83c304c1b740",
+      "context_words": [
+        "car",
+        "dvla",
+        "insured vehicle",
+        "licence plate",
+        "license plate",
+        "logbook",
+        "mot",
+        "number plate",
+        "reg",
+        "registration",
+        "v5c",
+        "vehicle",
+        "vrn"
+      ],
+      "supported_entities": [
+        "UK_VEHICLE_REGISTRATION"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

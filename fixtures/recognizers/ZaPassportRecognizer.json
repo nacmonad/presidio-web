@@ -1,0 +1,217 @@
+{
+  "case_count": 10,
+  "recognizer": "ZaPassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 10,
+      "cases": [
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [],
+          "text": "A1234567"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [],
+          "text": "A123456789"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ZA_PASSPORT",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[ADMT]\\d{8}\\b",
+                "pattern_name": "South African Passport",
+                "recognizer": "ZaPassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaPassportRecognizer` using pattern `South African Passport`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "A34855903"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [],
+          "text": "B12345678"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ZA_PASSPORT",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[ADMT]\\d{8}\\b",
+                "pattern_name": "South African Passport",
+                "recognizer": "ZaPassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaPassportRecognizer` using pattern `South African Passport`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "D12345678"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "ZA_PASSPORT",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[ADMT]\\d{8}\\b",
+                "pattern_name": "South African Passport",
+                "recognizer": "ZaPassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaPassportRecognizer` using pattern `South African Passport`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 20
+            }
+          ],
+          "text": "DHA travel document T99887766"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ZA_PASSPORT",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[ADMT]\\d{8}\\b",
+                "pattern_name": "South African Passport",
+                "recognizer": "ZaPassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaPassportRecognizer` using pattern `South African Passport`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "M87654321"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "ZA_PASSPORT",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[ADMT]\\d{8}\\b",
+                "pattern_name": "South African Passport",
+                "recognizer": "ZaPassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaPassportRecognizer` using pattern `South African Passport`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 16
+            }
+          ],
+          "text": "Passport number A19299317 on file."
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ZA_PASSPORT",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[ADMT]\\d{8}\\b",
+                "pattern_name": "South African Passport",
+                "recognizer": "ZaPassportRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaPassportRecognizer` using pattern `South African Passport`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "T11223344"
+        },
+        {
+          "entities_requested": [
+            "ZA_PASSPORT"
+          ],
+          "results": [],
+          "text": "X12345678"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "South African Passport",
+            "regex": "\\b[ADMT]\\d{8}\\b",
+            "score": 0.2
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "8962f8076f77",
+      "context_words": [
+        "dha",
+        "passport",
+        "passport number",
+        "rsa passport",
+        "south african passport",
+        "travel document"
+      ],
+      "supported_entities": [
+        "ZA_PASSPORT"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

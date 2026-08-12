@@ -1,0 +1,307 @@
+{
+  "case_count": 17,
+  "recognizer": "UsMbiRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 17,
+      "cases": [
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "12G4-TE5-MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1BG4-TE5-MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1EG4-LE5-MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1EG4-TE5-MI73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (medium)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "1EG4-TE5-MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1EG4-TE5-OK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1EG4-ZE5-MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1EG4TE5MK7"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (weak)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (weak)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "1EG4TE5MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1EG4TE5MK734"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "1SG4-TE5-MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (medium)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "1eg4-te5-mk73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (medium)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "9XX9-XX9-XX99"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [],
+          "text": "AEG4-TE5-MK73"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (medium)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 13
+            }
+          ],
+          "text": "Medicare ID: 3CD5-FG7-HJ89"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (medium)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 8
+            },
+            {
+              "end": 39,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (medium)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 26
+            }
+          ],
+          "text": "Patient 1EG4-TE5-MK73 and 2AG9-XC4-NN22"
+        },
+        {
+          "entities_requested": [
+            "US_MBI"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "US_MBI",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+                "pattern_name": "MBI (weak)",
+                "recognizer": "UsMbiRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsMbiRecognizer` using pattern `MBI (weak)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 11
+            }
+          ],
+          "text": "The MBI is 4EF6GH8JK12 for this patient"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "MBI (weak)",
+            "regex": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+            "score": 0.3
+          },
+          {
+            "name": "MBI (medium)",
+            "regex": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "e60d814fb472",
+      "context_words": [
+        "beneficiary",
+        "cms",
+        "hic",
+        "hicn",
+        "mbi",
+        "medicaid",
+        "medicare"
+      ],
+      "supported_entities": [
+        "US_MBI"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

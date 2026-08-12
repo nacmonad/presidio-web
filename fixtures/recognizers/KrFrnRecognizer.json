@@ -1,0 +1,345 @@
+{
+  "case_count": 18,
+  "recognizer": "KrFrnRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 18,
+      "cases": [
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "000402-2214431"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "000505-7637892"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "0005056637892"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "001332-1234567"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "0013321234567"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "050912-6000012"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "0509126000012"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "051102-9234110"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "760413-1212134"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "911124-5678901"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "911124-5678906"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "9111245678901"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "9111245678906"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "960111-10214131"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "960121+1021413"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [],
+          "text": "960303-0021413"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "His FRN is 9111245678906"
+        },
+        {
+          "entities_requested": [
+            "KR_FRN"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "KR_FRN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+                "pattern_name": "FRN (Medium)",
+                "recognizer": "KrFrnRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrFrnRecognizer` using pattern `FRN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 18
+            }
+          ],
+          "text": "His Korean FRN is 911124-5678901"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "FRN (Medium)",
+            "regex": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "a70dcd3b4eef",
+      "context_words": [
+        "FRN",
+        "Foreigner Registration Number",
+        "Korean FRN",
+        "Korean Foreigner Registration Number",
+        "외국인등록번호",
+        "외국인번호"
+      ],
+      "supported_entities": [
+        "KR_FRN"
+      ],
+      "supported_language": "ko"
+    }
+  ]
+}

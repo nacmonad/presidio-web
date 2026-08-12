@@ -1,0 +1,439 @@
+{
+  "case_count": 17,
+  "recognizer": "DeKfzRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 17,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [],
+          "text": "B 1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "B AB 1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}-\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Bindestrich)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Bindestrich)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "B-AB-1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [],
+          "text": "BAB1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [],
+          "text": "BXYZ AB 1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 38,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 29
+            }
+          ],
+          "text": "Das Fahrzeug mit Kennzeichen B AB 1234 wurde gesehen."
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "HH AB 1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}-\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Bindestrich)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Bindestrich)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "HH-AB-1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "KA EF 12H"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}-\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Bindestrich)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Bindestrich)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 13
+            }
+          ],
+          "text": "Kennzeichen: HH-AB-1234."
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "M XY 999"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}-\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Bindestrich)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Bindestrich)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "M-XY-999"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "MIL E 1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "MIL EF 1234E"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "S AB 12E"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "b ab 1234"
+        },
+        {
+          "entities_requested": [
+            "DE_KFZ"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "DE_KFZ",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+                "pattern_name": "KFZ-Kennzeichen (mit Leerzeichen)",
+                "recognizer": "DeKfzRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeKfzRecognizer` using pattern `KFZ-Kennzeichen (mit Leerzeichen)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "m xy 999"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "KFZ-Kennzeichen (mit Leerzeichen)",
+            "regex": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+            "score": 0.3
+          },
+          {
+            "name": "KFZ-Kennzeichen (mit Bindestrich)",
+            "regex": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}-\\d{1,4}[EH]?(?!\\w)",
+            "score": 0.3
+          },
+          {
+            "name": "KFZ-Kennzeichen (Bindestrich + Leerzeichen)",
+            "regex": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+            "score": 0.3
+          },
+          {
+            "name": "KFZ-Kennzeichen (ASCII only, mit Leerzeichen)",
+            "regex": "(?<![\\w-])[A-Z]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+            "score": 0.2
+          },
+          {
+            "name": "KFZ-Kennzeichen (ASCII only, Bindestrich + Leerzeichen)",
+            "regex": "(?<![\\w-])[A-Z]{1,3}-[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+            "score": 0.2
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "0984cbc2e5b7",
+      "context_words": [
+        "amtliches kennzeichen",
+        "auto",
+        "fahrzeug",
+        "fahrzeugbrief",
+        "fahrzeugkennzeichen",
+        "fahrzeugschein",
+        "kennzeichen",
+        "kfz",
+        "kfz-kennzeichen",
+        "kraftfahrzeugkennzeichen",
+        "lkw",
+        "nummernschild",
+        "pkw",
+        "zulassung",
+        "zulassungsbescheinigung"
+      ],
+      "supported_entities": [
+        "DE_KFZ"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

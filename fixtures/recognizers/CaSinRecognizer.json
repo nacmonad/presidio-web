@@ -1,0 +1,349 @@
+{
+  "case_count": 20,
+  "recognizer": "CaSinRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 20,
+      "cases": [
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "046 454 286"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "046 454-286"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "046-454 286"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "111 111 111"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+                "pattern_name": "SIN (medium)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "130 692 544"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "130 692 545"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "13069254"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[1-79]\\d{8}\\b",
+                "pattern_name": "SIN (weak)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "130692544"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "1306925440"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "130692545"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+                "pattern_name": "SIN (medium)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "347-677-452"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+                "pattern_name": "SIN (medium)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "435 418 165"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "435-418-166"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[1-79]\\d{8}\\b",
+                "pattern_name": "SIN (weak)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "550090112"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+                "pattern_name": "SIN (medium)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "731-530-150"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "812 345 678"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+                "pattern_name": "SIN (medium)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "948 584 792"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [],
+          "text": "999 999 999"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+                "pattern_name": "SIN (medium)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 9
+            }
+          ],
+          "text": "mon NAS: 258 933 688"
+        },
+        {
+          "entities_requested": [
+            "CA_SIN"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "CA_SIN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+                "pattern_name": "SIN (medium)",
+                "recognizer": "CaSinRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaSinRecognizer` using pattern `SIN (medium)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 10
+            }
+          ],
+          "text": "my SIN is 130-692-544"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "SIN (weak)",
+            "regex": "\\b[1-79]\\d{8}\\b",
+            "score": 0.05
+          },
+          {
+            "name": "SIN (medium)",
+            "regex": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "37df17a27c73",
+      "context_words": [
+        "assurance sociale",
+        "canada",
+        "nas",
+        "numéro d'assurance sociale",
+        "numéro nas",
+        "sin",
+        "sin number",
+        "social insurance",
+        "social insurance number"
+      ],
+      "supported_entities": [
+        "CA_SIN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

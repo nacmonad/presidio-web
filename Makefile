@@ -1,0 +1,30 @@
+ROOT     := $(shell pwd)
+VENV     := $(ROOT)/.venv
+PY       := $(VENV)/bin/python
+ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
+RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
+
+.PHONY: oracle venv capture normalize clean
+
+## Regenerate the differential-testing corpus from scratch.
+oracle: venv capture normalize
+
+venv:
+	@test -d $(VENV) || uv venv --python 3.12 $(VENV)
+	@# Install Presidio from the pinned submodule, never PyPI: the oracle and the
+	@# reference source must not be able to drift.
+	@VIRTUAL_ENV=$(VENV) uv pip install -q -e $(ANALYZER) pytest
+
+capture:
+	@mkdir -p $(dir $(RAW))
+	@cd $(ANALYZER) && \
+		PYTHONPATH=$(ROOT)/tools/oracle \
+		PRESIDIO_ORACLE_OUT=$(RAW) \
+		$(PY) -m pytest tests/ -p presidio_oracle.plugin -q --continue-on-collection-errors \
+		|| true
+
+normalize:
+	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.normalize
+
+clean:
+	rm -rf $(VENV) $(dir $(RAW))

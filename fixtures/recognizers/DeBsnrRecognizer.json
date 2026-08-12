@@ -1,0 +1,277 @@
+{
+  "case_count": 12,
+  "recognizer": "DeBsnrRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 12,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [],
+          "text": "000000000"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [],
+          "text": "02123456"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "021234568"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [],
+          "text": "0212345689"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [],
+          "text": "02123456A"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "051234567"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "351234567"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "521234567"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "711234567"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "991234567"
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 5
+            }
+          ],
+          "text": "BSNR 711234567 der Praxis."
+        },
+        {
+          "entities_requested": [
+            "DE_BSNR"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "DE_BSNR",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{9}\\b",
+                "pattern_name": "Betriebsstättennummer BSNR (9 digits)",
+                "recognizer": "DeBsnrRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeBsnrRecognizer` using pattern `Betriebsstättennummer BSNR (9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 23
+            }
+          ],
+          "text": "Betriebsstättennummer: 021234568"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Betriebsstättennummer BSNR (9 digits)",
+            "regex": "\\b\\d{9}\\b",
+            "score": 0.2
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "1b5137bfca58",
+      "context_words": [
+        "arztpraxis",
+        "behandlungsort",
+        "betriebsstätte",
+        "betriebsstätten-nummer",
+        "betriebsstättennummer",
+        "bsnr",
+        "hauptbetriebsstätte",
+        "kassenärztliche vereinigung",
+        "kv nummer",
+        "kv-nummer",
+        "nebenbetriebsstätte",
+        "praxis",
+        "praxisadresse",
+        "praxisnummer",
+        "praxisstandort",
+        "vertragsarztpraxis"
+      ],
+      "supported_entities": [
+        "DE_BSNR"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

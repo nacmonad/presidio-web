@@ -1,0 +1,666 @@
+{
+  "case_count": 29,
+  "recognizer": "DeVatIdRecognizer",
+  "variant_count": 2,
+  "variants": [
+    {
+      "case_count": 7,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "AT123456789"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "DE100000001"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "DE12345678"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "DE123456789"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE129273398"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE136695976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "DE987654321"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+            "regex": "\\bDE\\d{9}\\b",
+            "score": 0.5
+          },
+          {
+            "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+            "regex": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+            "score": 0.4
+          }
+        ],
+        "strict_checksum": true,
+        "version": "0.0.1"
+      },
+      "config_hash": "305dfa744e57",
+      "context_words": [
+        "bundeszentralamt für steuern",
+        "bzst",
+        "finanzamt",
+        "invoice",
+        "mehrwertsteuer",
+        "rechnung",
+        "steueridentifikation",
+        "umsatzsteuer-id",
+        "umsatzsteuer-identifikationsnummer",
+        "umsatzsteueridentifikationsnummer",
+        "ust-id",
+        "ust-idnr",
+        "ustidnr",
+        "vat",
+        "vat id",
+        "vat-id"
+      ],
+      "supported_entities": [
+        "DE_VAT_ID"
+      ],
+      "supported_language": "de"
+    },
+    {
+      "case_count": 22,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "AT123456789"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 15
+            }
+          ],
+          "text": "Bitte angeben: DE129273398 auf der Rechnung."
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE 129 273 398"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE 136 695 976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE 136-695.976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE 136695976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE-136-695-976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE.136.695.976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "DE100000001"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE111111117"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "DE12345678"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE123456788"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "DE123456789"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "DE1234567890"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE129273398"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DE136695976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "DE987654321"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [],
+          "text": "FR12345678901"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 19
+            }
+          ],
+          "text": "Rechnung USt-IdNr. DE 136 695 976 von Beispiel GmbH"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "USt-IdNr.: DE136695976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "de 136 695 976"
+        },
+        {
+          "entities_requested": [
+            "DE_VAT_ID"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "DE_VAT_ID",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\bDE\\d{9}\\b",
+                "pattern_name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+                "recognizer": "DeVatIdRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeVatIdRecognizer` using pattern `Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "de136695976"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+            "regex": "\\bDE\\d{9}\\b",
+            "score": 0.5
+          },
+          {
+            "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+            "regex": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+            "score": 0.4
+          }
+        ],
+        "strict_checksum": false,
+        "version": "0.0.1"
+      },
+      "config_hash": "b786bbaccf79",
+      "context_words": [
+        "bundeszentralamt für steuern",
+        "bzst",
+        "finanzamt",
+        "invoice",
+        "mehrwertsteuer",
+        "rechnung",
+        "steueridentifikation",
+        "umsatzsteuer-id",
+        "umsatzsteuer-identifikationsnummer",
+        "umsatzsteueridentifikationsnummer",
+        "ust-id",
+        "ust-idnr",
+        "ustidnr",
+        "vat",
+        "vat id",
+        "vat-id"
+      ],
+      "supported_entities": [
+        "DE_VAT_ID"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

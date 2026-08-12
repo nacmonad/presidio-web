@@ -1,0 +1,933 @@
+{
+  "case_count": 40,
+  "recognizer": "DateRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 40,
+      "cases": [
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "2024-00-15T14:30:00Z"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 0
+            }
+          ],
+          "text": "2024-03-15T14:30Z"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "2024-12-00T14:30Z"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "2024-12-32T14:30Z"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "2024-13-15T14:30:00Z"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-\\d{4})\\b",
+                "pattern_name": "mm-dd-yyyy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm-dd-yyyy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "5-20-2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-\\d{4})\\b",
+                "pattern_name": "mm-dd-yyyy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm-dd-yyyy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "5-20-2021 is today."
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is\n2024-03-15T14:30:00+02:00 or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is\r2024-12-31T23:59:59+00:00 or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC))\\b",
+                "pattern_name": "dd-MMM or dd-MMM",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd-MMM or dd-MMM`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 05-May"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{4})\\b",
+                "pattern_name": "mm/yyyy or m/yyyy",
+                "recognizer": "DateRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/yyyy or m/yyyy`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 9
+            }
+          ],
+          "text": "Today is 05/2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{2})\\b",
+                "pattern_name": "mm/yy or m/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/yy or m/yy`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 9
+            }
+          ],
+          "text": "Today is 05/21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "mm/dd/yyyy or mm/dd/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/dd/yyyy or mm/dd/yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 05/21/21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(\\d{4}-([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1]))\\b",
+                "pattern_name": "yyyy-mm-dd",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `yyyy-mm-dd`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 2021-05-21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is 2024-03-15T14:30:00-05:00 or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is 2024-03-15T14:30:00.123Z, or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is 2024-03-15T14:30:00Z\r or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is 2024-03-15T14:30Z\n or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 38,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is 2024-06-05T09:15:30.500-07:00 or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC))\\b",
+                "pattern_name": "dd-MMM or dd-MMM",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd-MMM or dd-MMM`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 21-May"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])\\.([1-9]|0[1-9]|1[0-2])\\.(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "dd.mm.yyyy or dd.mm.yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd.mm.yyyy or dd.mm.yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 21.5.2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])\\.([1-9]|0[1-9]|1[0-2])\\.(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "dd.mm.yyyy or dd.mm.yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd.mm.yyyy or dd.mm.yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 21.5.21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/([1-9]|0[1-9]|1[0-2])/(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "dd/mm/yyyy or dd/mm/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd/mm/yyyy or dd/mm/yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 21/05/21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/([1-9]|0[1-9]|1[0-2])/(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "dd/mm/yyyy or dd/mm/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd/mm/yyyy or dd/mm/yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 21/5/21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-\\d{4})\\b",
+                "pattern_name": "mm-dd-yyyy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm-dd-yyyy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 5-20-2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "dd-MMM-yyyy or dd-MMM-yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd-MMM-yyyy or dd-MMM-yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 5-MAY-2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "dd-MMM-yyyy or dd-MMM-yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `dd-MMM-yyyy or dd-MMM-yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 5-May-2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "mm/dd/yyyy or mm/dd/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/dd/yyyy or mm/dd/yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 5/20/2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{4})\\b",
+                "pattern_name": "mm/yyyy or m/yyyy",
+                "recognizer": "DateRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/yyyy or m/yyyy`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 9
+            }
+          ],
+          "text": "Today is 5/2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{2})\\b",
+                "pattern_name": "mm/yy or m/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/yy or m/yy`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 9
+            }
+          ],
+          "text": "Today is 5/21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "mm/dd/yyyy or mm/dd/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/dd/yyyy or mm/dd/yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is 5/21/21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b((JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "MMM-yyyy or MMM-yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `MMM-yyyy or MMM-yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is May-2021"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b((JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+                "pattern_name": "MMM-yyyy or MMM-yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `MMM-yyyy or MMM-yy`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Today is May-21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 36,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.8,
+                "pattern": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+                "pattern_name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+                "recognizer": "DateRecognizer",
+                "score": 0.8,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)`",
+                "validation_result": null
+              },
+              "score": 0.8,
+              "start": 9
+            }
+          ],
+          "text": "Today is,2024-03-15T14:30:00.123456Z or not?"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{2})\\b",
+                "pattern_name": "mm/yy or m/yy",
+                "recognizer": "DateRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DateRecognizer` using pattern `mm/yy or m/yy`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 9
+            }
+          ],
+          "text": "Today is,5/21,and it's sunny"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "Today is2024-03-15T14:30:00+02:00"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "Today is2024-03-15T14:30Z"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "Today is2024-06-05T09:15:30.500-07:00"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "Today is5/21"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "results": [],
+          "text": "Today is5/21and it's sunny"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+            "regex": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+            "score": 0.8
+          },
+          {
+            "name": "mm/dd/yyyy or mm/dd/yy",
+            "regex": "\\b(([1-9]|0[1-9]|1[0-2])/([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/(\\d{4}|\\d{2}))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "dd/mm/yyyy or dd/mm/yy",
+            "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/([1-9]|0[1-9]|1[0-2])/(\\d{4}|\\d{2}))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "yyyy/mm/dd",
+            "regex": "\\b(\\d{4}/([1-9]|0[1-9]|1[0-2])/([1-9]|0[1-9]|[1-2][0-9]|3[0-1]))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "mm-dd-yyyy",
+            "regex": "\\b(([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-\\d{4})\\b",
+            "score": 0.6
+          },
+          {
+            "name": "dd-mm-yyyy",
+            "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-([1-9]|0[1-9]|1[0-2])-\\d{4})\\b",
+            "score": 0.6
+          },
+          {
+            "name": "yyyy-mm-dd",
+            "regex": "\\b(\\d{4}-([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1]))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "dd.mm.yyyy or dd.mm.yy",
+            "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])\\.([1-9]|0[1-9]|1[0-2])\\.(\\d{4}|\\d{2}))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "dd-MMM-yyyy or dd-MMM-yy",
+            "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "MMM-yyyy or MMM-yy",
+            "regex": "\\b((JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "dd-MMM or dd-MMM",
+            "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC))\\b",
+            "score": 0.6
+          },
+          {
+            "name": "mm/yyyy or m/yyyy",
+            "regex": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{4})\\b",
+            "score": 0.2
+          },
+          {
+            "name": "mm/yy or m/yy",
+            "regex": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{2})\\b",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "f8bd512bab3c",
+      "context_words": [
+        "birthday",
+        "date"
+      ],
+      "supported_entities": [
+        "DATE_TIME"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

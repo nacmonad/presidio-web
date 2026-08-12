@@ -1,0 +1,124 @@
+{
+  "case_count": 4,
+  "recognizer": "UsBankRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 4,
+      "cases": [
+        {
+          "entities_requested": [
+            "US_BANK_NUMBER"
+          ],
+          "results": [],
+          "text": "1234567"
+        },
+        {
+          "entities_requested": [
+            "US_BANK_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "US_BANK_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[0-9]{8,17}\\b",
+                "pattern_name": "Bank Account (weak)",
+                "recognizer": "UsBankRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsBankRecognizer` using pattern `Bank Account (weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "945456787654"
+        },
+        {
+          "entities_requested": [
+            "US_BANK_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "US_BANK_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[0-9]{8,17}\\b",
+                "pattern_name": "Bank Account (weak)",
+                "recognizer": "UsBankRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsBankRecognizer` using pattern `Bank Account (weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 26
+            }
+          ],
+          "text": "my bank account number is 912803456"
+        },
+        {
+          "entities_requested": [
+            "US_BANK_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 38,
+              "entity_type": "US_BANK_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[0-9]{8,17}\\b",
+                "pattern_name": "Bank Account (weak)",
+                "recognizer": "UsBankRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsBankRecognizer` using pattern `Bank Account (weak)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 29
+            }
+          ],
+          "text": "my banking account number is 912803456"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Bank Account (weak)",
+            "regex": "\\b[0-9]{8,17}\\b",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "f39f37872339",
+      "context_words": [
+        "account",
+        "account#",
+        "acct",
+        "bank",
+        "check",
+        "debit",
+        "save"
+      ],
+      "supported_entities": [
+        "US_BANK_NUMBER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

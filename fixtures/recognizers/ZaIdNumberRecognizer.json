@@ -1,0 +1,254 @@
+{
+  "case_count": 15,
+  "recognizer": "ZaIdNumberRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 15,
+      "cases": [
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "1234567890123"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "8001015000076"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "ZA_ID_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{10}[0-2][89]\\d\\b",
+                "pattern_name": "South African ID Number",
+                "recognizer": "ZaIdNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIdNumberRecognizer` using pattern `South African ID Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "8001015000086"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "8001015009086"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "ZA_ID_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{10}[0-2][89]\\d\\b",
+                "pattern_name": "South African ID Number",
+                "recognizer": "ZaIdNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIdNumberRecognizer` using pattern `South African ID Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "8001015009087"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "8001015009176"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "9902294321191"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "9913326789285"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "AB8001015009087CD"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "ID 80010150090"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 36,
+              "entity_type": "ZA_ID_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{10}[0-2][89]\\d\\b",
+                "pattern_name": "South African ID Number",
+                "recognizer": "ZaIdNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIdNumberRecognizer` using pattern `South African ID Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 23
+            }
+          ],
+          "text": "My South African ID is 9202201234088."
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 39,
+              "entity_type": "ZA_ID_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{10}[0-2][89]\\d\\b",
+                "pattern_name": "South African ID Number",
+                "recognizer": "ZaIdNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIdNumberRecognizer` using pattern `South African ID Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 26
+            }
+          ],
+          "text": "Permanent resident number 9912316789285 is on file."
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "ZA_ID_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{10}[0-2][89]\\d\\b",
+                "pattern_name": "South African ID Number",
+                "recognizer": "ZaIdNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIdNumberRecognizer` using pattern `South African ID Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 8
+            }
+          ],
+          "text": "RSA ID: 0002294321191"
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "ZA_ID_NUMBER",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b\\d{10}[0-2][89]\\d\\b",
+                "pattern_name": "South African ID Number",
+                "recognizer": "ZaIdNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIdNumberRecognizer` using pattern `South African ID Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 18
+            }
+          ],
+          "text": "Refugee ID number 0001015002288 is on file."
+        },
+        {
+          "entities_requested": [
+            "ZA_ID_NUMBER"
+          ],
+          "results": [],
+          "text": "SA ID 80010150090870"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "South African ID Number",
+            "regex": "\\b\\d{10}[0-2][89]\\d\\b",
+            "score": 0.2
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "28f9082acf99",
+      "context_words": [
+        "id",
+        "id number",
+        "identity",
+        "identity number",
+        "national id",
+        "rsa id",
+        "smart id",
+        "south african id"
+      ],
+      "supported_entities": [
+        "ZA_ID_NUMBER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

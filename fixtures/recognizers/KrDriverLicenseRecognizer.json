@@ -1,0 +1,180 @@
+{
+  "case_count": 10,
+  "recognizer": "KrDriverLicenseRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 10,
+      "cases": [
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "11-22-12345-12"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "11-22-123456-1"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "KR_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<!\\d)(\\d{2})[- ]?(\\d{2})[- ]?(\\d{6})[- ]?(\\d{2})(?!\\d)",
+                "pattern_name": "Driver License (very weak)",
+                "recognizer": "KrDriverLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrDriverLicenseRecognizer` using pattern `Driver License (very weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "11-22-123456-12"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "11-22-123456-123"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "11-22-123A56-12"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "111-22-123456-12"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "KR_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<!\\d)(\\d{2})[- ]?(\\d{2})[- ]?(\\d{6})[- ]?(\\d{2})(?!\\d)",
+                "pattern_name": "Driver License (very weak)",
+                "recognizer": "KrDriverLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrDriverLicenseRecognizer` using pattern `Driver License (very weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "112212345612"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "KR_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<!\\d)(\\d{2})[- ]?(\\d{2})[- ]?(\\d{6})[- ]?(\\d{2})(?!\\d)",
+                "pattern_name": "Driver License (very weak)",
+                "recognizer": "KrDriverLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrDriverLicenseRecognizer` using pattern `Driver License (very weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "28 22 123456 12"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "99-22-123456-12"
+        },
+        {
+          "entities_requested": [
+            "KR_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "KR_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<!\\d)(\\d{2})[- ]?(\\d{2})[- ]?(\\d{6})[- ]?(\\d{2})(?!\\d)",
+                "pattern_name": "Driver License (very weak)",
+                "recognizer": "KrDriverLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrDriverLicenseRecognizer` using pattern `Driver License (very weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 14
+            }
+          ],
+          "text": "My license is 13-22-123456-12"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Driver License (very weak)",
+            "regex": "(?<!\\d)(\\d{2})[- ]?(\\d{2})[- ]?(\\d{6})[- ]?(\\d{2})(?!\\d)",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "694580940929",
+      "context_words": [
+        "Korean driver license",
+        "Korean driver's license",
+        "면허번호",
+        "운전면허",
+        "운전면허번호"
+      ],
+      "supported_entities": [
+        "KR_DRIVER_LICENSE"
+      ],
+      "supported_language": "ko"
+    }
+  ]
+}

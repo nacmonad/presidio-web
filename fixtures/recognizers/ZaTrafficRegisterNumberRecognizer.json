@@ -1,0 +1,110 @@
+{
+  "case_count": 5,
+  "recognizer": "ZaTrafficRegisterNumberRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 5,
+      "cases": [
+        {
+          "entities_requested": [
+            "ZA_TRAFFIC_REGISTER_NUMBER"
+          ],
+          "results": [],
+          "text": "123456789012"
+        },
+        {
+          "entities_requested": [
+            "ZA_TRAFFIC_REGISTER_NUMBER"
+          ],
+          "results": [],
+          "text": "12345678901234"
+        },
+        {
+          "entities_requested": [
+            "ZA_TRAFFIC_REGISTER_NUMBER"
+          ],
+          "results": [],
+          "text": "8001015009087"
+        },
+        {
+          "entities_requested": [
+            "ZA_TRAFFIC_REGISTER_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 37,
+              "entity_type": "ZA_TRAFFIC_REGISTER_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b\\d{13}\\b",
+                "pattern_name": "South African Traffic Register Number",
+                "recognizer": "ZaTrafficRegisterNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaTrafficRegisterNumberRecognizer` using pattern `South African Traffic Register Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 24
+            }
+          ],
+          "text": "Traffic register number 1234567890123 is on file."
+        },
+        {
+          "entities_requested": [
+            "ZA_TRAFFIC_REGISTER_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "ZA_TRAFFIC_REGISTER_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b\\d{13}\\b",
+                "pattern_name": "South African Traffic Register Number",
+                "recognizer": "ZaTrafficRegisterNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaTrafficRegisterNumberRecognizer` using pattern `South African Traffic Register Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "eNaTIS TRN 6001015000076 recorded."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "South African Traffic Register Number",
+            "regex": "\\b\\d{13}\\b",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "5b538412e983",
+      "context_words": [
+        "enatis",
+        "natis",
+        "traffic register",
+        "traffic register number",
+        "trn",
+        "vehicle register"
+      ],
+      "supported_entities": [
+        "ZA_TRAFFIC_REGISTER_NUMBER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

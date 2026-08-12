@@ -1,0 +1,215 @@
+{
+  "case_count": 8,
+  "recognizer": "EmailRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 8,
+      "cases": [
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "EMAIL_ADDRESS",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+                "pattern_name": "Email (Medium)",
+                "recognizer": "EmailRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EmailRecognizer` using pattern `Email (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "a@xn--d1acufc.xn--p1ai"
+        },
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "EMAIL_ADDRESS",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+                "pattern_name": "Email (Medium)",
+                "recognizer": "EmailRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EmailRecognizer` using pattern `Email (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "info@presidio.site"
+        },
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 38,
+              "entity_type": "EMAIL_ADDRESS",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+                "pattern_name": "Email (Medium)",
+                "recognizer": "EmailRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EmailRecognizer` using pattern `Email (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 20
+            }
+          ],
+          "text": "my email address is info@presidio.site"
+        },
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [],
+          "text": "my email is info@presidio."
+        },
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "EMAIL_ADDRESS",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+                "pattern_name": "Email (Medium)",
+                "recognizer": "EmailRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EmailRecognizer` using pattern `Email (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 12
+            }
+          ],
+          "text": "my email is user@xn--80ak6aa92e.com today"
+        },
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [],
+          "text": "this is not an email: hello-world here"
+        },
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 43,
+              "entity_type": "EMAIL_ADDRESS",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+                "pattern_name": "Email (Medium)",
+                "recognizer": "EmailRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EmailRecognizer` using pattern `Email (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 25
+            },
+            {
+              "end": 72,
+              "entity_type": "EMAIL_ADDRESS",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+                "pattern_name": "Email (Medium)",
+                "recognizer": "EmailRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EmailRecognizer` using pattern `Email (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 47
+            }
+          ],
+          "text": "try one of these emails: info@presidio.site or anotherinfo@presidio.site"
+        },
+        {
+          "entities_requested": [
+            "EMAIL_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "EMAIL_ADDRESS",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+                "pattern_name": "Email (Medium)",
+                "recognizer": "EmailRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EmailRecognizer` using pattern `Email (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "user@xn--80ak6aa92e.com"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Email (Medium)",
+            "regex": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "c9c4b06857e6",
+      "context_words": [
+        "email"
+      ],
+      "supported_entities": [
+        "EMAIL_ADDRESS"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

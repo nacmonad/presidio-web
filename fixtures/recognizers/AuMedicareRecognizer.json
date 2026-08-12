@@ -1,0 +1,124 @@
+{
+  "case_count": 7,
+  "recognizer": "AuMedicareRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 7,
+      "cases": [
+        {
+          "entities_requested": [
+            "AU_MEDICARE"
+          ],
+          "results": [],
+          "text": "123 456\n789"
+        },
+        {
+          "entities_requested": [
+            "AU_MEDICARE"
+          ],
+          "results": [],
+          "text": "2123 25870 1"
+        },
+        {
+          "entities_requested": [
+            "AU_MEDICARE"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "AU_MEDICARE",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[2-6]\\d{3}\\s\\d{5}\\s\\d\\b",
+                "pattern_name": "Australian Medicare Number (Medium)",
+                "recognizer": "AuMedicareRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuMedicareRecognizer` using pattern `Australian Medicare Number (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "2123 45670 1"
+        },
+        {
+          "entities_requested": [
+            "AU_MEDICARE"
+          ],
+          "results": [],
+          "text": "2123258701"
+        },
+        {
+          "entities_requested": [
+            "AU_MEDICARE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "AU_MEDICARE",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[2-6]\\d{9}\\b",
+                "pattern_name": "Australian Medicare Number (Low)",
+                "recognizer": "AuMedicareRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuMedicareRecognizer` using pattern `Australian Medicare Number (Low)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "2123456701"
+        },
+        {
+          "entities_requested": [
+            "AU_MEDICARE"
+          ],
+          "results": [],
+          "text": "212345670221"
+        },
+        {
+          "entities_requested": [
+            "AU_MEDICARE"
+          ],
+          "results": [],
+          "text": "2123456702AF"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Australian Medicare Number (Medium)",
+            "regex": "\\b[2-6]\\d{3}\\s\\d{5}\\s\\d\\b",
+            "score": 0.1
+          },
+          {
+            "name": "Australian Medicare Number (Low)",
+            "regex": "\\b[2-6]\\d{9}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "2754c39c3796",
+      "context_words": [
+        "medicare"
+      ],
+      "supported_entities": [
+        "AU_MEDICARE"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "case_count": 2,
+  "recognizer": "ItPassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 2,
+      "cases": [
+        {
+          "entities_requested": [
+            "IT_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "IT_PASSPORT",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "(?i)\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "Passport (very weak)",
+                "recognizer": "ItPassportRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItPassportRecognizer` using pattern `Passport (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            }
+          ],
+          "text": "AA1234567"
+        },
+        {
+          "entities_requested": [
+            "IT_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "IT_PASSPORT",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "(?i)\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "Passport (very weak)",
+                "recognizer": "ItPassportRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItPassportRecognizer` using pattern `Passport (very weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            }
+          ],
+          "text": "aa7654321"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Passport (very weak)",
+            "regex": "(?i)\\b[A-Z]{2}\\d{7}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "834188f8cf95",
+      "context_words": [
+        "documento",
+        "dogana",
+        "elettronico",
+        "estero",
+        "italiano",
+        "passaporto",
+        "viaggiare",
+        "viaggio"
+      ],
+      "supported_entities": [
+        "IT_PASSPORT"
+      ],
+      "supported_language": "it"
+    }
+  ]
+}

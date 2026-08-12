@@ -1,0 +1,13 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+tools/oracle/.raw/
+
+# node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# os
+.DS_Store

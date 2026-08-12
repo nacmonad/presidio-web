@@ -1,0 +1,139 @@
+{
+  "case_count": 9,
+  "recognizer": "AuAbnRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 9,
+      "cases": [
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [],
+          "text": "00000000560"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [],
+          "text": "123 456\n789"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "AU_ABN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b\\d{2}\\s\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+                "pattern_name": "ABN (Medium)",
+                "recognizer": "AuAbnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuAbnRecognizer` using pattern `ABN (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "51 824 753 556"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [],
+          "text": "51 824 753 5564"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "AU_ABN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b\\d{11}\\b",
+                "pattern_name": "ABN (Low)",
+                "recognizer": "AuAbnRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `AuAbnRecognizer` using pattern `ABN (Low)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "51824753556"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [],
+          "text": "52 824 753 556"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [],
+          "text": "52824753556"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [],
+          "text": "5282475355632"
+        },
+        {
+          "entities_requested": [
+            "AU_ABN"
+          ],
+          "results": [],
+          "text": "52824753556AF"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "ABN (Medium)",
+            "regex": "\\b\\d{2}\\s\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+            "score": 0.1
+          },
+          {
+            "name": "ABN (Low)",
+            "regex": "\\b\\d{11}\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "302f76449c7a",
+      "context_words": [
+        "abn",
+        "australian business number"
+      ],
+      "supported_entities": [
+        "AU_ABN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

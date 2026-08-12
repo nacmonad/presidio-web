@@ -1,0 +1,2910 @@
+{
+  "case_count": 110,
+  "recognizer": "PhoneRecognizer",
+  "variant_count": 7,
+  "variants": [
+    {
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 71,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 59
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is415-555-0132"
+        }
+      ],
+      "config": {
+        "is_loaded": true,
+        "leniency": 0,
+        "supported_regions": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "IL",
+          "IN",
+          "CA",
+          "BR"
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "0be9d23b146e",
+      "context_words": [
+        "call",
+        "cell",
+        "cellphone",
+        "mobile",
+        "number",
+        "phone",
+        "telephone"
+      ],
+      "supported_entities": [
+        "PHONE_NUMBER"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 75,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as IN region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +91 4155 550132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is 91-415-555-0132"
+        }
+      ],
+      "config": {
+        "is_loaded": true,
+        "leniency": 2,
+        "supported_regions": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "IL",
+          "IN",
+          "CA",
+          "BR"
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "0bf81a7a0955",
+      "context_words": [
+        "call",
+        "cell",
+        "cellphone",
+        "mobile",
+        "number",
+        "phone",
+        "telephone"
+      ],
+      "supported_entities": [
+        "PHONE_NUMBER"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 38,
+      "cases": [
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+90 (532) 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+90 532 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+90-532-123-45-67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+905321234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0 (532) 1234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0 532 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0-532-123-45-67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "02121234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0216 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0232 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0312 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0412 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "05321234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "10000000146"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "1123456789"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "12345678901"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "15053212345678"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "2121234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "3121234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "34 ABC 1234"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "4321234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "4621234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "532 123 45 67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "532-123-45-67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "532.123.45.67"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "532123456"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "5321234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "53212345678"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "6123456789"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "7123456789"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "8123456789"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "9123456789"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 9
+            },
+            {
+              "end": 43,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 32
+            }
+          ],
+          "text": "Birinci: +905321234567, Ikinci: 05359876543"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 8
+            }
+          ],
+          "text": "Cep no: 05321234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 7
+            }
+          ],
+          "text": "Phone: 5321234567"
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "TR_PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as TR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            }
+          ],
+          "text": "Telefon numaram +905321234567 olarak kayitli."
+        },
+        {
+          "entities_requested": [
+            "TR_PHONE_NUMBER"
+          ],
+          "results": [],
+          "text": "hello world"
+        }
+      ],
+      "config": {
+        "is_loaded": true,
+        "leniency": 1,
+        "supported_regions": [
+          "TR"
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "5dc1818d9fc0",
+      "context_words": [
+        "ara",
+        "bağlantı",
+        "call",
+        "cell",
+        "cellphone",
+        "cep no",
+        "cep numarası",
+        "cep telefonu",
+        "cep telefonum",
+        "contact",
+        "hücresel telefon",
+        "iletişim",
+        "irtibat",
+        "mesaj",
+        "mobil no",
+        "mobil numarası",
+        "mobil telefon",
+        "mobil telefonum",
+        "mobile",
+        "numara",
+        "numaram",
+        "number",
+        "phone",
+        "phone number",
+        "signal",
+        "sms",
+        "telefon",
+        "telefon no",
+        "telefon numarası",
+        "telefon numarası",
+        "telefonum",
+        "telegram",
+        "ulaş",
+        "viber",
+        "whatsapp"
+      ],
+      "supported_entities": [
+        "TR_PHONE_NUMBER"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 42,
+      "cases": [
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+63 (917) 123 4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+63 917 123 4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+63-917-123-4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "+639171234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0 (917) 123 4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0917 123 4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "0917-123-4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "0917123456"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09171234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "091712345678"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09181234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09191234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09201234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09211234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09271234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09281234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09291234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09301234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09391234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09471234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09491234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09561234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09611234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09661234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09671234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09771234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09941234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09951234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09961234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09971234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09981234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 0
+            }
+          ],
+          "text": "09991234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "12345678901"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "15091712345678"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "917 123 4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "917-123-4567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "9171234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 7
+            },
+            {
+              "end": 41,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 30
+            }
+          ],
+          "text": "First: +639171234567, Second: 09181234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 20
+            }
+          ],
+          "text": "My mobile number is +639171234567."
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "Numero: 9171234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "PH_MOBILE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as PH region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 10
+            }
+          ],
+          "text": "Telepono: 09171234567"
+        },
+        {
+          "entities_requested": [
+            "PH_MOBILE_NUMBER"
+          ],
+          "results": [],
+          "text": "hello world"
+        }
+      ],
+      "config": {
+        "is_loaded": true,
+        "leniency": 1,
+        "supported_regions": [
+          "PH"
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "5f9e8d1b1743",
+      "context_words": [
+        "call",
+        "cell",
+        "cellphone",
+        "celphone",
+        "contact",
+        "contact number",
+        "mensahe",
+        "mobile",
+        "mobile no",
+        "mobile number",
+        "number",
+        "numero",
+        "numero ng telepono",
+        "phone",
+        "phone number",
+        "signal",
+        "sms",
+        "tawag",
+        "telegram",
+        "telepono",
+        "viber",
+        "whatsapp"
+      ],
+      "supported_entities": [
+        "PH_MOBILE_NUMBER"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 2,
+      "cases": [
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +91 4155 550132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 74,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as IN region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +91 4155550132"
+        }
+      ],
+      "config": {
+        "is_loaded": true,
+        "leniency": 3,
+        "supported_regions": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "IL",
+          "IN",
+          "CA",
+          "BR"
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "d71c11dfc9a1",
+      "context_words": [
+        "call",
+        "cell",
+        "cellphone",
+        "mobile",
+        "number",
+        "phone",
+        "telephone"
+      ],
+      "supported_entities": [
+        "PHONE_NUMBER"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 14,
+      "cases": [
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 76,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as GR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +30 21 0 1234567"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 77,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as FR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +33 1 42 68 53 00"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 75,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as IT region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +39 06 678 4343"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 78,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as GB region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +44 (20) 7123 4567"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 74,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as DE region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +49 30 1234567"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 77,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as BR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +55 11 98456 5666"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 74,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as IN region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +91 4155550132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 75,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as IN region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is 91-415-555-0132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is415-555-0132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 19
+            }
+          ],
+          "text": "my phone number is (425) 882-9090"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 19
+            }
+          ],
+          "text": "my phone number is 425 8829090"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 19
+            }
+          ],
+          "text": "my phone number is 4258829090"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 19
+            }
+          ],
+          "text": "my phone number is:(425) 882-9090"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 47,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as DE region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 36
+            }
+          ],
+          "text": "try one of these phones 052 5552606 074-7111234"
+        }
+      ],
+      "config": {
+        "is_loaded": true,
+        "leniency": 1,
+        "supported_regions": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "IL",
+          "IN",
+          "CA",
+          "BR"
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "d79e5634abb6",
+      "context_words": [
+        "call",
+        "cell",
+        "cellphone",
+        "mobile",
+        "number",
+        "phone",
+        "telephone"
+      ],
+      "supported_entities": [
+        "PHONE_NUMBER"
+      ],
+      "supported_language": "en"
+    },
+    {
+      "case_count": 11,
+      "cases": [
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as BR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 4
+            }
+          ],
+          "text": "BR: +55 11 98456 5666"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as BR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 8
+            }
+          ],
+          "text": "Brazil: +55 11 98456 5666"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as CN region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            }
+          ],
+          "text": "My CN number is 13812345678"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as DE region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 21
+            }
+          ],
+          "text": "My Israeli number is 09-7625400"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as GB region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 22
+            }
+          ],
+          "text": "My Japanese number is 090-1234-5678"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as GB region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            }
+          ],
+          "text": "My UK number is 020 7946 0958"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER",
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 16
+            },
+            {
+              "end": 75,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 60
+            }
+          ],
+          "text": "My US number is (415) 555-0132, and my international one is +1 415 555 0132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 4
+            }
+          ],
+          "text": "US: 415-555-0132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 15
+            }
+          ],
+          "text": "United States: (415)555-0132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 3
+            }
+          ],
+          "text": "_: (415)555-0132"
+        },
+        {
+          "entities_requested": [
+            "PHONE_NUMBER"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "PHONE_NUMBER",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "PhoneRecognizer",
+                "score": 0.4,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Recognized as BR region phone number, using PhoneRecognizer",
+                "validation_result": null
+              },
+              "score": 0.4,
+              "start": 3
+            }
+          ],
+          "text": "_: +55 11 98456 5666"
+        }
+      ],
+      "config": {
+        "is_loaded": true,
+        "leniency": 1,
+        "supported_regions": [
+          "US",
+          "GB",
+          "DE",
+          "FR",
+          "IL",
+          "IN",
+          "CA",
+          "BR",
+          "JP",
+          "CN"
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "e16f7b6b2343",
+      "context_words": [
+        "call",
+        "cell",
+        "cellphone",
+        "mobile",
+        "number",
+        "phone",
+        "telephone"
+      ],
+      "supported_entities": [
+        "PHONE_NUMBER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

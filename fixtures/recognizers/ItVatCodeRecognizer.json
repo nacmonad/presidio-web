@@ -1,0 +1,125 @@
+{
+  "case_count": 5,
+  "recognizer": "ItVatCodeRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 5,
+      "cases": [
+        {
+          "entities_requested": [
+            "IT_VAT_CODE"
+          ],
+          "results": [],
+          "text": "00000000000"
+        },
+        {
+          "entities_requested": [
+            "IT_VAT_CODE"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IT_VAT_CODE",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b([0-9][ _]?){11}\\b",
+                "pattern_name": "IT Vat code (piva)",
+                "recognizer": "ItVatCodeRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItVatCodeRecognizer` using pattern `IT Vat code (piva)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 16
+            }
+          ],
+          "text": "00000000000 and 01333550323"
+        },
+        {
+          "entities_requested": [
+            "IT_VAT_CODE"
+          ],
+          "results": [],
+          "text": "00000000001"
+        },
+        {
+          "entities_requested": [
+            "IT_VAT_CODE"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "IT_VAT_CODE",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b([0-9][ _]?){11}\\b",
+                "pattern_name": "IT Vat code (piva)",
+                "recognizer": "ItVatCodeRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItVatCodeRecognizer` using pattern `IT Vat code (piva)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "01333550323"
+        },
+        {
+          "entities_requested": [
+            "IT_VAT_CODE"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IT_VAT_CODE",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b([0-9][ _]?){11}\\b",
+                "pattern_name": "IT Vat code (piva)",
+                "recognizer": "ItVatCodeRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItVatCodeRecognizer` using pattern `IT Vat code (piva)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "01333550_323"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "IT Vat code (piva)",
+            "regex": "\\b([0-9][ _]?){11}\\b",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "ffce421e1ef6",
+      "context_words": [
+        "partita iva",
+        "pi",
+        "piva"
+      ],
+      "supported_entities": [
+        "IT_VAT_CODE"
+      ],
+      "supported_language": "it"
+    }
+  ]
+}

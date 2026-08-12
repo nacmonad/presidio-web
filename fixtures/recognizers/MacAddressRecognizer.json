@@ -1,0 +1,470 @@
+{
+  "case_count": 20,
+  "recognizer": "MacAddressRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 20,
+      "cases": [
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [],
+          "text": "Broadcast: FF:FF:FF:FF:FF:FF"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\b",
+                "pattern_name": "MAC_CISCO_DOT",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_CISCO_DOT`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 11
+            }
+          ],
+          "text": "Cisco MAC: 0012.3456.789A"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 12
+            }
+          ],
+          "text": "Device MAC: AA:BB:CC:DD:EE:FF"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 18
+            }
+          ],
+          "text": "Hardware address: AA-BB-CC-DD-EE-FF"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [],
+          "text": "Invalid: 00:00:00:00:00:00"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [],
+          "text": "Invalid: ZZ:ZZ:ZZ:ZZ:ZZ:ZZ"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 15
+            }
+          ],
+          "text": "Lowercase MAC: 01-b3-4a-67-d9-cf"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 15
+            }
+          ],
+          "text": "Lowercase MAC: 0a:23:f5:67:89:ac"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 5
+            }
+          ],
+          "text": "MAC: 01-23-45-67-89-AB"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 5
+            }
+          ],
+          "text": "MAC: 01:23:45:67:89:AB"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 6
+            },
+            {
+              "end": 45,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 28
+            }
+          ],
+          "text": "MACs: 00:11:22:33:44:55 and AA-BB-CC-DD-EE-FF"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [],
+          "text": "Mixed test cases for hyphens and colons: 10:2F:33-AC-29-C3"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 15
+            }
+          ],
+          "text": "Mixedcase MAC: 0d-B3-4a-6A-d9-cF"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 18
+            }
+          ],
+          "text": "My MAC address is 00-1A-2B-3C-4D-5E"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 18
+            }
+          ],
+          "text": "My MAC address is 00:1A:2B:3C:4D:5E"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 24,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\b",
+                "pattern_name": "MAC_CISCO_DOT",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_CISCO_DOT`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 10
+            }
+          ],
+          "text": "My MAC is 0012.3456.789a"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [],
+          "text": "Not a MAC: 00:1A:2B:3C:4D"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\b",
+                "pattern_name": "MAC_CISCO_DOT",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_CISCO_DOT`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 20
+            }
+          ],
+          "text": "Physical address is aabb.ccdd.eeff"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 41,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 24
+            }
+          ],
+          "text": "The hardware address is AA-BB-CC-DD-EE-FF"
+        },
+        {
+          "entities_requested": [
+            "MAC_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 39,
+              "entity_type": "MAC_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+                "pattern_name": "MAC_COLON_OR_HYPHEN",
+                "recognizer": "MacAddressRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MacAddressRecognizer` using pattern `MAC_COLON_OR_HYPHEN`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 22
+            }
+          ],
+          "text": "ethernet mac address: 00:1A:2B:3C:4D:5E"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "MAC_COLON_OR_HYPHEN",
+            "regex": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+            "score": 0.6
+          },
+          {
+            "name": "MAC_CISCO_DOT",
+            "regex": "\\b[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\b",
+            "score": 0.6
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "a5fb12acb9de",
+      "context_words": [
+        "ethernet",
+        "hardware address",
+        "mac",
+        "mac address",
+        "physical address"
+      ],
+      "supported_entities": [
+        "MAC_ADDRESS"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

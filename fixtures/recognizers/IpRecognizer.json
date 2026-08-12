@@ -1,0 +1,2495 @@
+{
+  "case_count": 115,
+  "recognizer": "IpRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 115,
+      "cases": [
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 1
+            }
+          ],
+          "text": "'2001:db8::1'"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 1
+            }
+          ],
+          "text": "(192.168.1.1)"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "0.0.0.0/0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "0:0:0:0:0:FFFF:129.144.52.38"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "10.0.0.0/123"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "10.0.0.0/8"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "12345:db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "123:abc"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "192.168.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "192.168.1.0/24"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "192.168.1.1,"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "192.168.1.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "192.168.1.1/32"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "192.168.1.256"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "192.168.2.1@eth0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "2001::25de::cade"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "2001::db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8:0:0:0:0:192.168.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8:1::192.0.2.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8:85a3::8a2e:192.168.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8:85a3::8a2e:370"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8::%eth0/128"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8::/32"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8::/9999"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8::1."
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8::192.168.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "2001:db8::256.1.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2001:db8::8a2e:370:7334"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 39,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2345:0425:2CA1:0000:0000:0567:5673:23b5"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2345:0425:2CA1::0567:5673:23b5"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "2400:c401::5054:ff:fe1b:b031"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "256.256.256.256"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "300.168.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "64:ff9b::192.0.2.0/96"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "64:ff9b::192.0.2.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "684D:1111:222:3333:4444:5555:77"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![\\w:])::(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:])",
+                "pattern_name": "IPv6_unspecified",
+                "recognizer": "IpRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6_unspecified`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "::/0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 6,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![\\w:])::(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:])",
+                "pattern_name": "IPv6_unspecified",
+                "recognizer": "IpRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6_unspecified`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "::/128"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::1/128"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::10.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::192.168.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": ":::"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:0.0.0.0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:0000:10.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:0:192.168.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:10.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:127.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:172.16.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:192.0.2.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "::ffff:192.168.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:192.168.1.0/96"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "::ffff:255.255.255.255"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "::ffff:256.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "A099::09C0:876A:130B"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 10
+            }
+          ],
+          "text": "Broadcast 255.255.255.255"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "CSS color #ff00aa"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 11
+            }
+          ],
+          "text": "Connect to ::ffff:10.0.0.1 now"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 12
+            }
+          ],
+          "text": "Connect to [2001:db8::1]:8080"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 8
+            }
+          ],
+          "text": "Default 0.0.0.0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Gateway: fe80::1 on interface"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "IP192.168.1.1text"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 4
+            }
+          ],
+          "text": "IP: 192.168.1.1."
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 5
+            },
+            {
+              "end": 26,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 18
+            },
+            {
+              "end": 39,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 28
+            }
+          ],
+          "text": "IPs: 192.168.1.1, 10.0.0.1, 2001:db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 6
+            },
+            {
+              "end": 36,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 25
+            }
+          ],
+          "text": "IPv4: 192.168.1.1, IPv6: 2001:db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 11
+            }
+          ],
+          "text": "Link-local 169.254.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Loopback ::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "MAC address aa:bb:cc:dd:ee:ff"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 8
+            }
+          ],
+          "text": "Mapped: ::ffff:192.168.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 10
+            }
+          ],
+          "text": "Multicast ff02::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "MyClass::toString"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 7
+            }
+          ],
+          "text": "NAT64: 64:ff9b::198.51.100.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "Port 80:443"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 8
+            }
+          ],
+          "text": "Prefix: 2001:db8::/32"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            },
+            {
+              "end": 40,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 30
+            }
+          ],
+          "text": "Primary: 10.0.0.1, Secondary: 172.16.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 8
+            }
+          ],
+          "text": "Private 10.0.0.0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "Ratio 1:2:3:4"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "Route is 10.0.0.0/8."
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 12
+            }
+          ],
+          "text": "SSH to user@2001:db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 11
+            }
+          ],
+          "text": "Server IP: 2001:db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 39,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 11
+            }
+          ],
+          "text": "Server IP: 2400:c401::5054:ff:fe1b:b031."
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 7
+            }
+          ],
+          "text": "Subnet 172.16.0.0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 8
+            }
+          ],
+          "text": "Subnet: 192.168.1.0/24"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "Time 12:34:56"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 28,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_embedded",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_embedded`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 10
+            }
+          ],
+          "text": "Tunnel to 2001:db8::10.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![\\w:])::(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:])",
+                "pattern_name": "IPv6_unspecified",
+                "recognizer": "IpRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6_unspecified`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 12
+            }
+          ],
+          "text": "Unspecified ::"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 4
+            }
+          ],
+          "text": "Use 2001:db8::/32."
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![\\w:])::(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:])",
+                "pattern_name": "IPv6_unspecified",
+                "recognizer": "IpRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6_unspecified`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 15
+            }
+          ],
+          "text": "Use local ipv6 ::"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "Version 1.2.3"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 14
+            }
+          ],
+          "text": "Visit http://[2001:db8::1]/path"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 1
+            }
+          ],
+          "text": "[2001:db8::1]"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+                "pattern_name": "IPv4_mapped",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4_mapped`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 1
+            }
+          ],
+          "text": "[::ffff:192.168.1.1]:80"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "abc:def:ghi"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 16
+            }
+          ],
+          "text": "connecting from ::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "fe80::/10"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "fe80::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "fe80::1%eth0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 0
+            }
+          ],
+          "text": "fe80::1%eth0/64"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "fe80::1text"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "file:///path/to/file"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 13
+            }
+          ],
+          "text": "foo2001:db8::10.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "gggg:hhhh::1234"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 10
+            }
+          ],
+          "text": "localhost 127.0.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 14
+            }
+          ],
+          "text": "microsoft.com 192.168.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 47,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 14
+            }
+          ],
+          "text": "microsoft.com 684D:1111:222:3333:4444:5555:6:77"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 37,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 9
+            }
+          ],
+          "text": "my ip is 2400:c401::5054:ff:fe1b:b031"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "my ip: 192.168.0"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 7
+            }
+          ],
+          "text": "my ip: 192.168.0.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 40,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 7
+            }
+          ],
+          "text": "my ip: 684D:1111:222:3333:4444:5555:6:77"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 7
+            }
+          ],
+          "text": "my ip: ::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+                "pattern_name": "IPv6",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 11
+            },
+            {
+              "end": 6,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![\\w:])::(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:])",
+                "pattern_name": "IPv6_unspecified",
+                "recognizer": "IpRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv6_unspecified`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 4
+            }
+          ],
+          "text": "src=:: dst=::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "std::cout"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "text192.168.1.1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [],
+          "text": "text2001:db8::1"
+        },
+        {
+          "entities_requested": [
+            "IP_ADDRESS"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IP_ADDRESS",
+              "explanation": {
+                "original_score": 0.6,
+                "pattern": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+                "pattern_name": "IPv4",
+                "recognizer": "IpRecognizer",
+                "score": 0.6,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `IpRecognizer` using pattern `IPv4`",
+                "validation_result": null
+              },
+              "score": 0.6,
+              "start": 11
+            }
+          ],
+          "text": "text::ffff:192.0.2.1"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "IPv4_mapped",
+            "regex": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+            "score": 0.6
+          },
+          {
+            "name": "IPv4_embedded",
+            "regex": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+            "score": 0.6
+          },
+          {
+            "name": "IPv4",
+            "regex": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+            "score": 0.6
+          },
+          {
+            "name": "IPv6",
+            "regex": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+            "score": 0.6
+          },
+          {
+            "name": "IPv6_unspecified",
+            "regex": "(?<![\\w:])::(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:])",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "09fef7403e97",
+      "context_words": [
+        "ip",
+        "ipv4",
+        "ipv6"
+      ],
+      "supported_entities": [
+        "IP_ADDRESS"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

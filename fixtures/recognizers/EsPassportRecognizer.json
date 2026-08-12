@@ -1,0 +1,358 @@
+{
+  "case_count": 15,
+  "recognizer": "EsPassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 15,
+      "cases": [
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [],
+          "text": "AA123456"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [],
+          "text": "AAA12345"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "AAA123456"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "AAA123456 es mi número de pasaporte"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [],
+          "text": "AAAA12345"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "AaA123456"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "AaA123456 es mi número de pasaporte"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 16
+            }
+          ],
+          "text": "Mi pasaporte es AAA123456"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 16
+            }
+          ],
+          "text": "Mi pasaporte es AaA123456"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 16
+            }
+          ],
+          "text": "Mi pasaporte es aaa123456"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "XYZ987654"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "XyZ987654"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "aaa123456"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "aaa123456 es mi número de pasaporte"
+        },
+        {
+          "entities_requested": [
+            "ES_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "ES_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[A-Z]{3}[0-9]{6}\\b",
+                "pattern_name": "ES_PASSPORT",
+                "recognizer": "EsPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `EsPassportRecognizer` using pattern `ES_PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "xyz987654"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "ES_PASSPORT",
+            "regex": "\\b[A-Z]{3}[0-9]{6}\\b",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "1b68c86f7fd7",
+      "context_words": [
+        "número de pasaporte",
+        "pasaporte",
+        "passport",
+        "passport number"
+      ],
+      "supported_entities": [
+        "ES_PASSPORT"
+      ],
+      "supported_language": "es"
+    }
+  ]
+}

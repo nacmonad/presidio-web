@@ -1,0 +1,394 @@
+{
+  "case_count": 24,
+  "recognizer": "CaPostalCodeRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 24,
+      "cases": [
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "1A1 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "D1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "F1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 5
+            },
+            {
+              "end": 23,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 16
+            }
+          ],
+          "text": "From K1A 0A1 to M5V 3A8"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "I1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "K0A 0A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "K1A\n0A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "K1A  0A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "K1A 0A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "K1A 1D1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "K1A 1W1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "K1A 1Z1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 6,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z]\\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (weak, no space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (weak, no space)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "K1A0A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "K1D 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "K1a 0A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 18
+            }
+          ],
+          "text": "My postal code is K1A 0A1 thanks"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "O1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "Q1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "U1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "W1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "XK1A0A1Y"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [],
+          "text": "Z1A 1A1"
+        },
+        {
+          "entities_requested": [
+            "CA_POSTAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "CA_POSTAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+                "pattern_name": "CA Postal Code (strict, with space)",
+                "recognizer": "CaPostalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CaPostalCodeRecognizer` using pattern `CA Postal Code (strict, with space)`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "k1a 0a1"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "CA Postal Code (strict, with space)",
+            "regex": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+            "score": 0.3
+          },
+          {
+            "name": "CA Postal Code (weak, no space)",
+            "regex": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z]\\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "ccc06d46ef31",
+      "context_words": [
+        "alberta",
+        "british columbia",
+        "canada",
+        "code postal",
+        "ontario",
+        "postal code",
+        "postcode",
+        "quebec",
+        "zip"
+      ],
+      "supported_entities": [
+        "CA_POSTAL_CODE"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

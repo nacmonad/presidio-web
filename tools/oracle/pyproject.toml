@@ -1,0 +1,13 @@
+[project]
+name = "presidio-oracle"
+version = "0.1.0"
+description = "Extracts a differential-testing corpus from Presidio's own test suite"
+requires-python = ">=3.10"
+dependencies = ["pytest>=7.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["presidio_oracle*"]

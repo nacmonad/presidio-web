@@ -1,0 +1,168 @@
+{
+  "case_count": 8,
+  "recognizer": "ZaIncomeTaxNumberRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 8,
+      "cases": [
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [],
+          "text": "012345678"
+        },
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ZA_INCOME_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[01239]\\d{9}\\b",
+                "pattern_name": "South African Income Tax Number",
+                "recognizer": "ZaIncomeTaxNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIncomeTaxNumberRecognizer` using pattern `South African Income Tax Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "0123456789"
+        },
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [],
+          "text": "01234567890"
+        },
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ZA_INCOME_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[01239]\\d{9}\\b",
+                "pattern_name": "South African Income Tax Number",
+                "recognizer": "ZaIncomeTaxNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIncomeTaxNumberRecognizer` using pattern `South African Income Tax Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [],
+          "text": "4020269678"
+        },
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [],
+          "text": "5123456789"
+        },
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ZA_INCOME_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[01239]\\d{9}\\b",
+                "pattern_name": "South African Income Tax Number",
+                "recognizer": "ZaIncomeTaxNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIncomeTaxNumberRecognizer` using pattern `South African Income Tax Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "9123456789"
+        },
+        {
+          "entities_requested": [
+            "ZA_INCOME_TAX_NUMBER"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "ZA_INCOME_TAX_NUMBER",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "\\b[01239]\\d{9}\\b",
+                "pattern_name": "South African Income Tax Number",
+                "recognizer": "ZaIncomeTaxNumberRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaIncomeTaxNumberRecognizer` using pattern `South African Income Tax Number`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 19
+            }
+          ],
+          "text": "SARS tax reference 2987654321 on file."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "South African Income Tax Number",
+            "regex": "\\b[01239]\\d{9}\\b",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "026823ba719d",
+      "context_words": [
+        "income tax",
+        "itr",
+        "sars",
+        "tax number",
+        "tax reference",
+        "tax registration",
+        "taxpayer"
+      ],
+      "supported_entities": [
+        "ZA_INCOME_TAX_NUMBER"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

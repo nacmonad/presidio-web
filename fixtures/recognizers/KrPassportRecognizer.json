@@ -1,0 +1,648 @@
+{
+  "case_count": 35,
+  "recognizer": "KrPassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 35,
+      "cases": [
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "123A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "A123B4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 33,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 24
+            }
+          ],
+          "text": "Korean passport number: M123A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 26,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 17
+            }
+          ],
+          "text": "Korean passport: M456B7890"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M123 A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M123-A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M1234567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+                "pattern_name": "Passport Number (Previous)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Previous)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "M12345678"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M123456789"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M1234A567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M123A456"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "M123A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            },
+            {
+              "end": 23,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 14
+            }
+          ],
+          "text": "M123A4567 and M456B7890"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M123A45678"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M123AB567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M123a456"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "M12A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "M345E9012"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "M678f3456"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "M901g7890"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "MM123A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+                "pattern_name": "Passport Number (Previous)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Previous)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 16
+            }
+          ],
+          "text": "My old passport M12345678"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 22
+            }
+          ],
+          "text": "My passport number is M123A4567"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "S012D5678"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "This is just text"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+                "pattern_name": "Passport Number (Previous)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Previous)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "d11223344"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "d789C1234"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "m456B7890"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+                "pattern_name": "Passport Number (Previous)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Previous)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "m87654321"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [],
+          "text": "passport"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+                "pattern_name": "Passport Number (Previous)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Previous)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 0
+            }
+          ],
+          "text": "s99887766"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 17,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.05,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+                "pattern_name": "Passport Number (Previous)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.05,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Previous)`",
+                "validation_result": null
+              },
+              "score": 0.05,
+              "start": 8
+            }
+          ],
+          "text": "대한민국 여권 S87654321"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 11
+            }
+          ],
+          "text": "대한민국 여권번호: M456B7890"
+        },
+        {
+          "entities_requested": [
+            "KR_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "KR_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+                "pattern_name": "Passport Number (Current)",
+                "recognizer": "KrPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `KrPassportRecognizer` using pattern `Passport Number (Current)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 6
+            }
+          ],
+          "text": "여권번호는 M789C1234입니다"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Passport Number (Current)",
+            "regex": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+            "score": 0.1
+          },
+          {
+            "name": "Passport Number (Previous)",
+            "regex": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+            "score": 0.05
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "6189571ff144",
+      "context_words": [
+        "Korean passport",
+        "Korean passport number",
+        "passport",
+        "passport number",
+        "대한민국 여권",
+        "여권"
+      ],
+      "supported_entities": [
+        "KR_PASSPORT"
+      ],
+      "supported_language": "ko"
+    }
+  ]
+}

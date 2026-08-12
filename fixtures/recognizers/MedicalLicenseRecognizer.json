@@ -1,0 +1,142 @@
+{
+  "case_count": 5,
+  "recognizer": "MedicalLicenseRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 5,
+      "cases": [
+        {
+          "entities_requested": [
+            "MEDICAL_LICENSE"
+          ],
+          "results": [],
+          "text": "123 456\n789"
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "MEDICAL_LICENSE",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}[a-zA-Z]{1}\\d{7}|[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}9\\d{7}",
+                "pattern_name": "USA DEA Certificate Number (weak)",
+                "recognizer": "MedicalLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MedicalLicenseRecognizer` using pattern `USA DEA Certificate Number (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            },
+            {
+              "end": 19,
+              "entity_type": "MEDICAL_LICENSE",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}[a-zA-Z]{1}\\d{7}|[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}9\\d{7}",
+                "pattern_name": "USA DEA Certificate Number (weak)",
+                "recognizer": "MedicalLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MedicalLicenseRecognizer` using pattern `USA DEA Certificate Number (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 10
+            }
+          ],
+          "text": "GL0285191 EU4488929"
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "MEDICAL_LICENSE",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}[a-zA-Z]{1}\\d{7}|[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}9\\d{7}",
+                "pattern_name": "USA DEA Certificate Number (weak)",
+                "recognizer": "MedicalLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MedicalLicenseRecognizer` using pattern `USA DEA Certificate Number (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "K92993548"
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_LICENSE"
+          ],
+          "results": [],
+          "text": "The DEA number is  BG8207031"
+        },
+        {
+          "entities_requested": [
+            "MEDICAL_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 35,
+              "entity_type": "MEDICAL_LICENSE",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}[a-zA-Z]{1}\\d{7}|[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}9\\d{7}",
+                "pattern_name": "USA DEA Certificate Number (weak)",
+                "recognizer": "MedicalLicenseRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `MedicalLicenseRecognizer` using pattern `USA DEA Certificate Number (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 26
+            }
+          ],
+          "text": "my certificate number is: BB1388568"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "USA DEA Certificate Number (weak)",
+            "regex": "[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}[a-zA-Z]{1}\\d{7}|[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}9\\d{7}",
+            "score": 0.4
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "3e99c7486ad9",
+      "context_words": [
+        "DEA",
+        "certificate",
+        "medical"
+      ],
+      "supported_entities": [
+        "MEDICAL_LICENSE"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

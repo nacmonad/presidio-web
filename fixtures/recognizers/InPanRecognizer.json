@@ -1,0 +1,237 @@
+{
+  "case_count": 9,
+  "recognizer": "InPanRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 9,
+      "cases": [
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_PAN",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b((?=.*?[a-zA-Z])(?=.*?[0-9]{4})[\\w@#$%^?~-]{10})\\b",
+                "pattern_name": "PAN (Low)",
+                "recognizer": "InPanRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPanRecognizer` using pattern `PAN (Low)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            }
+          ],
+          "text": "A1111DFSFS"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_PAN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b([A-Za-z]{5}[0-9]{4}[A-Za-z]{1})\\b",
+                "pattern_name": "PAN (Medium)",
+                "recognizer": "InPanRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPanRecognizer` using pattern `PAN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "AAASA1111R"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "results": [],
+          "text": "ABCD1234"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_PAN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b([A-Za-z]{5}[0-9]{4}[A-Za-z]{1})\\b",
+                "pattern_name": "PAN (Medium)",
+                "recognizer": "InPanRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPanRecognizer` using pattern `PAN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "ABCND1234Z"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_PAN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b([A-Za-z]{3}[AaBbCcFfGgHhJjLlPpTt]{1}[A-Za-z]{1}[0-9]{4}[A-Za-z]{1})\\b",
+                "pattern_name": "PAN (High)",
+                "recognizer": "InPanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPanRecognizer` using pattern `PAN (High)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "ABCPD1234Z"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IN_PAN",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b([A-Za-z]{3}[AaBbCcFfGgHhJjLlPpTt]{1}[A-Za-z]{1}[0-9]{4}[A-Za-z]{1})\\b",
+                "pattern_name": "PAN (High)",
+                "recognizer": "InPanRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPanRecognizer` using pattern `PAN (High)`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 17
+            }
+          ],
+          "text": "My PAN number is ABBPM4567S with a lot of text beyond it"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [],
+          "text": "Typical tax filing identifier is known as PAN in India also known as permanent account number"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 27,
+              "entity_type": "IN_PAN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b([A-Za-z]{5}[0-9]{4}[A-Za-z]{1})\\b",
+                "pattern_name": "PAN (Medium)",
+                "recognizer": "InPanRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPanRecognizer` using pattern `PAN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 17
+            }
+          ],
+          "text": "my PAN number is DJPMS1234Z"
+        },
+        {
+          "entities_requested": [
+            "IN_PAN"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "IN_PAN",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b([A-Za-z]{5}[0-9]{4}[A-Za-z]{1})\\b",
+                "pattern_name": "PAN (Medium)",
+                "recognizer": "InPanRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPanRecognizer` using pattern `PAN (Medium)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 10
+            }
+          ],
+          "text": "my pan is DJPMS1234Z amongst so many other things"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "PAN (High)",
+            "regex": "\\b([A-Za-z]{3}[AaBbCcFfGgHhJjLlPpTt]{1}[A-Za-z]{1}[0-9]{4}[A-Za-z]{1})\\b",
+            "score": 0.5
+          },
+          {
+            "name": "PAN (Medium)",
+            "regex": "\\b([A-Za-z]{5}[0-9]{4}[A-Za-z]{1})\\b",
+            "score": 0.1
+          },
+          {
+            "name": "PAN (Low)",
+            "regex": "\\b((?=.*?[a-zA-Z])(?=.*?[0-9]{4})[\\w@#$%^?~-]{10})\\b",
+            "score": 0.01
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "f3377c6e1f02",
+      "context_words": [
+        "pan",
+        "permanent account number"
+      ],
+      "supported_entities": [
+        "IN_PAN"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

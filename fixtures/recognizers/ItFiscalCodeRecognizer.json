@@ -1,0 +1,141 @@
+{
+  "case_count": 5,
+  "recognizer": "ItFiscalCodeRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 5,
+      "cases": [
+        {
+          "entities_requested": [
+            "IT_FISCAL_CODE"
+          ],
+          "results": [],
+          "text": "A55AAA00B11C333N"
+        },
+        {
+          "entities_requested": [
+            "IT_FISCAL_CODE"
+          ],
+          "results": [],
+          "text": "AAAAAA - 00B11C333N"
+        },
+        {
+          "entities_requested": [
+            "IT_FISCAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IT_FISCAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?i)((?:[A-Z][AEIOU][AEIOUX]|[AEIOU]X{2}|[B-DF-HJ-NP-TV-Z]{2}[A-Z]){2}(?:[\\dLMNP-V]{2}(?:[A-EHLMPR-T](?:[04LQ][1-9MNP-V]|[15MR][\\dLMNP-V]|[26NS][0-8LMNP-U])|[DHPS][37PT][0L]|[ACELMRT][37PT][01LM]|[AC-EHLMPR-T][26NS][9V])|(?:[02468LNQSU][048LQU]|[13579MPRTV][26NS])B[26NS][9V])(?:[A-MZ][1-9MNP-V][\\dLMNP-V]{2}|[A-M][0L](?:[1-9MNP-V][\\dLMNP-V]|[0L][1-9MNP-V]))[A-Z])",
+                "pattern_name": "Fiscal Code",
+                "recognizer": "ItFiscalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItFiscalCodeRecognizer` using pattern `Fiscal Code`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 0
+            }
+          ],
+          "text": "AAAAAA00B11C333N"
+        },
+        {
+          "entities_requested": [
+            "IT_FISCAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IT_FISCAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?i)((?:[A-Z][AEIOU][AEIOUX]|[AEIOU]X{2}|[B-DF-HJ-NP-TV-Z]{2}[A-Z]){2}(?:[\\dLMNP-V]{2}(?:[A-EHLMPR-T](?:[04LQ][1-9MNP-V]|[15MR][\\dLMNP-V]|[26NS][0-8LMNP-U])|[DHPS][37PT][0L]|[ACELMRT][37PT][01LM]|[AC-EHLMPR-T][26NS][9V])|(?:[02468LNQSU][048LQU]|[13579MPRTV][26NS])B[26NS][9V])(?:[A-MZ][1-9MNP-V][\\dLMNP-V]{2}|[A-M][0L](?:[1-9MNP-V][\\dLMNP-V]|[0L][1-9MNP-V]))[A-Z])",
+                "pattern_name": "Fiscal Code",
+                "recognizer": "ItFiscalCodeRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItFiscalCodeRecognizer` using pattern `Fiscal Code`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "AAAAAA00B11C333Y"
+        },
+        {
+          "entities_requested": [
+            "IT_FISCAL_CODE"
+          ],
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "IT_FISCAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?i)((?:[A-Z][AEIOU][AEIOUX]|[AEIOU]X{2}|[B-DF-HJ-NP-TV-Z]{2}[A-Z]){2}(?:[\\dLMNP-V]{2}(?:[A-EHLMPR-T](?:[04LQ][1-9MNP-V]|[15MR][\\dLMNP-V]|[26NS][0-8LMNP-U])|[DHPS][37PT][0L]|[ACELMRT][37PT][01LM]|[AC-EHLMPR-T][26NS][9V])|(?:[02468LNQSU][048LQU]|[13579MPRTV][26NS])B[26NS][9V])(?:[A-MZ][1-9MNP-V][\\dLMNP-V]{2}|[A-M][0L](?:[1-9MNP-V][\\dLMNP-V]|[0L][1-9MNP-V]))[A-Z])",
+                "pattern_name": "Fiscal Code",
+                "recognizer": "ItFiscalCodeRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItFiscalCodeRecognizer` using pattern `Fiscal Code`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            },
+            {
+              "end": 37,
+              "entity_type": "IT_FISCAL_CODE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "(?i)((?:[A-Z][AEIOU][AEIOUX]|[AEIOU]X{2}|[B-DF-HJ-NP-TV-Z]{2}[A-Z]){2}(?:[\\dLMNP-V]{2}(?:[A-EHLMPR-T](?:[04LQ][1-9MNP-V]|[15MR][\\dLMNP-V]|[26NS][0-8LMNP-U])|[DHPS][37PT][0L]|[ACELMRT][37PT][01LM]|[AC-EHLMPR-T][26NS][9V])|(?:[02468LNQSU][048LQU]|[13579MPRTV][26NS])B[26NS][9V])(?:[A-MZ][1-9MNP-V][\\dLMNP-V]{2}|[A-M][0L](?:[1-9MNP-V][\\dLMNP-V]|[0L][1-9MNP-V]))[A-Z])",
+                "pattern_name": "Fiscal Code",
+                "recognizer": "ItFiscalCodeRecognizer",
+                "score": 0.3,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItFiscalCodeRecognizer` using pattern `Fiscal Code`",
+                "validation_result": null
+              },
+              "score": 0.3,
+              "start": 21
+            }
+          ],
+          "text": "AAAAAA00B11C333Y and AAAAAA00B11C333N"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Fiscal Code",
+            "regex": "(?i)((?:[A-Z][AEIOU][AEIOUX]|[AEIOU]X{2}|[B-DF-HJ-NP-TV-Z]{2}[A-Z]){2}(?:[\\dLMNP-V]{2}(?:[A-EHLMPR-T](?:[04LQ][1-9MNP-V]|[15MR][\\dLMNP-V]|[26NS][0-8LMNP-U])|[DHPS][37PT][0L]|[ACELMRT][37PT][01LM]|[AC-EHLMPR-T][26NS][9V])|(?:[02468LNQSU][048LQU]|[13579MPRTV][26NS])B[26NS][9V])(?:[A-MZ][1-9MNP-V][\\dLMNP-V]{2}|[A-M][0L](?:[1-9MNP-V][\\dLMNP-V]|[0L][1-9MNP-V]))[A-Z])",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "fffaa9ddc009",
+      "context_words": [
+        "cf",
+        "codice fiscale"
+      ],
+      "supported_entities": [
+        "IT_FISCAL_CODE"
+      ],
+      "supported_language": "it"
+    }
+  ]
+}

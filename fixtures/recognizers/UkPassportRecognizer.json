@@ -1,0 +1,240 @@
+{
+  "case_count": 13,
+  "recognizer": "UkPassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 13,
+      "cases": [
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "123456789"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "1234567AB"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "A12345678"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "AB 1234567"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "AB123456"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "UK_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "UK Passport (weak)",
+                "recognizer": "UkPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkPassportRecognizer` using pattern `UK Passport (weak)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "AB1234567"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "AB12345678"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "ABC123456"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 31,
+              "entity_type": "UK_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "UK Passport (weak)",
+                "recognizer": "UkPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkPassportRecognizer` using pattern `UK Passport (weak)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 22
+            }
+          ],
+          "text": "My passport number is CD7654321 and it expires soon"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "UK_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "UK Passport (weak)",
+                "recognizer": "UkPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkPassportRecognizer` using pattern `UK Passport (weak)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 11
+            },
+            {
+              "end": 34,
+              "entity_type": "UK_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "UK Passport (weak)",
+                "recognizer": "UkPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkPassportRecognizer` using pattern `UK Passport (weak)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 25
+            }
+          ],
+          "text": "Passports: AB1234567 and XY9876543"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "UK_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "UK Passport (weak)",
+                "recognizer": "UkPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkPassportRecognizer` using pattern `UK Passport (weak)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "XY9876543"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [],
+          "text": "XYZAB1234567QRS"
+        },
+        {
+          "entities_requested": [
+            "UK_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "UK_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z]{2}\\d{7}\\b",
+                "pattern_name": "UK Passport (weak)",
+                "recognizer": "UkPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UkPassportRecognizer` using pattern `UK Passport (weak)`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "ab1234567"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "UK Passport (weak)",
+            "regex": "\\b[A-Z]{2}\\d{7}\\b",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "ee8b36055b6c",
+      "context_words": [
+        "british passport",
+        "her majesty",
+        "his majesty",
+        "hm passport",
+        "hmpo",
+        "passport",
+        "passport number",
+        "travel document",
+        "uk passport"
+      ],
+      "supported_entities": [
+        "UK_PASSPORT"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

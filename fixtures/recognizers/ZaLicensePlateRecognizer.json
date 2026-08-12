@@ -1,0 +1,277 @@
+{
+  "case_count": 11,
+  "recognizer": "ZaLicensePlateRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 11,
+      "cases": [
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b\\d{2,3}\\s?[A-Z]{2,3}\\s?EC\\b",
+                "pattern_name": "ZA Licence Plate (EC numeric prefix)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (EC numeric prefix)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "015 SBZ EC"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]{2,4}\\d{2,4}[A-Z]{0,4}(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+                "pattern_name": "ZA Licence Plate (compact)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (compact)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "BJ47HRZN"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]{2}\\s?\\d{2}\\s?[A-Z]{2}\\s?(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+                "pattern_name": "ZA Licence Plate (spaced)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (spaced)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "CC 75 CX ZN"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]{2}\\s?\\d{2}\\s?[A-Z]{2}\\s?(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+                "pattern_name": "ZA Licence Plate (spaced)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (spaced)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DK 28 LF GP"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]{2,3}\\s?\\d{2,3}\\s?(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+                "pattern_name": "ZA Licence Plate (prefix digits)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (prefix digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GET 103 WP"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]{2,4}\\d{2,4}[A-Z]{0,4}(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+                "pattern_name": "ZA Licence Plate (compact)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (compact)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "KD93GKGP"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]{2,4}\\d{2,4}[A-Z]{0,4}(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+                "pattern_name": "ZA Licence Plate (compact)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (compact)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 14
+            }
+          ],
+          "text": "Licence plate MT77GJGP registered."
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "ZA_LICENSE_PLATE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]{2,4}\\d{2,4}[A-Z]{0,4}(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+                "pattern_name": "ZA Licence Plate (compact)",
+                "recognizer": "ZaLicensePlateRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ZaLicensePlateRecognizer` using pattern `ZA Licence Plate (compact)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "PMG017GP"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "YES"
+        },
+        {
+          "entities_requested": [
+            "ZA_LICENSE_PLATE"
+          ],
+          "results": [],
+          "text": "hello world"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "ZA Licence Plate (compact)",
+            "regex": "\\b[A-Z]{2,4}\\d{2,4}[A-Z]{0,4}(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+            "score": 0.3
+          },
+          {
+            "name": "ZA Licence Plate (spaced)",
+            "regex": "\\b[A-Z]{2}\\s?\\d{2}\\s?[A-Z]{2}\\s?(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+            "score": 0.3
+          },
+          {
+            "name": "ZA Licence Plate (prefix digits)",
+            "regex": "\\b[A-Z]{2,3}\\s?\\d{2,3}\\s?(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+            "score": 0.3
+          },
+          {
+            "name": "ZA Licence Plate (EC numeric prefix)",
+            "regex": "\\b\\d{2,3}\\s?[A-Z]{2,3}\\s?EC\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "632302c1a2e7",
+      "context_words": [
+        "enatis",
+        "licence plate",
+        "license plate",
+        "natis",
+        "number plate",
+        "plate number",
+        "registration",
+        "vehicle registration"
+      ],
+      "supported_entities": [
+        "ZA_LICENSE_PLATE"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "case_count": 8,
+  "recognizer": "InPassportRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 8,
+      "cases": [
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "IN_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+                "pattern_name": "PASSPORT",
+                "recognizer": "InPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPassportRecognizer` using pattern `PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "A3456781"
+        },
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "IN_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+                "pattern_name": "PASSPORT",
+                "recognizer": "InPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPassportRecognizer` using pattern `PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "B3097651"
+        },
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 8,
+              "entity_type": "IN_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+                "pattern_name": "PASSPORT",
+                "recognizer": "InPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPassportRecognizer` using pattern `PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 0
+            }
+          ],
+          "text": "C3590543"
+        },
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "results": [],
+          "text": "b0097650"
+        },
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "IN_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+                "pattern_name": "PASSPORT",
+                "recognizer": "InPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPassportRecognizer` using pattern `PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 22
+            }
+          ],
+          "text": "my passport number is T1234567. Indian Passport number is of 8 characters long, always starting with a capital letter."
+        },
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "results": [],
+          "text": "my passport number is T356907"
+        },
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "IN_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+                "pattern_name": "PASSPORT",
+                "recognizer": "InPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPassportRecognizer` using pattern `PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 22
+            }
+          ],
+          "text": "my passport number is T3569075"
+        },
+        {
+          "entities_requested": [
+            "IN_PASSPORT"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "IN_PASSPORT",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+                "pattern_name": "PASSPORT",
+                "recognizer": "InPassportRecognizer",
+                "score": 0.1,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InPassportRecognizer` using pattern `PASSPORT`",
+                "validation_result": null
+              },
+              "score": 0.1,
+              "start": 17
+            }
+          ],
+          "text": "passport number: J6932157"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "PASSPORT",
+            "regex": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+            "score": 0.1
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "a9f47f4c135c",
+      "context_words": [
+        "indian passport",
+        "passport",
+        "passport number"
+      ],
+      "supported_entities": [
+        "IN_PASSPORT"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

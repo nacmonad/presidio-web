@@ -1,0 +1,232 @@
+{
+  "case_count": 10,
+  "recognizer": "CryptoRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 10,
+      "cases": [
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [],
+          "text": ""
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "CRYPTO",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+                "pattern_name": "Crypto (Medium)",
+                "recognizer": "CryptoRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CryptoRecognizer` using pattern `Crypto (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "16Yeky6GMjeNkAiNcBY7ZhrLoMSgg1BoyZ"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "CRYPTO",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+                "pattern_name": "Crypto (Medium)",
+                "recognizer": "CryptoRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CryptoRecognizer` using pattern `Crypto (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            },
+            {
+              "end": 69,
+              "entity_type": "CRYPTO",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+                "pattern_name": "Crypto (Medium)",
+                "recognizer": "CryptoRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CryptoRecognizer` using pattern `Crypto (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 35
+            }
+          ],
+          "text": "16Yeky6GMjeNkAiNcBY7ZhrLoMSgg1BoyZ 3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [],
+          "text": "16Yeky6GMjeNkAiNcBY7ZhrLoMSgg1BoyZ2"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [
+            {
+              "end": 34,
+              "entity_type": "CRYPTO",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+                "pattern_name": "Crypto (Medium)",
+                "recognizer": "CryptoRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CryptoRecognizer` using pattern `Crypto (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [],
+          "text": "8f953371d3e85eddb89b05ed6b9e680791055315c73e1025ab5dba7bb2aee189"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [
+            {
+              "end": 62,
+              "entity_type": "CRYPTO",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+                "pattern_name": "Crypto (Medium)",
+                "recognizer": "CryptoRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CryptoRecognizer` using pattern `Crypto (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "bc1p5d7rjq7g6rdk2yhzks9smlaqtedr4dekq08ge8ztwac72sfr9rusxg3297"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [
+            {
+              "end": 42,
+              "entity_type": "CRYPTO",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+                "pattern_name": "Crypto (Medium)",
+                "recognizer": "CryptoRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CryptoRecognizer` using pattern `Crypto (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [
+            {
+              "end": 56,
+              "entity_type": "CRYPTO",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+                "pattern_name": "Crypto (Medium)",
+                "recognizer": "CryptoRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `CryptoRecognizer` using pattern `Crypto (Medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 22
+            }
+          ],
+          "text": "my wallet address is: 16Yeky6GMjeNkAiNcBY7ZhrLoMSgg1BoyZ"
+        },
+        {
+          "entities_requested": [
+            "CRYPTO"
+          ],
+          "results": [],
+          "text": "my wallet address is: 16Yeky6GMjeNkAiNcBY7ZhrLoMSgg1BoyZ2"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Crypto (Medium)",
+            "regex": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+            "score": 0.5
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "3fc686c41c2e",
+      "context_words": [
+        "bitcoin",
+        "btc",
+        "crypto",
+        "wallet"
+      ],
+      "supported_entities": [
+        "CRYPTO"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

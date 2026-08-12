@@ -1,0 +1,225 @@
+{
+  "case_count": 12,
+  "recognizer": "DeSocialSecurityRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 12,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [],
+          "text": "15070049C103"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [],
+          "text": "150706491103"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [],
+          "text": "15070649C10"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [],
+          "text": "15070649C100"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "DE_SOCIAL_SECURITY",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b\\d{2}(0[1-9]|[12]\\d|3[01]|5[1-9]|[67]\\d|8[01])(0[1-9]|1[0-2])\\d{2}[A-Z]\\d{2}[0-9]\\b",
+                "pattern_name": "Rentenversicherungsnummer (Strict, with birth date structure)",
+                "recognizer": "DeSocialSecurityRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeSocialSecurityRecognizer` using pattern `Rentenversicherungsnummer (Strict, with birth date structure)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "15070649C103"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [],
+          "text": "15070649C1030"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [],
+          "text": "15071349C103"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "DE_SOCIAL_SECURITY",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b\\d{2}(0[1-9]|[12]\\d|3[01]|5[1-9]|[67]\\d|8[01])(0[1-9]|1[0-2])\\d{2}[A-Z]\\d{2}[0-9]\\b",
+                "pattern_name": "Rentenversicherungsnummer (Strict, with birth date structure)",
+                "recognizer": "DeSocialSecurityRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeSocialSecurityRecognizer` using pattern `Rentenversicherungsnummer (Strict, with birth date structure)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "20151090B023"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "DE_SOCIAL_SECURITY",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b\\d{2}(0[1-9]|[12]\\d|3[01]|5[1-9]|[67]\\d|8[01])(0[1-9]|1[0-2])\\d{2}[A-Z]\\d{2}[0-9]\\b",
+                "pattern_name": "Rentenversicherungsnummer (Strict, with birth date structure)",
+                "recognizer": "DeSocialSecurityRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeSocialSecurityRecognizer` using pattern `Rentenversicherungsnummer (Strict, with birth date structure)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "38551285K051"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [],
+          "text": "65070803A012"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "DE_SOCIAL_SECURITY",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b\\d{2}(0[1-9]|[12]\\d|3[01]|5[1-9]|[67]\\d|8[01])(0[1-9]|1[0-2])\\d{2}[A-Z]\\d{2}[0-9]\\b",
+                "pattern_name": "Rentenversicherungsnummer (Strict, with birth date structure)",
+                "recognizer": "DeSocialSecurityRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeSocialSecurityRecognizer` using pattern `Rentenversicherungsnummer (Strict, with birth date structure)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "65070803A019"
+        },
+        {
+          "entities_requested": [
+            "DE_SOCIAL_SECURITY"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "DE_SOCIAL_SECURITY",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b\\d{2}(0[1-9]|[12]\\d|3[01]|5[1-9]|[67]\\d|8[01])(0[1-9]|1[0-2])\\d{2}[A-Z]\\d{2}[0-9]\\b",
+                "pattern_name": "Rentenversicherungsnummer (Strict, with birth date structure)",
+                "recognizer": "DeSocialSecurityRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeSocialSecurityRecognizer` using pattern `Rentenversicherungsnummer (Strict, with birth date structure)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 6
+            }
+          ],
+          "text": "RVNR: 15070649C103 laut Sozialversicherungsausweis."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Rentenversicherungsnummer (Strict, with birth date structure)",
+            "regex": "\\b\\d{2}(0[1-9]|[12]\\d|3[01]|5[1-9]|[67]\\d|8[01])(0[1-9]|1[0-2])\\d{2}[A-Z]\\d{2}[0-9]\\b",
+            "score": 0.5
+          },
+          {
+            "name": "Rentenversicherungsnummer (Relaxed)",
+            "regex": "\\b\\d{8}[A-Z]\\d{3}\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "ab6c7e1eeb38",
+      "context_words": [
+        "deutsche rentenversicherung",
+        "drv",
+        "rente",
+        "rentenausweis",
+        "rentenversicherung",
+        "rentenversicherungsnummer",
+        "rvnr",
+        "sozialversicherung",
+        "sozialversicherungsausweis",
+        "sozialversicherungsnummer",
+        "sv-nummer",
+        "svnr",
+        "versicherungsnummer"
+      ],
+      "supported_entities": [
+        "DE_SOCIAL_SECURITY"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

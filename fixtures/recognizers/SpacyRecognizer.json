@@ -1,0 +1,448 @@
+{
+  "case_count": 17,
+  "recognizer": "SpacyRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 17,
+      "cases": [
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 4,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "1972"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "Dan Bar has a bank account."
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "Dan Tailor"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 19
+            }
+          ],
+          "text": "I bought my car in 1972"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 19
+            }
+          ],
+          "text": "I bought my car in May"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 19
+            }
+          ],
+          "text": "I bought my car on May 1st, 1977"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "John Oliver is a comedian."
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "May 1st"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "May 1st, 1977"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 4
+            }
+          ],
+          "text": "Mr. Mayers"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "Richard M. Nixon"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "Richard Milhous Nixon"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 17
+            }
+          ],
+          "text": "They call me Mr. Mayers"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 0
+            }
+          ],
+          "text": "William Bill Alexander"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.85,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "SpacyRecognizer",
+                "score": 0.85,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.85,
+              "start": 11
+            }
+          ],
+          "text": "my name is Dan"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [],
+          "text": "text"
+        },
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [],
+          "text": "text"
+        }
+      ],
+      "config": {
+        "default_explanation": "Identified as {} by Spacy's Named Entity Recognition",
+        "is_loaded": true,
+        "ner_strength": 0.85,
+        "version": "0.0.1"
+      },
+      "config_hash": "90aacf97e951",
+      "context_words": [],
+      "supported_entities": [
+        "DATE_TIME",
+        "LOCATION",
+        "NRP",
+        "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

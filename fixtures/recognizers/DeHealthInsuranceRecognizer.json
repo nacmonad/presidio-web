@@ -1,0 +1,336 @@
+{
+  "case_count": 15,
+  "recognizer": "DeHealthInsuranceRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 15,
+      "cases": [
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [],
+          "text": "1123456780"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "A000500015"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [],
+          "text": "A12345678"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "A123456780"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [],
+          "text": "A123456787"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [],
+          "text": "A1234567890"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "B123456782"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "C000500021"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 29,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 19
+            }
+          ],
+          "text": "Krankenkasse KVNR: A123456780"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "M123456785"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [],
+          "text": "M123456789"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "Z000000005"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "Z999999997"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "a123456780"
+        },
+        {
+          "entities_requested": [
+            "DE_HEALTH_INSURANCE"
+          ],
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "DE_HEALTH_INSURANCE",
+              "explanation": {
+                "original_score": 0.3,
+                "pattern": "\\b[A-Z]\\d{9}\\b",
+                "pattern_name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+                "recognizer": "DeHealthInsuranceRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `DeHealthInsuranceRecognizer` using pattern `Krankenversicherungsnummer KVNR (letter + 9 digits)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 11
+            }
+          ],
+          "text": "eGK-Nummer M123456785 bitte angeben."
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+            "regex": "\\b[A-Z]\\d{9}\\b",
+            "score": 0.3
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "e92344db50ab",
+      "context_words": [
+        "aok",
+        "barmer",
+        "dak",
+        "egk",
+        "elektronische gesundheitskarte",
+        "gesetzliche krankenversicherung",
+        "gesundheitskarte",
+        "gkv",
+        "krankenkasse",
+        "krankenversichertennummer",
+        "krankenversicherung",
+        "krankenversicherungsausweis",
+        "krankenversicherungsnummer",
+        "kvnr",
+        "tkk",
+        "versichertenausweis",
+        "versichertenkarte",
+        "versichertennummer"
+      ],
+      "supported_entities": [
+        "DE_HEALTH_INSURANCE"
+      ],
+      "supported_language": "de"
+    }
+  ]
+}

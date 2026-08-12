@@ -1,0 +1,311 @@
+{
+  "case_count": 15,
+  "recognizer": "UsNpiRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 15,
+      "cases": [
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [],
+          "text": "0234567893"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[12]\\d{9}\\b",
+                "pattern_name": "NPI (weak)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1003000126"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [],
+          "text": "1111111112"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[12]\\d{3}[ -]\\d{3}[ -]\\d{3}\\b",
+                "pattern_name": "NPI (medium)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1234 567 893"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.4,
+                "pattern": "\\b[12]\\d{3}[ -]\\d{3}[ -]\\d{3}\\b",
+                "pattern_name": "NPI (medium)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (medium)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1234-567-893"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [],
+          "text": "123456789"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [],
+          "text": "1234567890"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[12]\\d{9}\\b",
+                "pattern_name": "NPI (weak)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1234567893"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [],
+          "text": "12345678934"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[12]\\d{9}\\b",
+                "pattern_name": "NPI (weak)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "1245319599"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [],
+          "text": "3234567893"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [],
+          "text": "9234567893"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[12]\\d{9}\\b",
+                "pattern_name": "NPI (weak)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 4
+            },
+            {
+              "end": 33,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[12]\\d{9}\\b",
+                "pattern_name": "NPI (weak)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 23
+            }
+          ],
+          "text": "NPI 1234567893 and NPI 1245319599"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 15,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[12]\\d{9}\\b",
+                "pattern_name": "NPI (weak)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 5
+            }
+          ],
+          "text": "NPI: 1234567893"
+        },
+        {
+          "entities_requested": [
+            "US_NPI"
+          ],
+          "results": [
+            {
+              "end": 30,
+              "entity_type": "US_NPI",
+              "explanation": {
+                "original_score": 0.1,
+                "pattern": "\\b[12]\\d{9}\\b",
+                "pattern_name": "NPI (weak)",
+                "recognizer": "UsNpiRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `UsNpiRecognizer` using pattern `NPI (weak)`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 20
+            }
+          ],
+          "text": "Provider identifier 1245319599"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "NPI (weak)",
+            "regex": "\\b[12]\\d{9}\\b",
+            "score": 0.1
+          },
+          {
+            "name": "NPI (medium)",
+            "regex": "\\b[12]\\d{3}[ -]\\d{3}[ -]\\d{3}\\b",
+            "score": 0.4
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "e5b55fa23558",
+      "context_words": [
+        "national provider",
+        "npi",
+        "npi number",
+        "provider",
+        "provider id",
+        "provider identifier",
+        "taxonomy"
+      ],
+      "supported_entities": [
+        "US_NPI"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}

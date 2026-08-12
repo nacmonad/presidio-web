@@ -1,0 +1,193 @@
+{
+  "case_count": 7,
+  "recognizer": "ItDriverLicenseRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 7,
+      "cases": [
+        {
+          "entities_requested": [
+            "IT_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "990123456B"
+        },
+        {
+          "entities_requested": [
+            "IT_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IT_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+                "pattern_name": "Driver License",
+                "recognizer": "ItDriverLicenseRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItDriverLicenseRecognizer` using pattern `Driver License`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "AA0123456B"
+        },
+        {
+          "entities_requested": [
+            "IT_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IT_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+                "pattern_name": "Driver License",
+                "recognizer": "ItDriverLicenseRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItDriverLicenseRecognizer` using pattern `Driver License`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            },
+            {
+              "end": 25,
+              "entity_type": "IT_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+                "pattern_name": "Driver License",
+                "recognizer": "ItDriverLicenseRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItDriverLicenseRecognizer` using pattern `Driver License`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 15
+            }
+          ],
+          "text": "AA0123456B and AA0123456B"
+        },
+        {
+          "entities_requested": [
+            "IT_DRIVER_LICENSE"
+          ],
+          "results": [],
+          "text": "U1H00A000B"
+        },
+        {
+          "entities_requested": [
+            "IT_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IT_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+                "pattern_name": "Driver License",
+                "recognizer": "ItDriverLicenseRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItDriverLicenseRecognizer` using pattern `Driver License`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "U1H00B000C"
+        },
+        {
+          "entities_requested": [
+            "IT_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IT_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+                "pattern_name": "Driver License",
+                "recognizer": "ItDriverLicenseRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItDriverLicenseRecognizer` using pattern `Driver License`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "U1K711J11M"
+        },
+        {
+          "entities_requested": [
+            "IT_DRIVER_LICENSE"
+          ],
+          "results": [
+            {
+              "end": 18,
+              "entity_type": "IT_DRIVER_LICENSE",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+                "pattern_name": "Driver License",
+                "recognizer": "ItDriverLicenseRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `ItDriverLicenseRecognizer` using pattern `Driver License`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 8
+            }
+          ],
+          "text": "license U1K711J11M here"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "Driver License",
+            "regex": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+            "score": 0.2
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "cd1d7c03d7c9",
+      "context_words": [
+        "licenza",
+        "licenza di guida",
+        "patente",
+        "patente di guida"
+      ],
+      "supported_entities": [
+        "IT_DRIVER_LICENSE"
+      ],
+      "supported_language": "it"
+    }
+  ]
+}

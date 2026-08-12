@@ -1,0 +1,309 @@
+{
+  "case_count": 10,
+  "recognizer": "InVehicleRegistrationRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "case_count": 10,
+      "cases": [
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [],
+          "text": "ABNE123456"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{2}\\d{2}[A-Z]{1,2}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DL01CA1234"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{2}\\d{1}[A-Z]{1,3}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "DL3CJI0001"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{2}\\d{2}[A-Z]{1,2}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "GJ09AB1234"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 6,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b(I)(?!00000)\\d{5}\\b",
+                "pattern_name": "India Vehicle Registration (Very Weak)",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration (Very Weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            }
+          ],
+          "text": "I15432"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{2}\\d{2}[A-Z]{1,2}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 0
+            }
+          ],
+          "text": "KA53ME3456"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{2}\\d{2}[A-Z]{1,2}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 0.5,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration`",
+                "validation_result": null
+              },
+              "score": 0.5,
+              "start": 0
+            }
+          ],
+          "text": "KA99ME3456"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.2,
+                "pattern": "\\b[A-Z]{3}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration (Weak)",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 0.2,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration (Weak)`",
+                "validation_result": null
+              },
+              "score": 0.2,
+              "start": 0
+            }
+          ],
+          "text": "MCX1243"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 6,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.01,
+                "pattern": "\\b[A-Z]{2}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration (Very Weak)",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 0.01,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration (Very Weak)`",
+                "validation_result": null
+              },
+              "score": 0.01,
+              "start": 0
+            }
+          ],
+          "text": "MN2412"
+        },
+        {
+          "entities_requested": [
+            "IN_VEHICLE_REGISTRATION"
+          ],
+          "results": [
+            {
+              "end": 43,
+              "entity_type": "IN_VEHICLE_REGISTRATION",
+              "explanation": {
+                "original_score": 0.5,
+                "pattern": "\\b[A-Z]{2}\\d{2}[A-Z]{1,2}(?!0000)\\d{4}\\b",
+                "pattern_name": "India Vehicle Registration",
+                "recognizer": "InVehicleRegistrationRecognizer",
+                "score": 1.0,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Detected by `InVehicleRegistrationRecognizer` using pattern `India Vehicle Registration`",
+                "validation_result": true
+              },
+              "score": 1.0,
+              "start": 33
+            }
+          ],
+          "text": "My Bike's registration number is OD02BA2341 with a lot of text beyond"
+        }
+      ],
+      "config": {
+        "deny_list": [],
+        "deny_list_score": 1.0,
+        "global_regex_flags": 26,
+        "is_loaded": true,
+        "patterns": [
+          {
+            "name": "India Vehicle Registration (Very Weak)",
+            "regex": "\\b[A-Z]{1}(?!0000)[0-9]{4}\\b",
+            "score": 0.01
+          },
+          {
+            "name": "India Vehicle Registration (Very Weak)",
+            "regex": "\\b[A-Z]{2}(?!0000)\\d{4}\\b",
+            "score": 0.01
+          },
+          {
+            "name": "India Vehicle Registration (Very Weak)",
+            "regex": "\\b(I)(?!00000)\\d{5}\\b",
+            "score": 0.01
+          },
+          {
+            "name": "India Vehicle Registration (Weak)",
+            "regex": "\\b[A-Z]{3}(?!0000)\\d{4}\\b",
+            "score": 0.2
+          },
+          {
+            "name": "India Vehicle Registration (Medium)",
+            "regex": "\\b\\d{1,3}(CD|CC|UN)[1-9]{1}[0-9]{1,3}\\b",
+            "score": 0.4
+          },
+          {
+            "name": "India Vehicle Registration",
+            "regex": "\\b[A-Z]{2}\\d{1}[A-Z]{1,3}(?!0000)\\d{4}\\b",
+            "score": 0.5
+          },
+          {
+            "name": "India Vehicle Registration",
+            "regex": "\\b[A-Z]{2}\\d{2}[A-Z]{1,2}(?!0000)\\d{4}\\b",
+            "score": 0.5
+          },
+          {
+            "name": "India Vehicle Registration",
+            "regex": "\\b[2-9]{1}[1-9]{1}(BH)(?!0000)\\d{4}[A-HJ-NP-Z]{2}\\b",
+            "score": 0.85
+          },
+          {
+            "name": "India Vehicle Registration",
+            "regex": "\\b(?!00)\\d{2}(A|B|C|D|E|F|H|K|P|R|X)\\d{6}[A-Z]{1}\\b",
+            "score": 0.85
+          }
+        ],
+        "version": "0.0.1"
+      },
+      "config_hash": "f3b87017036c",
+      "context_words": [
+        "RTO",
+        "plate",
+        "registration",
+        "vehicle"
+      ],
+      "supported_entities": [
+        "IN_VEHICLE_REGISTRATION"
+      ],
+      "supported_language": "en"
+    }
+  ]
+}
