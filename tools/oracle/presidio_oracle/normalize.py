@@ -88,6 +88,7 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
     by_variant: dict[tuple[str, str], list[dict]] = defaultdict(list)
     engine_cases: list[dict] = []
     validation_cases: list[dict] = []
+    validation_configs: dict[str, dict] = {}
     context_cases: list[dict] = []
     meta: dict[tuple[str, str], dict] = {}
 
@@ -132,6 +133,8 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
         seen[k] = rec
 
         if rec["kind"] == "validation":
+            if rec.get("config_hash"):
+                validation_configs.setdefault(rec["config_hash"], rec.get("config") or {})
             validation_cases.append(
                 {
                     "recognizer": rec["recognizer"],
@@ -230,6 +233,7 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
                 "Tri-state: True promotes score to 1.0, False drops to 0.0, None leaves "
                 "the pattern's base score untouched.",
                 "case_count": len(validation_cases),
+                "configs": validation_configs,
                 "cases": validation_cases,
             },
             indent=2, sort_keys=True, ensure_ascii=False,

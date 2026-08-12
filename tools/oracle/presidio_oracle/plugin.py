@@ -274,6 +274,7 @@ def _wrap_validator(cls: type, method: str) -> None:
                     "kind": "validation",
                     "method": method,
                     "recognizer": type(self).__name__,
+                    "config": cfg,
                     "config_hash": _config_hash(cfg),
                     "text": pattern_text,
                     "result": result,

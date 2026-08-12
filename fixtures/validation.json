@@ -15227,5 +15227,2009 @@
       "text": "4250281542"
     }
   ],
+  "configs": {
+    "0206df2b6eec": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "ACN (Medium)",
+          "regex": "\\b\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+          "score": 0.1
+        },
+        {
+          "name": "ACN (Low)",
+          "regex": "\\b\\d{9}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "026823ba719d": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "South African Income Tax Number",
+          "regex": "\\b[01239]\\d{9}\\b",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "02c3f10e65eb": {
+      "deny_list": [],
+      "deny_list_score": 0.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "rocket",
+          "regex": "rocket",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "04a23541f50d": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Paper-based Identity Card (very weak)",
+          "regex": "(?i)\\b[A-Z]{2}\\s?\\d{7}\\b",
+          "score": 0.01
+        },
+        {
+          "name": "Electronic Identity Card (CIE) 2.0 (very weak)",
+          "regex": "(?i)\\b\\d{7}[A-Z]{2}\\b",
+          "score": 0.01
+        },
+        {
+          "name": "Electronic Identity Card (CIE) 3.0 (very weak)",
+          "regex": "(?i)\\b[A-Z]{2}\\d{5}[A-Z]{2}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "055e08fb212f": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Postleitzahl (5 digits, very low base confidence – context required)",
+          "regex": "\\b(?!01000\\b|99999\\b)(0[1-9]\\d{3}|[1-9]\\d{4})\\b",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "0984cbc2e5b7": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "KFZ-Kennzeichen (mit Leerzeichen)",
+          "regex": "(?<![\\w-])[A-ZÄÖÜ]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+          "score": 0.3
+        },
+        {
+          "name": "KFZ-Kennzeichen (mit Bindestrich)",
+          "regex": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}-\\d{1,4}[EH]?(?!\\w)",
+          "score": 0.3
+        },
+        {
+          "name": "KFZ-Kennzeichen (Bindestrich + Leerzeichen)",
+          "regex": "(?<![\\w-])[A-ZÄÖÜ]{1,3}-[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+          "score": 0.3
+        },
+        {
+          "name": "KFZ-Kennzeichen (ASCII only, mit Leerzeichen)",
+          "regex": "(?<![\\w-])[A-Z]{1,3}\\s[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+          "score": 0.2
+        },
+        {
+          "name": "KFZ-Kennzeichen (ASCII only, Bindestrich + Leerzeichen)",
+          "regex": "(?<![\\w-])[A-Z]{1,3}-[A-Z]{1,2}\\s\\d{1,4}[EH]?(?!\\w)",
+          "score": 0.2
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "09fef7403e97": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "IPv4_mapped",
+          "regex": "(?<![\\w:])::(?:ffff(?::0{1,4})?:)?(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+          "score": 0.6
+        },
+        {
+          "name": "IPv4_embedded",
+          "regex": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){1,5}:(?:[0-9A-Fa-f]{1,4}:){0,4}|(?:[0-9A-Fa-f]{1,4}:){6})(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?\\b",
+          "score": 0.6
+        },
+        {
+          "name": "IPv4",
+          "regex": "\\b(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)(?:/(?:[0-2]?\\d|3[0-2]))?\\b",
+          "score": 0.6
+        },
+        {
+          "name": "IPv6",
+          "regex": "(?<![\\w:])(?:(?:[0-9A-Fa-f]{1,4}:){7}[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,7}:|:(?::[0-9A-Fa-f]{1,4}){1,7}|(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}|(?:[0-9A-Fa-f]{1,4}:){1,5}(?::[0-9A-Fa-f]{1,4}){1,2}|(?:[0-9A-Fa-f]{1,4}:){1,4}(?::[0-9A-Fa-f]{1,4}){1,3}|(?:[0-9A-Fa-f]{1,4}:){1,3}(?::[0-9A-Fa-f]{1,4}){1,4}|(?:[0-9A-Fa-f]{1,4}:){1,2}(?::[0-9A-Fa-f]{1,4}){1,5}|[0-9A-Fa-f]{1,4}:(?::[0-9A-Fa-f]{1,4}){1,6}|:(?::[0-9A-Fa-f]{1,4}){1,6})(?:%[0-9a-zA-Z]+)?(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:]|\\.\\d)",
+          "score": 0.6
+        },
+        {
+          "name": "IPv6_unspecified",
+          "regex": "(?<![\\w:])::(?:/(?:12[0-8]|1[01]\\d|[1-9]?\\d))?(?![\\w:])",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "0a4b5315bfa6": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "UUID (hyphenated)",
+          "regex": "\\b[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "0ab1994934cf": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "test_pattern",
+          "regex": "([0-9]{1,9})",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "0ac913a2852a": {
+      "deny_list": [],
+      "deny_list_score": 0.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "zip code (weak)",
+          "regex": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "0e6e8ff9fc3e": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "NIF",
+          "regex": "\\b[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "0ebd513e2121": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "UEN (low)",
+          "regex": "\\b\\d{8}[A-Z]\\b|\\b\\d{9}[A-Z]\\b|\\b[TSR]\\d{2}[A-Z]{2}\\d{4}[A-Z]\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "112548b69ee7": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "rocket pattern",
+          "regex": "\\W*(rocket)\\W*",
+          "score": 0.8
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "13f94a18fc81": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "PESEL",
+          "regex": "[0-9]{2}([02468][1-9]|[13579][012])(0[1-9]|1[0-9]|2[0-9]|3[01])[0-9]{5}",
+          "score": 0.4
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "1476aa7d1995": {
+      "deny_list": [
+        "MrS",
+        "mR"
+      ],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 10,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(MrS|mR)(?:(?=\\W)|$)",
+          "score": 1.0
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "1b5137bfca58": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Betriebsstättennummer BSNR (9 digits)",
+          "regex": "\\b\\d{9}\\b",
+          "score": 0.2
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "1b68c86f7fd7": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "ES_PASSPORT",
+          "regex": "\\b[A-Z]{3}[0-9]{6}\\b",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "1b76a3d9c6e5": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "AADHAAR (Very Weak)",
+          "regex": "\\b[0-9]{12}\\b",
+          "score": 0.01
+        },
+        {
+          "name": "AADHAR (Very Weak)",
+          "regex": "\\b[0-9]{4}[- :][0-9]{4}[- :][0-9]{4}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "1ca12efcec75": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "UMID (with dashes)",
+          "regex": "\\b\\d{4}-\\d{7}-\\d\\b",
+          "score": 0.5
+        },
+        {
+          "name": "UMID (without dashes)",
+          "regex": "\\b\\d{12}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "201292e94426": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "NIE",
+          "regex": "\\b[X-Z]?[0-9]?[0-9]{7}[-]?[A-Z]\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "213883ee161b": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Handelsregisternummer HRA/HRB",
+          "regex": "\\bHR[AB]\\s*\\d{1,6}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "247469673405": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "NIN (Very Weak)",
+          "regex": "\\b\\d{11}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "2754c39c3796": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Australian Medicare Number (Medium)",
+          "regex": "\\b[2-6]\\d{3}\\s\\d{5}\\s\\d\\b",
+          "score": 0.1
+        },
+        {
+          "name": "Australian Medicare Number (Low)",
+          "regex": "\\b[2-6]\\d{9}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "28f9082acf99": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "South African ID Number",
+          "regex": "\\b\\d{10}[0-2][89]\\d\\b",
+          "score": 0.2
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "2d5f6a136068": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "rocketpattern",
+          "regex": "(\\W)(rocket)(\\W)",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "2dbaa5b12f89": {
+      "deny_list": [
+        "Mr.",
+        "Mrs."
+      ],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+          "score": 1.0
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "2f997e645e01": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "test",
+          "regex": "\\d+",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "302f76449c7a": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "ABN (Medium)",
+          "regex": "\\b\\d{2}\\s\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+          "score": 0.1
+        },
+        {
+          "name": "ABN (Low)",
+          "regex": "\\b\\d{11}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "305dfa744e57": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+          "regex": "\\bDE\\d{9}\\b",
+          "score": 0.5
+        },
+        {
+          "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+          "regex": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+          "score": 0.4
+        }
+      ],
+      "strict_checksum": true,
+      "version": "0.0.1"
+    },
+    "3191dc5f38b2": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Steuernummer ELSTER (bundeseinheitlich, 13-stellig)",
+          "regex": "\\b(0[1-9]|1[0-6])\\d{11}\\b",
+          "score": 0.5
+        },
+        {
+          "name": "Steuernummer mit Schrägstrich (Bayern/BW: 3/3/5)",
+          "regex": "(?<!\\w)\\d{3}/\\d{3}/\\d{5}(?!\\w)",
+          "score": 0.4
+        },
+        {
+          "name": "Steuernummer mit Schrägstrich (NW: 3/4/4 oder allgemein 2-3/3-4/4-5)",
+          "regex": "(?<!\\w)\\d{2,3}/\\d{3,4}/\\d{4,5}(?!\\w)",
+          "score": 0.2
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "31b9bb660579": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "rocket",
+          "regex": "rocket",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "35b9f352fd5a": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "NHS (medium)",
+          "regex": "\\b([0-9]{3})[- ]?([0-9]{3})[- ]?([0-9]{4})\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "37df17a27c73": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "SIN (weak)",
+          "regex": "\\b[1-79]\\d{8}\\b",
+          "score": 0.05
+        },
+        {
+          "name": "SIN (medium)",
+          "regex": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "3e3522796175": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "South African Company Registration (modern)",
+          "regex": "\\b(?:19|20)\\d{2}/\\d{6}/\\d{2}\\b",
+          "score": 0.4
+        },
+        {
+          "name": "South African Company Registration (legacy)",
+          "regex": "\\b(?:CK|K|T|W|B|M|N|NR)\\d{4}/\\d{6}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "3e5aaaa3c5e7": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "PH Passport (weak: 1L7D1L or 2L7D)",
+          "regex": "\\b(?:[A-Z]\\d{7}[A-Z]|[A-Z]{2}\\d{7})\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "3e99c7486ad9": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "USA DEA Certificate Number (weak)",
+          "regex": "[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}[a-zA-Z]{1}\\d{7}|[abcdefghjklmprstuxABCDEFGHJKLMPRSTUX]{1}9\\d{7}",
+          "score": 0.4
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "3fa6d9f520db": {
+      "deny_list": [
+        "A B",
+        "B C"
+      ],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(A\\ B|B\\ C)(?:(?=\\W)|$)",
+          "score": 1.0
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "3fc686c41c2e": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Crypto (Medium)",
+          "regex": "(bc1|[13])[a-zA-HJ-NP-Z0-9]{25,59}",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "43c66687bc48": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Lebenslange Arztnummer LANR (9 digits)",
+          "regex": "\\b\\d{9}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "462f909d8317": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Steueridentifikationsnummer (High)",
+          "regex": "\\b[1-9]\\d{10}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "4f47a922e341": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Reisepassnummer (Strict ICAO charset)",
+          "regex": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+          "score": 0.4
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "5641d466cde3": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Nigeria Vehicle Registration",
+          "regex": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "5b538412e983": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "South African Traffic Register Number",
+          "regex": "\\b\\d{13}\\b",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "5e0d9444a5c4": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 24,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "pattern1",
+          "regex": "\\b\\d{3}\\b",
+          "score": 0.6
+        },
+        {
+          "name": "pattern2",
+          "regex": "\\b[A-Z]{4}\\b",
+          "score": 0.7
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "6189571ff144": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Passport Number (Current)",
+          "regex": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{3}[A-Za-z]\\d{4}(?![0-9])",
+          "score": 0.1
+        },
+        {
+          "name": "Passport Number (Previous)",
+          "regex": "(?<![A-Z0-9a-z])[MmSsRrOoDd]\\d{8}(?![0-9])",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "62c33c9c75a5": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "GSTIN (High)",
+          "regex": "\\b((?:0[1-9]|[1-3][0-7])[A-Za-z0-9]{10}[A-Za-z0-9]{1}Z[A-Za-z0-9]{1})\\b",
+          "score": 0.8
+        },
+        {
+          "name": "GSTIN (Medium)",
+          "regex": "\\b((?:0[1-9]|[1-3][0-7])[A-Za-z0-9]{11}Z[A-Za-z0-9]{1})\\b",
+          "score": 0.4
+        },
+        {
+          "name": "GSTIN (Low)",
+          "regex": "\\b([0-9]{2}[A-Za-z0-9]{11}Z[A-Za-z0-9]{1})\\b",
+          "score": 0.1
+        }
+      ],
+      "supported_entity": "IN_GSTIN",
+      "version": "0.0.1"
+    },
+    "62eed5e7b5e2": {
+      "deny_list": [
+        "999"
+      ],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "zip code (weak)",
+          "regex": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
+          "score": 0.01
+        },
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(999)(?:(?=\\W)|$)",
+          "score": 1.0
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "632302c1a2e7": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "ZA Licence Plate (compact)",
+          "regex": "\\b[A-Z]{2,4}\\d{2,4}[A-Z]{0,4}(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+          "score": 0.3
+        },
+        {
+          "name": "ZA Licence Plate (spaced)",
+          "regex": "\\b[A-Z]{2}\\s?\\d{2}\\s?[A-Z]{2}\\s?(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+          "score": 0.3
+        },
+        {
+          "name": "ZA Licence Plate (prefix digits)",
+          "regex": "\\b[A-Z]{2,3}\\s?\\d{2,3}\\s?(?:GP|ZN|WP|EC|NC|FS|LP|MP|NW)\\b",
+          "score": 0.3
+        },
+        {
+          "name": "ZA Licence Plate (EC numeric prefix)",
+          "regex": "\\b\\d{2,3}\\s?[A-Z]{2,3}\\s?EC\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "64a58f279b46": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "ABA routing number (weak)",
+          "regex": "\\b[0123678]\\d{8}\\b",
+          "score": 0.05
+        },
+        {
+          "name": "ABA routing number",
+          "regex": "\\b[0123678]\\d{3}-\\d{4}-\\d\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "694580940929": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Driver License (very weak)",
+          "regex": "(?<!\\d)(\\d{2})[- ]?(\\d{2})[- ]?(\\d{6})[- ]?(\\d{2})(?!\\d)",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "6ae6d0a8abca": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "TFN (Medium)",
+          "regex": "\\b\\d{3}\\s\\d{3}\\s\\d{3}\\b",
+          "score": 0.1
+        },
+        {
+          "name": "TFN (Low)",
+          "regex": "\\b\\d{9}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "6d4eb22e8d41": {
+      "deny_list": [
+        "A.,.\\.B"
+      ],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(A\\.,\\.\\\\\\.B)(?:(?=\\W)|$)",
+          "score": 1.0
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "6f3c45ed6bae": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Driver License - Alphanumeric (weak)",
+          "regex": "\\b([A-Z][0-9]{3,6}|[A-Z][0-9]{5,9}|[A-Z][0-9]{6,8}|[A-Z][0-9]{4,8}|[A-Z][0-9]{9,11}|[A-Z]{1,2}[0-9]{5,6}|H[0-9]{8}|V[0-9]{6}|X[0-9]{8}|A-Z]{2}[0-9]{2,5}|[A-Z]{2}[0-9]{3,7}|[0-9]{2}[A-Z]{3}[0-9]{5,6}|[A-Z][0-9]{13,14}|[A-Z][0-9]{18}|[A-Z][0-9]{6}R|[A-Z][0-9]{9}|[A-Z][0-9]{1,12}|[0-9]{9}[A-Z]|[A-Z]{2}[0-9]{6}[A-Z]|[0-9]{8}[A-Z]{2}|[0-9]{3}[A-Z]{2}[0-9]{4}|[A-Z][0-9][A-Z][0-9][A-Z]|[0-9]{7,8}[A-Z])\\b",
+          "score": 0.3
+        },
+        {
+          "name": "Driver License - Digits (very weak)",
+          "regex": "\\b([0-9]{6,14}|[0-9]{16})\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "7abfd2ec5d8f": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "TR License Plate (space)",
+          "regex": "\\b(0[1-9]|[1-7][0-9]|8[0-1])\\s?[A-PR-VY-Z]{1,3}\\s?\\d{2,4}\\b",
+          "score": 0.3
+        },
+        {
+          "name": "TR License Plate (hyphen)",
+          "regex": "\\b(0[1-9]|[1-7][0-9]|8[0-1])-[A-PR-VY-Z]{1,3}-\\d{2,4}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "8216e193d4ac": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "UK Postcode",
+          "regex": "\\b(GIR\\s?0AA|[A-PR-UWYZ][0-9][ABCDEFGHJKPSTUW]?\\s?[0-9][ABD-HJLNP-UW-Z]{2}|[A-PR-UWYZ][0-9]{2}\\s?[0-9][ABD-HJLNP-UW-Z]{2}|[A-PR-UWYZ][A-HK-Y][0-9][ABEHMNPRVWXY]?\\s?[0-9][ABD-HJLNP-UW-Z]{2}|[A-PR-UWYZ][A-HK-Y][0-9]{2}\\s?[0-9][ABD-HJLNP-UW-Z]{2})\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "82f3f26e97c5": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Führerscheinnummer (Post-2013 EU-Format, 11 Zeichen)",
+          "regex": "\\b[A-Z]{2}\\d{8}[A-Z0-9]\\b",
+          "score": 0.35
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "834188f8cf95": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Passport (very weak)",
+          "regex": "(?i)\\b[A-Z]{2}\\d{7}\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "83c304c1b740": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "UK Vehicle Registration (current)",
+          "regex": "\\b[A-HJ-PR-Y][A-HJ-PR-Y](?:0[1-9]|[1-7][0-9])[- ]?[A-HJ-PR-Z]{3}\\b",
+          "score": 0.3
+        },
+        {
+          "name": "UK Vehicle Registration (prefix)",
+          "regex": "\\b[A-HJ-NPR-TV-Y]\\d{1,3}[- ]?[A-HJ-PR-Y][A-HJ-PR-Z]{2}\\b",
+          "score": 0.2
+        },
+        {
+          "name": "UK Vehicle Registration (suffix)",
+          "regex": "\\b[A-HJ-PR-Z]{3}[- ]?\\d{1,3}[- ]?[A-HJ-NPR-TV-Y]\\b",
+          "score": 0.15
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "885727618a03": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "All Credit Cards (weak)",
+          "regex": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "8962f8076f77": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "South African Passport",
+          "regex": "\\b[ADMT]\\d{8}\\b",
+          "score": 0.2
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "902a315dea79": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "TNIN (Medium)",
+          "regex": "\\b[1-9](?:[134][0-9]|2[0-7]|5[0-8]|[67][01234567]|[89][0123456])\\d{10}\\b",
+          "score": 0.5
+        }
+      ],
+      "replacement_pairs": [],
+      "version": "0.0.1"
+    },
+    "95e71de85c5d": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "zip",
+          "regex": "\\b\\d{5}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "9c4e848864e3": {
+      "deny_list": [
+        "Mr.",
+        "Mrs."
+      ],
+      "deny_list_score": 0.64,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(Mr\\.|Mrs\\.)(?:(?=\\W)|$)",
+          "score": 0.64
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "a370ad58a0ab": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "SSN1 (very weak)",
+          "regex": "\\b([0-9]{5})-([0-9]{4})\\b",
+          "score": 0.05
+        },
+        {
+          "name": "SSN2 (very weak)",
+          "regex": "\\b([0-9]{3})-([0-9]{6})\\b",
+          "score": 0.05
+        },
+        {
+          "name": "SSN3 (very weak)",
+          "regex": "\\b(([0-9]{3})-([0-9]{2})-([0-9]{4}))\\b",
+          "score": 0.05
+        },
+        {
+          "name": "SSN4 (very weak)",
+          "regex": "\\b[0-9]{9}\\b",
+          "score": 0.05
+        },
+        {
+          "name": "SSN5 (medium)",
+          "regex": "\\b([0-9]{3})[- .]([0-9]{2})[- .]([0-9]{4})\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "a5817fcb596c": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "BRN (Weak)",
+          "regex": "(?<!\\d)\\d{3}-\\d{2}-\\d{5}(?!\\d)",
+          "score": 0.1
+        },
+        {
+          "name": "BRN (Very weak)",
+          "regex": "(?<!\\d)\\d{10}(?!\\d)",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "a5fb12acb9de": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "MAC_COLON_OR_HYPHEN",
+          "regex": "\\b[0-9A-Fa-f]{2}([:-])(?:[0-9A-Fa-f]{2}\\1){4}[0-9A-Fa-f]{2}\\b",
+          "score": 0.6
+        },
+        {
+          "name": "MAC_CISCO_DOT",
+          "regex": "\\b[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\.[0-9A-Fa-f]{4}\\b",
+          "score": 0.6
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "a70dcd3b4eef": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "FRN (Medium)",
+          "regex": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[5-8]\\d{6}(?!\\d)",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "a9f47f4c135c": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "PASSPORT",
+          "regex": "\\b[A-Z][1-9]\\d\\s?\\d{4}[1-9]\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "ab6c7e1eeb38": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Rentenversicherungsnummer (Strict, with birth date structure)",
+          "regex": "\\b\\d{2}(0[1-9]|[12]\\d|3[01]|5[1-9]|[67]\\d|8[01])(0[1-9]|1[0-2])\\d{2}[A-Z]\\d{2}[0-9]\\b",
+          "score": 0.5
+        },
+        {
+          "name": "Rentenversicherungsnummer (Relaxed)",
+          "regex": "\\b\\d{8}[A-Z]\\d{3}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "b299720f69ca": {
+      "deny_list": [
+        "phone",
+        "name"
+      ],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(phone|name)(?:(?=\\W)|$)",
+          "score": 1.0
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "b5cef7070eb9": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "TIN (Low)",
+          "regex": "\\b(\\d{3}-\\d{3}-\\d{3}(-\\d{3})?)\\b",
+          "score": 0.05
+        },
+        {
+          "name": "TIN (Very Low)",
+          "regex": "\\b(\\d{9}|\\d{12})\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "b70293d12b78": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "test_pattern",
+          "regex": "\\d{3}",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "b786bbaccf79": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (DE + 9 digits)",
+          "regex": "\\bDE\\d{9}\\b",
+          "score": 0.5
+        },
+        {
+          "name": "Umsatzsteuer-Identifikationsnummer USt-IdNr. (with separators)",
+          "regex": "\\bDE[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}[\\s.\\-]?\\d{3}\\b",
+          "score": 0.4
+        }
+      ],
+      "strict_checksum": false,
+      "version": "0.0.1"
+    },
+    "b9fd93a94a7b": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "slow",
+          "regex": "\\d+",
+          "score": 0.5
+        },
+        {
+          "name": "fast",
+          "regex": "[a-z]+",
+          "score": 0.6
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "ba61af841024": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "TR_NATIONAL_ID",
+          "regex": "\\b[1-9][0-9]{10}\\b",
+          "score": 0.3
+        }
+      ],
+      "replacement_pairs": [],
+      "version": "0.0.1"
+    },
+    "bcd50a4d1c68": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "VOTER",
+          "regex": "\\b([A-Za-z]{1}[ABCDGHJKMNPRSYabcdghjkmnprsy]{1}[A-Za-z]{1}([0-9]){7})\\b",
+          "score": 0.4
+        },
+        {
+          "name": "VOTER",
+          "regex": "\\b([A-Za-z]){3}([0-9]){7}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "bd0149e1ea8b": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "South African VAT Number",
+          "regex": "\\b4\\d{9}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "bdafbd709292": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Finnish Personal Identity Code (Medium)",
+          "regex": "\\b(\\d{6})([-+ABCDEFYXWVU])(\\d{3})([0123456789ABCDEFHJKLMNPRSTUVWXY])\\b",
+          "score": 0.5
+        },
+        {
+          "name": "Finnish Personal Identity Code (Very Weak)",
+          "regex": "(\\d{6})([-+ABCDEFYXWVU])(\\d{3})([0123456789ABCDEFHJKLMNPRSTUVWXY])",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "bdfa37a05580": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 0,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "test",
+          "regex": "test",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "bf85443ac8f4": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "test_pattern",
+          "regex": "\\b[A-Z0-9]{8}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "c4bc16734199": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Swedish Organisationsnummer (Medium)",
+          "regex": "\\b\\d{6}[-]?\\d{4}\\b",
+          "score": 0.6
+        },
+        {
+          "name": "Swedish Organisationsnummer (Weak)",
+          "regex": "\\d{6}[-]?\\d{4}",
+          "score": 0.2
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "c871d8c988e1": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Itin (very weak)",
+          "regex": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b|\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+          "score": 0.05
+        },
+        {
+          "name": "Itin (weak)",
+          "regex": "\\b9\\d{2}(5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))\\d{4}\\b",
+          "score": 0.3
+        },
+        {
+          "name": "Itin (medium)",
+          "regex": "\\b9\\d{2}[- ](5\\d|6[0-5]|7\\d|8[0-8]|9([0-2]|[4-9]))[- ]\\d{4}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "c9c4b06857e6": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Email (Medium)",
+          "regex": "\\b((([!#$%&'*+\\-/=?^_`{|}~\\w])|([!#$%&'*+\\-/=?^_`{|}~\\w][!#$%&'*+\\-/=?^_`{|}~\\.\\w]{0,}[!#$%&'*+\\-/=?^_`{|}~\\w]))[@]\\w+(?:-+\\w+)*(?:\\.\\w+(?:-+\\w+)*)+)\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "cc6334bdf234": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Swedish Personnummer (Medium)",
+          "regex": "\\b(\\d{6,8})([-+]?)\\d{4}\\b",
+          "score": 0.5
+        },
+        {
+          "name": "Swedish Personnummer (Very Weak)",
+          "regex": "(\\d{6,8})([-+]?)\\d{4}",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "ccc06d46ef31": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "CA Postal Code (strict, with space)",
+          "regex": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] \\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+          "score": 0.3
+        },
+        {
+          "name": "CA Postal Code (weak, no space)",
+          "regex": "\\b[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z]\\d[ABCEGHJ-NPRSTV-Z]\\d\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "cd1d7c03d7c9": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Driver License",
+          "regex": "\\b(?i)(([A-Z]{2}\\d{7}[A-Z])|(U1[BCDEFGHLJKMNPRSTUWYXZ0-9]{7}[A-Z]))\\b",
+          "score": 0.2
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "d3b5759c4cfc": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "NINO (medium)",
+          "regex": "\\b(?!bg|gb|nk|kn|nt|tn|zz|BG|GB|NK|KN|NT|TN|ZZ)([a-ceghj-pr-tw-zA-CEGHJ-PR-TW-Z]{1}[a-ceghj-npr-tw-zA-CEGHJ-NPR-TW-Z]{1}) ?([0-9]{2}) ?([0-9]{2}) ?([0-9]{2}) ?([a-dA-D]{1})\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "d49ebbc4141a": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "RRN (Medium)",
+          "regex": "(?<!\\d)\\d{2}(0[1-9]|1[0-2])(0[1-9]|[12]\\d|3[01])(-?)[1-4]\\d{6}(?!\\d)",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "d58fae9a7ee1": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 0,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "test_pattern",
+          "regex": "test",
+          "score": 0.8
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "d614950bff7f": {
+      "deny_list": [
+        "Mr.",
+        "Mr"
+      ],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "deny_list",
+          "regex": "(?:^|(?<=\\W))(Mr\\.|Mr)(?:(?=\\W)|$)",
+          "score": 1.0
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "d87a241d0922": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "zip code (weak)",
+          "regex": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "daab3c68a6e3": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "NIE_LOOSE",
+          "regex": "\\b[X-Z][0-9A-Za-z]{6}[A-Z]\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "db1a916f2b75": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "missilepattern",
+          "regex": "(\\W)(missile)(\\W)",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "dd1868354c3a": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Nric (weak)",
+          "regex": "(?i)(\\b[A-Z][0-9]{7}[A-Z]\\b)",
+          "score": 0.3
+        },
+        {
+          "name": "Nric (medium)",
+          "regex": "(?i)(\\b[STFGM][0-9]{7}[A-Z]\\b)",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "e5b55fa23558": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "NPI (weak)",
+          "regex": "\\b[12]\\d{9}\\b",
+          "score": 0.1
+        },
+        {
+          "name": "NPI (medium)",
+          "regex": "\\b[12]\\d{3}[ -]\\d{3}[ -]\\d{3}\\b",
+          "score": 0.4
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "e60d814fb472": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "MBI (weak)",
+          "regex": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9][ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+          "score": 0.3
+        },
+        {
+          "name": "MBI (medium)",
+          "regex": "\\b[0-9][ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][0-9ACDEFGHJKMNPQRTUVWXY][0-9]-[ACDEFGHJKMNPQRTUVWXY][ACDEFGHJKMNPQRTUVWXY][0-9][0-9]\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "e6ba30eaed08": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "South African Driver's Licence",
+          "regex": "\\b\\d{6,10}[A-Z0-9]{2,5}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "e70a5c230e5d": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Standard Url",
+          "regex": "(?i)(?:https?://)((www\\d{0,3}[.])?[a-z0-9.\\-]{1,253}[.](?:(?:com)|(?:edu)|(?:gov)|(?:int)|(?:mil)|(?:net)|(?:onl)|(?:org)|(?:pro)|(?:red)|(?:tel)|(?:uno)|(?:xxx)|(?:academy)|(?:accountant)|(?:accountants)|(?:actor)|(?:adult)|(?:africa)|(?:agency)|(?:airforce)|(?:apartments)|(?:app)|(?:archi)|(?:army)|(?:art)|(?:asia)|(?:associates)|(?:attorney)|(?:auction)|(?:audio)|(?:auto)|(?:autos)|(?:baby)|(?:band)|(?:bar)|(?:bargains)|(?:beer)|(?:berlin)|(?:best)|(?:bet)|(?:bid)|(?:bike)|(?:bio)|(?:black)|(?:blackfriday)|(?:blog)|(?:blue)|(?:boats)|(?:bond)|(?:boo)|(?:boston)|(?:bot)|(?:boutique)|(?:build)|(?:builders)|(?:business)|(?:buzz)|(?:cab)|(?:cafe)|(?:cam)|(?:camera)|(?:camp)|(?:capital)|(?:car)|(?:cards)|(?:care)|(?:careers)|(?:cars)|(?:casa)|(?:cash)|(?:casino)|(?:catering)|(?:center)|(?:ceo)|(?:cfd)|(?:charity)|(?:chat)|(?:cheap)|(?:christmas)|(?:church)|(?:city)|(?:claims)|(?:cleaning)|(?:click)|(?:clinic)|(?:clothing)|(?:cloud)|(?:club)|(?:codes)|(?:coffee)|(?:college)|(?:com)|(?:community)|(?:company)|(?:computer)|(?:condos)|(?:construction)|(?:consulting)|(?:contact)|(?:contractors)|(?:cooking)|(?:cool)|(?:coupons)|(?:courses)|(?:credit)|(?:creditcard)|(?:cricket)|(?:cruises)|(?:cyou)|(?:dad)|(?:dance)|(?:date)|(?:dating)|(?:day)|(?:degree)|(?:delivery)|(?:democrat)|(?:dental)|(?:dentist)|(?:desi)|(?:design)|(?:dev)|(?:diamonds)|(?:diet)|(?:digital)|(?:direct)|(?:directory)|(?:discount)|(?:doctor)|(?:dog)|(?:domains)|(?:download)|(?:earth)|(?:eco)|(?:education)|(?:email)|(?:energy)|(?:engineer)|(?:engineering)|(?:enterprises)|(?:equipment)|(?:esq)|(?:estate)|(?:events)|(?:exchange)|(?:expert)|(?:exposed)|(?:express)|(?:fail)|(?:faith)|(?:family)|(?:fans)|(?:farm)|(?:fashion)|(?:feedback)|(?:film)|(?:finance)|(?:financial)|(?:fish)|(?:fishing)|(?:fit)|(?:fitness)|(?:flights)|(?:florist)|(?:flowers)|(?:football)|(?:forsale)|(?:foundation)|(?:fun)|(?:fund)|(?:furniture)|(?:futbol)|(?:fyi)|(?:gallery)|(?:game)|(?:games)|(?:garden)|(?:gay)|(?:gdn)|(?:gifts)|(?:gives)|(?:giving)|(?:glass)|(?:global)|(?:gmbh)|(?:gold)|(?:golf)|(?:graphics)|(?:gratis)|(?:green)|(?:gripe)|(?:group)|(?:guide)|(?:guitars)|(?:guru)|(?:hair)|(?:hamburg)|(?:haus)|(?:health)|(?:healthcare)|(?:help)|(?:hiphop)|(?:hockey)|(?:holdings)|(?:holiday)|(?:homes)|(?:horse)|(?:hospital)|(?:host)|(?:hosting)|(?:house)|(?:how)|(?:icu)|(?:info)|(?:ink)|(?:institute)|(?:insure)|(?:international)|(?:investments)|(?:irish)|(?:jewelry)|(?:jetzt)|(?:juegos)|(?:kaufen)|(?:kids)|(?:kitchen)|(?:kiwi)|(?:krd)|(?:kyoto)|(?:land)|(?:lat)|(?:law)|(?:lawyer)|(?:lease)|(?:legal)|(?:lgbt)|(?:life)|(?:lighting)|(?:limited)|(?:limo)|(?:link)|(?:live)|(?:loan)|(?:loans)|(?:lol)|(?:london)|(?:love)|(?:ltd)|(?:ltda)|(?:luxury)|(?:maison)|(?:management)|(?:market)|(?:marketing)|(?:markets)|(?:mba)|(?:media)|(?:melbourne)|(?:meme)|(?:memorial)|(?:men)|(?:miami)|(?:mobi)|(?:moda)|(?:moe)|(?:mom)|(?:money)|(?:monster)|(?:mortgage)|(?:motorcycles)|(?:mov)|(?:movie)|(?:nagoya)|(?:name)|(?:navy)|(?:network)|(?:new)|(?:news)|(?:ngo)|(?:ninja)|(?:now)|(?:nyc)|(?:observer)|(?:okinawa)|(?:one)|(?:ong)|(?:onl)|(?:online)|(?:organic)|(?:osaka)|(?:page)|(?:paris)|(?:partners)|(?:parts)|(?:party)|(?:pet)|(?:phd)|(?:photo)|(?:photography)|(?:photos)|(?:pics)|(?:pictures)|(?:pink)|(?:pizza)|(?:place)|(?:plumbing)|(?:plus)|(?:poker)|(?:porn)|(?:press)|(?:pro)|(?:productions)|(?:prof)|(?:promo)|(?:properties)|(?:property)|(?:protection)|(?:pub)|(?:quest)|(?:racing)|(?:recipes)|(?:red)|(?:rehab)|(?:reise)|(?:reisen)|(?:rent)|(?:rentals)|(?:repair)|(?:report)|(?:republican)|(?:rest)|(?:restaurant)|(?:review)|(?:reviews)|(?:rip)|(?:rocks)|(?:rodeo)|(?:rsvp)|(?:run)|(?:saarland)|(?:sale)|(?:salon)|(?:sarl)|(?:sbs)|(?:school)|(?:schule)|(?:science)|(?:services)|(?:sex)|(?:sexy)|(?:sh)|(?:shoes)|(?:shop)|(?:shopping)|(?:show)|(?:singles)|(?:site)|(?:skin)|(?:soccer)|(?:social)|(?:software)|(?:solar)|(?:solutions)|(?:soy)|(?:space)|(?:spiegel)|(?:study)|(?:style)|(?:sucks)|(?:supply)|(?:support)|(?:surf)|(?:surgery)|(?:systems)|(?:tax)|(?:taxi)|(?:team)|(?:tech)|(?:technology)|(?:tel)|(?:theater)|(?:tips)|(?:tires)|(?:today)|(?:tools)|(?:top)|(?:tours)|(?:town)|(?:toys)|(?:trade)|(?:training)|(?:tube)|(?:uk)|(?:university)|(?:uno)|(?:vacations)|(?:ventures)|(?:vet)|(?:video)|(?:villas)|(?:vin)|(?:vip)|(?:vision)|(?:vlaanderen)|(?:vodka)|(?:vote)|(?:voting)|(?:voyage)|(?:wales)|(?:wang)|(?:watch)|(?:webcam)|(?:website)|(?:wedding)|(?:wiki)|(?:wine)|(?:work)|(?:works)|(?:world)|(?:wtf)|(?:xyz)|(?:yoga)|(?:yokohama)|(?:you)|(?:zone)|(?:ac)|(?:ad)|(?:ae)|(?:af)|(?:ag)|(?:ai)|(?:al)|(?:am)|(?:an)|(?:ao)|(?:aq)|(?:ar)|(?:as)|(?:at)|(?:au)|(?:aw)|(?:ax)|(?:az)|(?:ba)|(?:bb)|(?:bd)|(?:be)|(?:bf)|(?:bg)|(?:bh)|(?:bi)|(?:bj)|(?:bm)|(?:bn)|(?:bo)|(?:br)|(?:bs)|(?:bt)|(?:bv)|(?:bw)|(?:by)|(?:bz)|(?:ca)|(?:cc)|(?:cd)|(?:cf)|(?:cg)|(?:ch)|(?:ci)|(?:ck)|(?:cl)|(?:cm)|(?:cn)|(?:co)|(?:cr)|(?:cu)|(?:cv)|(?:cw)|(?:cx)|(?:cy)|(?:cz)|(?:de)|(?:dj)|(?:dk)|(?:dm)|(?:do)|(?:dz)|(?:ec)|(?:ee)|(?:eg)|(?:er)|(?:es)|(?:et)|(?:eu)|(?:fi)|(?:fj)|(?:fk)|(?:fm)|(?:fo)|(?:fr)|(?:ga)|(?:gb)|(?:gd)|(?:ge)|(?:gf)|(?:gg)|(?:gh)|(?:gi)|(?:gl)|(?:gm)|(?:gn)|(?:gp)|(?:gq)|(?:gr)|(?:gs)|(?:gt)|(?:gu)|(?:gw)|(?:gy)|(?:hk)|(?:hm)|(?:hn)|(?:hr)|(?:ht)|(?:hu)|(?:id)|(?:ie)|(?:il)|(?:im)|(?:in)|(?:io)|(?:iq)|(?:ir)|(?:is)|(?:it)|(?:je)|(?:jm)|(?:jo)|(?:jp)|(?:ke)|(?:kg)|(?:kh)|(?:ki)|(?:km)|(?:kn)|(?:kp)|(?:kr)|(?:kw)|(?:ky)|(?:kz)|(?:la)|(?:lb)|(?:lc)|(?:li)|(?:lk)|(?:lr)|(?:ls)|(?:lt)|(?:lu)|(?:lv)|(?:ly)|(?:ma)|(?:mc)|(?:md)|(?:me)|(?:mg)|(?:mh)|(?:mk)|(?:ml)|(?:mm)|(?:mn)|(?:mo)|(?:mp)|(?:mq)|(?:mr)|(?:ms)|(?:mt)|(?:mu)|(?:mv)|(?:mw)|(?:mx)|(?:my)|(?:mz)|(?:na)|(?:nc)|(?:ne)|(?:nf)|(?:ng)|(?:ni)|(?:nl)|(?:no)|(?:np)|(?:nr)|(?:nu)|(?:nz)|(?:om)|(?:pa)|(?:pe)|(?:pf)|(?:pg)|(?:ph)|(?:pk)|(?:pl)|(?:pm)|(?:pn)|(?:pr)|(?:ps)|(?:pt)|(?:pw)|(?:py)|(?:qa)|(?:re)|(?:ro)|(?:rs)|(?:ru)|(?:rw)|(?:sa)|(?:sb)|(?:sc)|(?:sd)|(?:se)|(?:sg)|(?:sh)|(?:si)|(?:sj)|(?:sk)|(?:sl)|(?:sm)|(?:sn)|(?:so)|(?:sr)|(?:st)|(?:su)|(?:sv)|(?:sx)|(?:sy)|(?:sz)|(?:tc)|(?:td)|(?:tf)|(?:tg)|(?:th)|(?:tj)|(?:tk)|(?:tl)|(?:tm)|(?:tn)|(?:to)|(?:tp)|(?:tr)|(?:tt)|(?:tv)|(?:tw)|(?:tz)|(?:ua)|(?:ug)|(?:uk)|(?:us)|(?:uy)|(?:uz)|(?:va)|(?:vc)|(?:ve)|(?:vg)|(?:vi)|(?:vn)|(?:vu)|(?:wf)|(?:ws)|(?:ye)|(?:yt)|(?:za)|(?:zm)|(?:zw))(?:/[^\\s()<>\\\"']*)?)",
+          "score": 0.6
+        },
+        {
+          "name": "Non schema URL",
+          "regex": "(?i)((www\\d{0,3}[.])?[a-z0-9.\\-]{1,253}[.](?:(?:com)|(?:edu)|(?:gov)|(?:int)|(?:mil)|(?:net)|(?:onl)|(?:org)|(?:pro)|(?:red)|(?:tel)|(?:uno)|(?:xxx)|(?:academy)|(?:accountant)|(?:accountants)|(?:actor)|(?:adult)|(?:africa)|(?:agency)|(?:airforce)|(?:apartments)|(?:app)|(?:archi)|(?:army)|(?:art)|(?:asia)|(?:associates)|(?:attorney)|(?:auction)|(?:audio)|(?:auto)|(?:autos)|(?:baby)|(?:band)|(?:bar)|(?:bargains)|(?:beer)|(?:berlin)|(?:best)|(?:bet)|(?:bid)|(?:bike)|(?:bio)|(?:black)|(?:blackfriday)|(?:blog)|(?:blue)|(?:boats)|(?:bond)|(?:boo)|(?:boston)|(?:bot)|(?:boutique)|(?:build)|(?:builders)|(?:business)|(?:buzz)|(?:cab)|(?:cafe)|(?:cam)|(?:camera)|(?:camp)|(?:capital)|(?:car)|(?:cards)|(?:care)|(?:careers)|(?:cars)|(?:casa)|(?:cash)|(?:casino)|(?:catering)|(?:center)|(?:ceo)|(?:cfd)|(?:charity)|(?:chat)|(?:cheap)|(?:christmas)|(?:church)|(?:city)|(?:claims)|(?:cleaning)|(?:click)|(?:clinic)|(?:clothing)|(?:cloud)|(?:club)|(?:codes)|(?:coffee)|(?:college)|(?:com)|(?:community)|(?:company)|(?:computer)|(?:condos)|(?:construction)|(?:consulting)|(?:contact)|(?:contractors)|(?:cooking)|(?:cool)|(?:coupons)|(?:courses)|(?:credit)|(?:creditcard)|(?:cricket)|(?:cruises)|(?:cyou)|(?:dad)|(?:dance)|(?:date)|(?:dating)|(?:day)|(?:degree)|(?:delivery)|(?:democrat)|(?:dental)|(?:dentist)|(?:desi)|(?:design)|(?:dev)|(?:diamonds)|(?:diet)|(?:digital)|(?:direct)|(?:directory)|(?:discount)|(?:doctor)|(?:dog)|(?:domains)|(?:download)|(?:earth)|(?:eco)|(?:education)|(?:email)|(?:energy)|(?:engineer)|(?:engineering)|(?:enterprises)|(?:equipment)|(?:esq)|(?:estate)|(?:events)|(?:exchange)|(?:expert)|(?:exposed)|(?:express)|(?:fail)|(?:faith)|(?:family)|(?:fans)|(?:farm)|(?:fashion)|(?:feedback)|(?:film)|(?:finance)|(?:financial)|(?:fish)|(?:fishing)|(?:fit)|(?:fitness)|(?:flights)|(?:florist)|(?:flowers)|(?:football)|(?:forsale)|(?:foundation)|(?:fun)|(?:fund)|(?:furniture)|(?:futbol)|(?:fyi)|(?:gallery)|(?:game)|(?:games)|(?:garden)|(?:gay)|(?:gdn)|(?:gifts)|(?:gives)|(?:giving)|(?:glass)|(?:global)|(?:gmbh)|(?:gold)|(?:golf)|(?:graphics)|(?:gratis)|(?:green)|(?:gripe)|(?:group)|(?:guide)|(?:guitars)|(?:guru)|(?:hair)|(?:hamburg)|(?:haus)|(?:health)|(?:healthcare)|(?:help)|(?:hiphop)|(?:hockey)|(?:holdings)|(?:holiday)|(?:homes)|(?:horse)|(?:hospital)|(?:host)|(?:hosting)|(?:house)|(?:how)|(?:icu)|(?:info)|(?:ink)|(?:institute)|(?:insure)|(?:international)|(?:investments)|(?:irish)|(?:jewelry)|(?:jetzt)|(?:juegos)|(?:kaufen)|(?:kids)|(?:kitchen)|(?:kiwi)|(?:krd)|(?:kyoto)|(?:land)|(?:lat)|(?:law)|(?:lawyer)|(?:lease)|(?:legal)|(?:lgbt)|(?:life)|(?:lighting)|(?:limited)|(?:limo)|(?:link)|(?:live)|(?:loan)|(?:loans)|(?:lol)|(?:london)|(?:love)|(?:ltd)|(?:ltda)|(?:luxury)|(?:maison)|(?:management)|(?:market)|(?:marketing)|(?:markets)|(?:mba)|(?:media)|(?:melbourne)|(?:meme)|(?:memorial)|(?:men)|(?:miami)|(?:mobi)|(?:moda)|(?:moe)|(?:mom)|(?:money)|(?:monster)|(?:mortgage)|(?:motorcycles)|(?:mov)|(?:movie)|(?:nagoya)|(?:name)|(?:navy)|(?:network)|(?:new)|(?:news)|(?:ngo)|(?:ninja)|(?:now)|(?:nyc)|(?:observer)|(?:okinawa)|(?:one)|(?:ong)|(?:onl)|(?:online)|(?:organic)|(?:osaka)|(?:page)|(?:paris)|(?:partners)|(?:parts)|(?:party)|(?:pet)|(?:phd)|(?:photo)|(?:photography)|(?:photos)|(?:pics)|(?:pictures)|(?:pink)|(?:pizza)|(?:place)|(?:plumbing)|(?:plus)|(?:poker)|(?:porn)|(?:press)|(?:pro)|(?:productions)|(?:prof)|(?:promo)|(?:properties)|(?:property)|(?:protection)|(?:pub)|(?:quest)|(?:racing)|(?:recipes)|(?:red)|(?:rehab)|(?:reise)|(?:reisen)|(?:rent)|(?:rentals)|(?:repair)|(?:report)|(?:republican)|(?:rest)|(?:restaurant)|(?:review)|(?:reviews)|(?:rip)|(?:rocks)|(?:rodeo)|(?:rsvp)|(?:run)|(?:saarland)|(?:sale)|(?:salon)|(?:sarl)|(?:sbs)|(?:school)|(?:schule)|(?:science)|(?:services)|(?:sex)|(?:sexy)|(?:sh)|(?:shoes)|(?:shop)|(?:shopping)|(?:show)|(?:singles)|(?:site)|(?:skin)|(?:soccer)|(?:social)|(?:software)|(?:solar)|(?:solutions)|(?:soy)|(?:space)|(?:spiegel)|(?:study)|(?:style)|(?:sucks)|(?:supply)|(?:support)|(?:surf)|(?:surgery)|(?:systems)|(?:tax)|(?:taxi)|(?:team)|(?:tech)|(?:technology)|(?:tel)|(?:theater)|(?:tips)|(?:tires)|(?:today)|(?:tools)|(?:top)|(?:tours)|(?:town)|(?:toys)|(?:trade)|(?:training)|(?:tube)|(?:uk)|(?:university)|(?:uno)|(?:vacations)|(?:ventures)|(?:vet)|(?:video)|(?:villas)|(?:vin)|(?:vip)|(?:vision)|(?:vlaanderen)|(?:vodka)|(?:vote)|(?:voting)|(?:voyage)|(?:wales)|(?:wang)|(?:watch)|(?:webcam)|(?:website)|(?:wedding)|(?:wiki)|(?:wine)|(?:work)|(?:works)|(?:world)|(?:wtf)|(?:xyz)|(?:yoga)|(?:yokohama)|(?:you)|(?:zone)|(?:ac)|(?:ad)|(?:ae)|(?:af)|(?:ag)|(?:ai)|(?:al)|(?:am)|(?:an)|(?:ao)|(?:aq)|(?:ar)|(?:as)|(?:at)|(?:au)|(?:aw)|(?:ax)|(?:az)|(?:ba)|(?:bb)|(?:bd)|(?:be)|(?:bf)|(?:bg)|(?:bh)|(?:bi)|(?:bj)|(?:bm)|(?:bn)|(?:bo)|(?:br)|(?:bs)|(?:bt)|(?:bv)|(?:bw)|(?:by)|(?:bz)|(?:ca)|(?:cc)|(?:cd)|(?:cf)|(?:cg)|(?:ch)|(?:ci)|(?:ck)|(?:cl)|(?:cm)|(?:cn)|(?:co)|(?:cr)|(?:cu)|(?:cv)|(?:cw)|(?:cx)|(?:cy)|(?:cz)|(?:de)|(?:dj)|(?:dk)|(?:dm)|(?:do)|(?:dz)|(?:ec)|(?:ee)|(?:eg)|(?:er)|(?:es)|(?:et)|(?:eu)|(?:fi)|(?:fj)|(?:fk)|(?:fm)|(?:fo)|(?:fr)|(?:ga)|(?:gb)|(?:gd)|(?:ge)|(?:gf)|(?:gg)|(?:gh)|(?:gi)|(?:gl)|(?:gm)|(?:gn)|(?:gp)|(?:gq)|(?:gr)|(?:gs)|(?:gt)|(?:gu)|(?:gw)|(?:gy)|(?:hk)|(?:hm)|(?:hn)|(?:hr)|(?:ht)|(?:hu)|(?:id)|(?:ie)|(?:il)|(?:im)|(?:in)|(?:io)|(?:iq)|(?:ir)|(?:is)|(?:it)|(?:je)|(?:jm)|(?:jo)|(?:jp)|(?:ke)|(?:kg)|(?:kh)|(?:ki)|(?:km)|(?:kn)|(?:kp)|(?:kr)|(?:kw)|(?:ky)|(?:kz)|(?:la)|(?:lb)|(?:lc)|(?:li)|(?:lk)|(?:lr)|(?:ls)|(?:lt)|(?:lu)|(?:lv)|(?:ly)|(?:ma)|(?:mc)|(?:md)|(?:me)|(?:mg)|(?:mh)|(?:mk)|(?:ml)|(?:mm)|(?:mn)|(?:mo)|(?:mp)|(?:mq)|(?:mr)|(?:ms)|(?:mt)|(?:mu)|(?:mv)|(?:mw)|(?:mx)|(?:my)|(?:mz)|(?:na)|(?:nc)|(?:ne)|(?:nf)|(?:ng)|(?:ni)|(?:nl)|(?:no)|(?:np)|(?:nr)|(?:nu)|(?:nz)|(?:om)|(?:pa)|(?:pe)|(?:pf)|(?:pg)|(?:ph)|(?:pk)|(?:pl)|(?:pm)|(?:pn)|(?:pr)|(?:ps)|(?:pt)|(?:pw)|(?:py)|(?:qa)|(?:re)|(?:ro)|(?:rs)|(?:ru)|(?:rw)|(?:sa)|(?:sb)|(?:sc)|(?:sd)|(?:se)|(?:sg)|(?:sh)|(?:si)|(?:sj)|(?:sk)|(?:sl)|(?:sm)|(?:sn)|(?:so)|(?:sr)|(?:st)|(?:su)|(?:sv)|(?:sx)|(?:sy)|(?:sz)|(?:tc)|(?:td)|(?:tf)|(?:tg)|(?:th)|(?:tj)|(?:tk)|(?:tl)|(?:tm)|(?:tn)|(?:to)|(?:tp)|(?:tr)|(?:tt)|(?:tv)|(?:tw)|(?:tz)|(?:ua)|(?:ug)|(?:uk)|(?:us)|(?:uy)|(?:uz)|(?:va)|(?:vc)|(?:ve)|(?:vg)|(?:vi)|(?:vn)|(?:vu)|(?:wf)|(?:ws)|(?:ye)|(?:yt)|(?:za)|(?:zm)|(?:zw))(?:/[^\\s()<>\\\"']*)?)",
+          "score": 0.5
+        },
+        {
+          "name": "Quoted URL",
+          "regex": "(?i)[\"\\'](https?://((www\\d{0,3}[.])?[a-z0-9.\\-]{1,253}[.](?:(?:com)|(?:edu)|(?:gov)|(?:int)|(?:mil)|(?:net)|(?:onl)|(?:org)|(?:pro)|(?:red)|(?:tel)|(?:uno)|(?:xxx)|(?:academy)|(?:accountant)|(?:accountants)|(?:actor)|(?:adult)|(?:africa)|(?:agency)|(?:airforce)|(?:apartments)|(?:app)|(?:archi)|(?:army)|(?:art)|(?:asia)|(?:associates)|(?:attorney)|(?:auction)|(?:audio)|(?:auto)|(?:autos)|(?:baby)|(?:band)|(?:bar)|(?:bargains)|(?:beer)|(?:berlin)|(?:best)|(?:bet)|(?:bid)|(?:bike)|(?:bio)|(?:black)|(?:blackfriday)|(?:blog)|(?:blue)|(?:boats)|(?:bond)|(?:boo)|(?:boston)|(?:bot)|(?:boutique)|(?:build)|(?:builders)|(?:business)|(?:buzz)|(?:cab)|(?:cafe)|(?:cam)|(?:camera)|(?:camp)|(?:capital)|(?:car)|(?:cards)|(?:care)|(?:careers)|(?:cars)|(?:casa)|(?:cash)|(?:casino)|(?:catering)|(?:center)|(?:ceo)|(?:cfd)|(?:charity)|(?:chat)|(?:cheap)|(?:christmas)|(?:church)|(?:city)|(?:claims)|(?:cleaning)|(?:click)|(?:clinic)|(?:clothing)|(?:cloud)|(?:club)|(?:codes)|(?:coffee)|(?:college)|(?:com)|(?:community)|(?:company)|(?:computer)|(?:condos)|(?:construction)|(?:consulting)|(?:contact)|(?:contractors)|(?:cooking)|(?:cool)|(?:coupons)|(?:courses)|(?:credit)|(?:creditcard)|(?:cricket)|(?:cruises)|(?:cyou)|(?:dad)|(?:dance)|(?:date)|(?:dating)|(?:day)|(?:degree)|(?:delivery)|(?:democrat)|(?:dental)|(?:dentist)|(?:desi)|(?:design)|(?:dev)|(?:diamonds)|(?:diet)|(?:digital)|(?:direct)|(?:directory)|(?:discount)|(?:doctor)|(?:dog)|(?:domains)|(?:download)|(?:earth)|(?:eco)|(?:education)|(?:email)|(?:energy)|(?:engineer)|(?:engineering)|(?:enterprises)|(?:equipment)|(?:esq)|(?:estate)|(?:events)|(?:exchange)|(?:expert)|(?:exposed)|(?:express)|(?:fail)|(?:faith)|(?:family)|(?:fans)|(?:farm)|(?:fashion)|(?:feedback)|(?:film)|(?:finance)|(?:financial)|(?:fish)|(?:fishing)|(?:fit)|(?:fitness)|(?:flights)|(?:florist)|(?:flowers)|(?:football)|(?:forsale)|(?:foundation)|(?:fun)|(?:fund)|(?:furniture)|(?:futbol)|(?:fyi)|(?:gallery)|(?:game)|(?:games)|(?:garden)|(?:gay)|(?:gdn)|(?:gifts)|(?:gives)|(?:giving)|(?:glass)|(?:global)|(?:gmbh)|(?:gold)|(?:golf)|(?:graphics)|(?:gratis)|(?:green)|(?:gripe)|(?:group)|(?:guide)|(?:guitars)|(?:guru)|(?:hair)|(?:hamburg)|(?:haus)|(?:health)|(?:healthcare)|(?:help)|(?:hiphop)|(?:hockey)|(?:holdings)|(?:holiday)|(?:homes)|(?:horse)|(?:hospital)|(?:host)|(?:hosting)|(?:house)|(?:how)|(?:icu)|(?:info)|(?:ink)|(?:institute)|(?:insure)|(?:international)|(?:investments)|(?:irish)|(?:jewelry)|(?:jetzt)|(?:juegos)|(?:kaufen)|(?:kids)|(?:kitchen)|(?:kiwi)|(?:krd)|(?:kyoto)|(?:land)|(?:lat)|(?:law)|(?:lawyer)|(?:lease)|(?:legal)|(?:lgbt)|(?:life)|(?:lighting)|(?:limited)|(?:limo)|(?:link)|(?:live)|(?:loan)|(?:loans)|(?:lol)|(?:london)|(?:love)|(?:ltd)|(?:ltda)|(?:luxury)|(?:maison)|(?:management)|(?:market)|(?:marketing)|(?:markets)|(?:mba)|(?:media)|(?:melbourne)|(?:meme)|(?:memorial)|(?:men)|(?:miami)|(?:mobi)|(?:moda)|(?:moe)|(?:mom)|(?:money)|(?:monster)|(?:mortgage)|(?:motorcycles)|(?:mov)|(?:movie)|(?:nagoya)|(?:name)|(?:navy)|(?:network)|(?:new)|(?:news)|(?:ngo)|(?:ninja)|(?:now)|(?:nyc)|(?:observer)|(?:okinawa)|(?:one)|(?:ong)|(?:onl)|(?:online)|(?:organic)|(?:osaka)|(?:page)|(?:paris)|(?:partners)|(?:parts)|(?:party)|(?:pet)|(?:phd)|(?:photo)|(?:photography)|(?:photos)|(?:pics)|(?:pictures)|(?:pink)|(?:pizza)|(?:place)|(?:plumbing)|(?:plus)|(?:poker)|(?:porn)|(?:press)|(?:pro)|(?:productions)|(?:prof)|(?:promo)|(?:properties)|(?:property)|(?:protection)|(?:pub)|(?:quest)|(?:racing)|(?:recipes)|(?:red)|(?:rehab)|(?:reise)|(?:reisen)|(?:rent)|(?:rentals)|(?:repair)|(?:report)|(?:republican)|(?:rest)|(?:restaurant)|(?:review)|(?:reviews)|(?:rip)|(?:rocks)|(?:rodeo)|(?:rsvp)|(?:run)|(?:saarland)|(?:sale)|(?:salon)|(?:sarl)|(?:sbs)|(?:school)|(?:schule)|(?:science)|(?:services)|(?:sex)|(?:sexy)|(?:sh)|(?:shoes)|(?:shop)|(?:shopping)|(?:show)|(?:singles)|(?:site)|(?:skin)|(?:soccer)|(?:social)|(?:software)|(?:solar)|(?:solutions)|(?:soy)|(?:space)|(?:spiegel)|(?:study)|(?:style)|(?:sucks)|(?:supply)|(?:support)|(?:surf)|(?:surgery)|(?:systems)|(?:tax)|(?:taxi)|(?:team)|(?:tech)|(?:technology)|(?:tel)|(?:theater)|(?:tips)|(?:tires)|(?:today)|(?:tools)|(?:top)|(?:tours)|(?:town)|(?:toys)|(?:trade)|(?:training)|(?:tube)|(?:uk)|(?:university)|(?:uno)|(?:vacations)|(?:ventures)|(?:vet)|(?:video)|(?:villas)|(?:vin)|(?:vip)|(?:vision)|(?:vlaanderen)|(?:vodka)|(?:vote)|(?:voting)|(?:voyage)|(?:wales)|(?:wang)|(?:watch)|(?:webcam)|(?:website)|(?:wedding)|(?:wiki)|(?:wine)|(?:work)|(?:works)|(?:world)|(?:wtf)|(?:xyz)|(?:yoga)|(?:yokohama)|(?:you)|(?:zone)|(?:ac)|(?:ad)|(?:ae)|(?:af)|(?:ag)|(?:ai)|(?:al)|(?:am)|(?:an)|(?:ao)|(?:aq)|(?:ar)|(?:as)|(?:at)|(?:au)|(?:aw)|(?:ax)|(?:az)|(?:ba)|(?:bb)|(?:bd)|(?:be)|(?:bf)|(?:bg)|(?:bh)|(?:bi)|(?:bj)|(?:bm)|(?:bn)|(?:bo)|(?:br)|(?:bs)|(?:bt)|(?:bv)|(?:bw)|(?:by)|(?:bz)|(?:ca)|(?:cc)|(?:cd)|(?:cf)|(?:cg)|(?:ch)|(?:ci)|(?:ck)|(?:cl)|(?:cm)|(?:cn)|(?:co)|(?:cr)|(?:cu)|(?:cv)|(?:cw)|(?:cx)|(?:cy)|(?:cz)|(?:de)|(?:dj)|(?:dk)|(?:dm)|(?:do)|(?:dz)|(?:ec)|(?:ee)|(?:eg)|(?:er)|(?:es)|(?:et)|(?:eu)|(?:fi)|(?:fj)|(?:fk)|(?:fm)|(?:fo)|(?:fr)|(?:ga)|(?:gb)|(?:gd)|(?:ge)|(?:gf)|(?:gg)|(?:gh)|(?:gi)|(?:gl)|(?:gm)|(?:gn)|(?:gp)|(?:gq)|(?:gr)|(?:gs)|(?:gt)|(?:gu)|(?:gw)|(?:gy)|(?:hk)|(?:hm)|(?:hn)|(?:hr)|(?:ht)|(?:hu)|(?:id)|(?:ie)|(?:il)|(?:im)|(?:in)|(?:io)|(?:iq)|(?:ir)|(?:is)|(?:it)|(?:je)|(?:jm)|(?:jo)|(?:jp)|(?:ke)|(?:kg)|(?:kh)|(?:ki)|(?:km)|(?:kn)|(?:kp)|(?:kr)|(?:kw)|(?:ky)|(?:kz)|(?:la)|(?:lb)|(?:lc)|(?:li)|(?:lk)|(?:lr)|(?:ls)|(?:lt)|(?:lu)|(?:lv)|(?:ly)|(?:ma)|(?:mc)|(?:md)|(?:me)|(?:mg)|(?:mh)|(?:mk)|(?:ml)|(?:mm)|(?:mn)|(?:mo)|(?:mp)|(?:mq)|(?:mr)|(?:ms)|(?:mt)|(?:mu)|(?:mv)|(?:mw)|(?:mx)|(?:my)|(?:mz)|(?:na)|(?:nc)|(?:ne)|(?:nf)|(?:ng)|(?:ni)|(?:nl)|(?:no)|(?:np)|(?:nr)|(?:nu)|(?:nz)|(?:om)|(?:pa)|(?:pe)|(?:pf)|(?:pg)|(?:ph)|(?:pk)|(?:pl)|(?:pm)|(?:pn)|(?:pr)|(?:ps)|(?:pt)|(?:pw)|(?:py)|(?:qa)|(?:re)|(?:ro)|(?:rs)|(?:ru)|(?:rw)|(?:sa)|(?:sb)|(?:sc)|(?:sd)|(?:se)|(?:sg)|(?:sh)|(?:si)|(?:sj)|(?:sk)|(?:sl)|(?:sm)|(?:sn)|(?:so)|(?:sr)|(?:st)|(?:su)|(?:sv)|(?:sx)|(?:sy)|(?:sz)|(?:tc)|(?:td)|(?:tf)|(?:tg)|(?:th)|(?:tj)|(?:tk)|(?:tl)|(?:tm)|(?:tn)|(?:to)|(?:tp)|(?:tr)|(?:tt)|(?:tv)|(?:tw)|(?:tz)|(?:ua)|(?:ug)|(?:uk)|(?:us)|(?:uy)|(?:uz)|(?:va)|(?:vc)|(?:ve)|(?:vg)|(?:vi)|(?:vn)|(?:vu)|(?:wf)|(?:ws)|(?:ye)|(?:yt)|(?:za)|(?:zm)|(?:zw))(?:/[^\\s()<>\\\"']*)?))[\"\\']",
+          "score": 0.6
+        },
+        {
+          "name": "Quoted Non-schema URL",
+          "regex": "(?i)[\"\\'](((www\\d{0,3}[.])?[a-z0-9.\\-]{1,253}[.](?:(?:com)|(?:edu)|(?:gov)|(?:int)|(?:mil)|(?:net)|(?:onl)|(?:org)|(?:pro)|(?:red)|(?:tel)|(?:uno)|(?:xxx)|(?:academy)|(?:accountant)|(?:accountants)|(?:actor)|(?:adult)|(?:africa)|(?:agency)|(?:airforce)|(?:apartments)|(?:app)|(?:archi)|(?:army)|(?:art)|(?:asia)|(?:associates)|(?:attorney)|(?:auction)|(?:audio)|(?:auto)|(?:autos)|(?:baby)|(?:band)|(?:bar)|(?:bargains)|(?:beer)|(?:berlin)|(?:best)|(?:bet)|(?:bid)|(?:bike)|(?:bio)|(?:black)|(?:blackfriday)|(?:blog)|(?:blue)|(?:boats)|(?:bond)|(?:boo)|(?:boston)|(?:bot)|(?:boutique)|(?:build)|(?:builders)|(?:business)|(?:buzz)|(?:cab)|(?:cafe)|(?:cam)|(?:camera)|(?:camp)|(?:capital)|(?:car)|(?:cards)|(?:care)|(?:careers)|(?:cars)|(?:casa)|(?:cash)|(?:casino)|(?:catering)|(?:center)|(?:ceo)|(?:cfd)|(?:charity)|(?:chat)|(?:cheap)|(?:christmas)|(?:church)|(?:city)|(?:claims)|(?:cleaning)|(?:click)|(?:clinic)|(?:clothing)|(?:cloud)|(?:club)|(?:codes)|(?:coffee)|(?:college)|(?:com)|(?:community)|(?:company)|(?:computer)|(?:condos)|(?:construction)|(?:consulting)|(?:contact)|(?:contractors)|(?:cooking)|(?:cool)|(?:coupons)|(?:courses)|(?:credit)|(?:creditcard)|(?:cricket)|(?:cruises)|(?:cyou)|(?:dad)|(?:dance)|(?:date)|(?:dating)|(?:day)|(?:degree)|(?:delivery)|(?:democrat)|(?:dental)|(?:dentist)|(?:desi)|(?:design)|(?:dev)|(?:diamonds)|(?:diet)|(?:digital)|(?:direct)|(?:directory)|(?:discount)|(?:doctor)|(?:dog)|(?:domains)|(?:download)|(?:earth)|(?:eco)|(?:education)|(?:email)|(?:energy)|(?:engineer)|(?:engineering)|(?:enterprises)|(?:equipment)|(?:esq)|(?:estate)|(?:events)|(?:exchange)|(?:expert)|(?:exposed)|(?:express)|(?:fail)|(?:faith)|(?:family)|(?:fans)|(?:farm)|(?:fashion)|(?:feedback)|(?:film)|(?:finance)|(?:financial)|(?:fish)|(?:fishing)|(?:fit)|(?:fitness)|(?:flights)|(?:florist)|(?:flowers)|(?:football)|(?:forsale)|(?:foundation)|(?:fun)|(?:fund)|(?:furniture)|(?:futbol)|(?:fyi)|(?:gallery)|(?:game)|(?:games)|(?:garden)|(?:gay)|(?:gdn)|(?:gifts)|(?:gives)|(?:giving)|(?:glass)|(?:global)|(?:gmbh)|(?:gold)|(?:golf)|(?:graphics)|(?:gratis)|(?:green)|(?:gripe)|(?:group)|(?:guide)|(?:guitars)|(?:guru)|(?:hair)|(?:hamburg)|(?:haus)|(?:health)|(?:healthcare)|(?:help)|(?:hiphop)|(?:hockey)|(?:holdings)|(?:holiday)|(?:homes)|(?:horse)|(?:hospital)|(?:host)|(?:hosting)|(?:house)|(?:how)|(?:icu)|(?:info)|(?:ink)|(?:institute)|(?:insure)|(?:international)|(?:investments)|(?:irish)|(?:jewelry)|(?:jetzt)|(?:juegos)|(?:kaufen)|(?:kids)|(?:kitchen)|(?:kiwi)|(?:krd)|(?:kyoto)|(?:land)|(?:lat)|(?:law)|(?:lawyer)|(?:lease)|(?:legal)|(?:lgbt)|(?:life)|(?:lighting)|(?:limited)|(?:limo)|(?:link)|(?:live)|(?:loan)|(?:loans)|(?:lol)|(?:london)|(?:love)|(?:ltd)|(?:ltda)|(?:luxury)|(?:maison)|(?:management)|(?:market)|(?:marketing)|(?:markets)|(?:mba)|(?:media)|(?:melbourne)|(?:meme)|(?:memorial)|(?:men)|(?:miami)|(?:mobi)|(?:moda)|(?:moe)|(?:mom)|(?:money)|(?:monster)|(?:mortgage)|(?:motorcycles)|(?:mov)|(?:movie)|(?:nagoya)|(?:name)|(?:navy)|(?:network)|(?:new)|(?:news)|(?:ngo)|(?:ninja)|(?:now)|(?:nyc)|(?:observer)|(?:okinawa)|(?:one)|(?:ong)|(?:onl)|(?:online)|(?:organic)|(?:osaka)|(?:page)|(?:paris)|(?:partners)|(?:parts)|(?:party)|(?:pet)|(?:phd)|(?:photo)|(?:photography)|(?:photos)|(?:pics)|(?:pictures)|(?:pink)|(?:pizza)|(?:place)|(?:plumbing)|(?:plus)|(?:poker)|(?:porn)|(?:press)|(?:pro)|(?:productions)|(?:prof)|(?:promo)|(?:properties)|(?:property)|(?:protection)|(?:pub)|(?:quest)|(?:racing)|(?:recipes)|(?:red)|(?:rehab)|(?:reise)|(?:reisen)|(?:rent)|(?:rentals)|(?:repair)|(?:report)|(?:republican)|(?:rest)|(?:restaurant)|(?:review)|(?:reviews)|(?:rip)|(?:rocks)|(?:rodeo)|(?:rsvp)|(?:run)|(?:saarland)|(?:sale)|(?:salon)|(?:sarl)|(?:sbs)|(?:school)|(?:schule)|(?:science)|(?:services)|(?:sex)|(?:sexy)|(?:sh)|(?:shoes)|(?:shop)|(?:shopping)|(?:show)|(?:singles)|(?:site)|(?:skin)|(?:soccer)|(?:social)|(?:software)|(?:solar)|(?:solutions)|(?:soy)|(?:space)|(?:spiegel)|(?:study)|(?:style)|(?:sucks)|(?:supply)|(?:support)|(?:surf)|(?:surgery)|(?:systems)|(?:tax)|(?:taxi)|(?:team)|(?:tech)|(?:technology)|(?:tel)|(?:theater)|(?:tips)|(?:tires)|(?:today)|(?:tools)|(?:top)|(?:tours)|(?:town)|(?:toys)|(?:trade)|(?:training)|(?:tube)|(?:uk)|(?:university)|(?:uno)|(?:vacations)|(?:ventures)|(?:vet)|(?:video)|(?:villas)|(?:vin)|(?:vip)|(?:vision)|(?:vlaanderen)|(?:vodka)|(?:vote)|(?:voting)|(?:voyage)|(?:wales)|(?:wang)|(?:watch)|(?:webcam)|(?:website)|(?:wedding)|(?:wiki)|(?:wine)|(?:work)|(?:works)|(?:world)|(?:wtf)|(?:xyz)|(?:yoga)|(?:yokohama)|(?:you)|(?:zone)|(?:ac)|(?:ad)|(?:ae)|(?:af)|(?:ag)|(?:ai)|(?:al)|(?:am)|(?:an)|(?:ao)|(?:aq)|(?:ar)|(?:as)|(?:at)|(?:au)|(?:aw)|(?:ax)|(?:az)|(?:ba)|(?:bb)|(?:bd)|(?:be)|(?:bf)|(?:bg)|(?:bh)|(?:bi)|(?:bj)|(?:bm)|(?:bn)|(?:bo)|(?:br)|(?:bs)|(?:bt)|(?:bv)|(?:bw)|(?:by)|(?:bz)|(?:ca)|(?:cc)|(?:cd)|(?:cf)|(?:cg)|(?:ch)|(?:ci)|(?:ck)|(?:cl)|(?:cm)|(?:cn)|(?:co)|(?:cr)|(?:cu)|(?:cv)|(?:cw)|(?:cx)|(?:cy)|(?:cz)|(?:de)|(?:dj)|(?:dk)|(?:dm)|(?:do)|(?:dz)|(?:ec)|(?:ee)|(?:eg)|(?:er)|(?:es)|(?:et)|(?:eu)|(?:fi)|(?:fj)|(?:fk)|(?:fm)|(?:fo)|(?:fr)|(?:ga)|(?:gb)|(?:gd)|(?:ge)|(?:gf)|(?:gg)|(?:gh)|(?:gi)|(?:gl)|(?:gm)|(?:gn)|(?:gp)|(?:gq)|(?:gr)|(?:gs)|(?:gt)|(?:gu)|(?:gw)|(?:gy)|(?:hk)|(?:hm)|(?:hn)|(?:hr)|(?:ht)|(?:hu)|(?:id)|(?:ie)|(?:il)|(?:im)|(?:in)|(?:io)|(?:iq)|(?:ir)|(?:is)|(?:it)|(?:je)|(?:jm)|(?:jo)|(?:jp)|(?:ke)|(?:kg)|(?:kh)|(?:ki)|(?:km)|(?:kn)|(?:kp)|(?:kr)|(?:kw)|(?:ky)|(?:kz)|(?:la)|(?:lb)|(?:lc)|(?:li)|(?:lk)|(?:lr)|(?:ls)|(?:lt)|(?:lu)|(?:lv)|(?:ly)|(?:ma)|(?:mc)|(?:md)|(?:me)|(?:mg)|(?:mh)|(?:mk)|(?:ml)|(?:mm)|(?:mn)|(?:mo)|(?:mp)|(?:mq)|(?:mr)|(?:ms)|(?:mt)|(?:mu)|(?:mv)|(?:mw)|(?:mx)|(?:my)|(?:mz)|(?:na)|(?:nc)|(?:ne)|(?:nf)|(?:ng)|(?:ni)|(?:nl)|(?:no)|(?:np)|(?:nr)|(?:nu)|(?:nz)|(?:om)|(?:pa)|(?:pe)|(?:pf)|(?:pg)|(?:ph)|(?:pk)|(?:pl)|(?:pm)|(?:pn)|(?:pr)|(?:ps)|(?:pt)|(?:pw)|(?:py)|(?:qa)|(?:re)|(?:ro)|(?:rs)|(?:ru)|(?:rw)|(?:sa)|(?:sb)|(?:sc)|(?:sd)|(?:se)|(?:sg)|(?:sh)|(?:si)|(?:sj)|(?:sk)|(?:sl)|(?:sm)|(?:sn)|(?:so)|(?:sr)|(?:st)|(?:su)|(?:sv)|(?:sx)|(?:sy)|(?:sz)|(?:tc)|(?:td)|(?:tf)|(?:tg)|(?:th)|(?:tj)|(?:tk)|(?:tl)|(?:tm)|(?:tn)|(?:to)|(?:tp)|(?:tr)|(?:tt)|(?:tv)|(?:tw)|(?:tz)|(?:ua)|(?:ug)|(?:uk)|(?:us)|(?:uy)|(?:uz)|(?:va)|(?:vc)|(?:ve)|(?:vg)|(?:vi)|(?:vn)|(?:vu)|(?:wf)|(?:ws)|(?:ye)|(?:yt)|(?:za)|(?:zm)|(?:zw))(?:/[^\\s()<>\\\"']*)?))[\"\\']",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "e801da05d349": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "test_pattern",
+          "regex": "\\d{3}",
+          "score": 0.8
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "e92344db50ab": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Krankenversicherungsnummer KVNR (letter + 9 digits)",
+          "regex": "\\b[A-Z]\\d{9}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "ea6fe3f72649": {
+      "BOSEOS": [],
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "exact_match": false,
+      "global_regex_flags": 24,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "IBAN Generic",
+          "regex": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "ee8b36055b6c": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "UK Passport (weak)",
+          "regex": "\\b[A-Z]{2}\\d{7}\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "f053750028db": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "spaceship pattern",
+          "regex": "\\W*(spaceship)\\W*",
+          "score": 0.8
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "f3377c6e1f02": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "PAN (High)",
+          "regex": "\\b([A-Za-z]{3}[AaBbCcFfGgHhJjLlPpTt]{1}[A-Za-z]{1}[0-9]{4}[A-Za-z]{1})\\b",
+          "score": 0.5
+        },
+        {
+          "name": "PAN (Medium)",
+          "regex": "\\b([A-Za-z]{5}[0-9]{4}[A-Za-z]{1})\\b",
+          "score": 0.1
+        },
+        {
+          "name": "PAN (Low)",
+          "regex": "\\b((?=.*?[a-zA-Z])(?=.*?[0-9]{4})[\\w@#$%^?~-]{10})\\b",
+          "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "f39f37872339": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Bank Account (weak)",
+          "regex": "\\b[0-9]{8,17}\\b",
+          "score": 0.05
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "f3b87017036c": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "India Vehicle Registration (Very Weak)",
+          "regex": "\\b[A-Z]{1}(?!0000)[0-9]{4}\\b",
+          "score": 0.01
+        },
+        {
+          "name": "India Vehicle Registration (Very Weak)",
+          "regex": "\\b[A-Z]{2}(?!0000)\\d{4}\\b",
+          "score": 0.01
+        },
+        {
+          "name": "India Vehicle Registration (Very Weak)",
+          "regex": "\\b(I)(?!00000)\\d{5}\\b",
+          "score": 0.01
+        },
+        {
+          "name": "India Vehicle Registration (Weak)",
+          "regex": "\\b[A-Z]{3}(?!0000)\\d{4}\\b",
+          "score": 0.2
+        },
+        {
+          "name": "India Vehicle Registration (Medium)",
+          "regex": "\\b\\d{1,3}(CD|CC|UN)[1-9]{1}[0-9]{1,3}\\b",
+          "score": 0.4
+        },
+        {
+          "name": "India Vehicle Registration",
+          "regex": "\\b[A-Z]{2}\\d{1}[A-Z]{1,3}(?!0000)\\d{4}\\b",
+          "score": 0.5
+        },
+        {
+          "name": "India Vehicle Registration",
+          "regex": "\\b[A-Z]{2}\\d{2}[A-Z]{1,2}(?!0000)\\d{4}\\b",
+          "score": 0.5
+        },
+        {
+          "name": "India Vehicle Registration",
+          "regex": "\\b[2-9]{1}[1-9]{1}(BH)(?!0000)\\d{4}[A-HJ-NP-Z]{2}\\b",
+          "score": 0.85
+        },
+        {
+          "name": "India Vehicle Registration",
+          "regex": "\\b(?!00)\\d{2}(A|B|C|D|E|F|H|K|P|R|X)\\d{6}[A-Z]{1}\\b",
+          "score": 0.85
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "f3f028b3c9a6": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "UK Driving Licence",
+          "regex": "\\b[A-Z9]{5}[0-9](?:0[1-9]|1[0-2]|5[1-9]|6[0-2])(?:0[1-9]|[12][0-9]|3[01])[0-9][A-Z9]{2}[A-Z0-9][A-Z]{2}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "f8bd512bab3c": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Datetime (yyyy-mm-ddThh:mm[:ss[.f]] with timezone)",
+          "regex": "\\b(?:(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d\\.\\d+([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z))|(\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])T[0-2]\\d:[0-5]\\d([+-][0-2]\\d:[0-5]\\d|Z)))\\b",
+          "score": 0.8
+        },
+        {
+          "name": "mm/dd/yyyy or mm/dd/yy",
+          "regex": "\\b(([1-9]|0[1-9]|1[0-2])/([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/(\\d{4}|\\d{2}))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "dd/mm/yyyy or dd/mm/yy",
+          "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])/([1-9]|0[1-9]|1[0-2])/(\\d{4}|\\d{2}))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "yyyy/mm/dd",
+          "regex": "\\b(\\d{4}/([1-9]|0[1-9]|1[0-2])/([1-9]|0[1-9]|[1-2][0-9]|3[0-1]))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "mm-dd-yyyy",
+          "regex": "\\b(([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-\\d{4})\\b",
+          "score": 0.6
+        },
+        {
+          "name": "dd-mm-yyyy",
+          "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-([1-9]|0[1-9]|1[0-2])-\\d{4})\\b",
+          "score": 0.6
+        },
+        {
+          "name": "yyyy-mm-dd",
+          "regex": "\\b(\\d{4}-([1-9]|0[1-9]|1[0-2])-([1-9]|0[1-9]|[1-2][0-9]|3[0-1]))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "dd.mm.yyyy or dd.mm.yy",
+          "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])\\.([1-9]|0[1-9]|1[0-2])\\.(\\d{4}|\\d{2}))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "dd-MMM-yyyy or dd-MMM-yy",
+          "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "MMM-yyyy or MMM-yy",
+          "regex": "\\b((JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)-(\\d{4}|\\d{2}))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "dd-MMM or dd-MMM",
+          "regex": "\\b(([1-9]|0[1-9]|[1-2][0-9]|3[0-1])-(JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC))\\b",
+          "score": 0.6
+        },
+        {
+          "name": "mm/yyyy or m/yyyy",
+          "regex": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{4})\\b",
+          "score": 0.2
+        },
+        {
+          "name": "mm/yy or m/yy",
+          "regex": "\\b(([1-9]|0[1-9]|1[0-2])/\\d{2})\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "f8e29387f749": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Personalausweisnummer nPA (ICAO charset + check digit)",
+          "regex": "\\b[CFGHJKLMNPRTVWXYZ][CFGHJKLMNPRTVWXYZ0-9]{7}[0-9]\\b",
+          "score": 0.4
+        },
+        {
+          "name": "Personalausweisnummer alt (T + 8 Ziffern)",
+          "regex": "\\bT\\d{8}\\b",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "fd4bdd2f4e2b": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Passport (very weak)",
+          "regex": "(\\b[0-9]{9}\\b)",
+          "score": 0.05
+        },
+        {
+          "name": "Passport Next Generation (very weak)",
+          "regex": "(\\b[A-Z][0-9]{8}\\b)",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "ffce421e1ef6": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "IT Vat code (piva)",
+          "regex": "\\b([0-9][ _]?){11}\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "fffaa9ddc009": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Fiscal Code",
+          "regex": "(?i)((?:[A-Z][AEIOU][AEIOUX]|[AEIOU]X{2}|[B-DF-HJ-NP-TV-Z]{2}[A-Z]){2}(?:[\\dLMNP-V]{2}(?:[A-EHLMPR-T](?:[04LQ][1-9MNP-V]|[15MR][\\dLMNP-V]|[26NS][0-8LMNP-U])|[DHPS][37PT][0L]|[ACELMRT][37PT][01LM]|[AC-EHLMPR-T][26NS][9V])|(?:[02468LNQSU][048LQU]|[13579MPRTV][26NS])B[26NS][9V])(?:[A-MZ][1-9MNP-V][\\dLMNP-V]{2}|[A-M][0L](?:[1-9MNP-V][\\dLMNP-V]|[0L][1-9MNP-V]))[A-Z])",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    }
+  },
   "description": "stage 2 -- validate_result/invalidate_result in isolation. Tri-state: True promotes score to 1.0, False drops to 0.0, None leaves the pattern's base score untouched."
 }
