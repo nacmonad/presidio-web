@@ -40,20 +40,30 @@ happened to assert, across every input they thought worth testing.
 
 ### Corpus
 
-Generated from Presidio at commit `760d6c8`:
+Generated from Presidio at commit `760d6c8`. Captured **per pipeline stage**, not just
+end-to-end, so a future mismatch is attributable rather than merely detectable:
 
-| | |
-| --- | --- |
-| Recognizers | 96 |
-| Config variants | 124 |
-| Recognizer cases | 1,837 |
-| Engine (full-pipeline) cases | 85 |
-| **Total** | **1,922** |
-| Quarantined | 14 (0.7%) |
+| Stage | What it isolates | Cases |
+| --- | --- | --- |
+| 1. regex match | character offsets, before any score exists | 3,552 pattern × text pairs |
+| 2. validation | `validate_result` / `invalidate_result`, 88 recognizers | 2,175 |
+| 3. recognizer | `analyze()` — stages 1–3 fused | 1,837 |
+| 4. context | `enhance_using_context`, with the spaCy lemmas that drove it | 144 |
+| 5. engine | `AnalyzerEngine.analyze()` — the full pipeline | 85 |
+| | **Total** | **4,241** |
+| | Quarantined | 23 (0.5%) |
 
-Each case records the input text, requested entities, per-call arguments, and the full result
-set including `start`/`end`/`score` and the `AnalysisExplanation` — pattern name, source regex,
-`original_score`, `validation_result`, and `score_context_improvement`.
+Each recognizer case records the input text, requested entities, per-call arguments, and the
+full result set including `start`/`end`/`score` and the `AnalysisExplanation` — pattern name,
+source regex, `original_score`, `validation_result`, and `score_context_improvement`.
+
+**Why stage isolation matters.** A score is not the regex's output; it is transformed at four
+subsequent points. A credit card scores 0.3 from its pattern, then jumps to 1.0 because Luhn
+passes. A ZIP scores 0.3, then reaches 0.65 because the lemma `"zip"` sits nearby. If the port
+only checked the finished result, a wrong score would have five candidate causes. Stage 2's
+capture is tri-state (`True` → 1.0, `False` → 0.0, `None` → leave alone), a distinction that is
+invisible end-to-end, and stage 4's capture includes spaCy's actual lemmas — the direct target
+for the browser lemmatizer that replaces it.
 
 ### Two things the corpus gets right that are easy to get wrong
 
@@ -75,8 +85,10 @@ its originating test id and excluded from the corpus.
 ```
 fixtures/                     the corpus — committed, deterministic, byte-stable
   manifest.json               counts, pinned presidio commit, quarantine summary
-  recognizers/<Name>.json     per recognizer, split by config variant
-  engine.json                 full-pipeline AnalyzerEngine cases
+  recognizers/<Name>.json     stage 3 -- per recognizer, split by config variant
+  validation.json             stage 2 -- checksum validation in isolation
+  context.json                stage 4 -- context enhancement + the lemmas behind it
+  engine.json                 stage 5 -- full-pipeline AnalyzerEngine cases
   quarantine.json             excluded cases + why
 reference/presidio/           submodule, pinned
 tools/oracle/                 the extractor (pytest plugin + normalizer)
@@ -105,16 +117,17 @@ ports — and to spaCy models that are not installed.
 | --- | --- | --- |
 | 0 | Repo, pinned reference, fixture extractor | done |
 | 1 | Conformance corpus + baseline | done |
-| 2 | Port `Pattern`/`PatternRecognizer`/registry + 73 pattern recognizers | next |
-| 3 | Browser lemmatizer + `LemmaContextAwareEnhancer` | |
+| 2 | Regex translation layer (stage 1) | done — 3552/3552 |
+| 2 | Port `Pattern`/`PatternRecognizer`/registry + 73 pattern recognizers (stages 2–3) | next |
+| 3 | Browser lemmatizer + `LemmaContextAwareEnhancer` (stage 4) | |
 | 4 | GLiNER via ONNX Runtime Web | |
 | 5 | LLM-recognizer provider interface | |
 
 Phase 3 carries the main technical risk. `LemmaContextAwareEnhancer` uses spaCy lemmas to raise
 a pattern match's score when context words appear nearby ("card number:" next to a Luhn hit).
 Without an equivalent, every pattern recognizer loses its context boost and all tuned thresholds
-shift. The corpus records `score_context_improvement` per result, so the substitute can be
-measured directly rather than guessed at.
+shift. `fixtures/context.json` records spaCy's actual tokens and lemmas alongside the score delta
+they caused, so the substitute is measured against a concrete target rather than guessed at.
 
 ## License
 

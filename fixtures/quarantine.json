@@ -1,5 +1,5 @@
 {
-  "case_count": 14,
+  "case_count": 23,
   "cases": [
     {
       "entities_requested": [
@@ -24,6 +24,7 @@
           "start": 48
         }
       ],
+      "stage": "engine",
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
     },
     {
@@ -49,6 +50,7 @@
           "start": 48
         }
       ],
+      "stage": "engine",
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
     },
     {
@@ -78,6 +80,7 @@
           "start": 29
         }
       ],
+      "stage": "engine",
       "text": "Mr. John Smith's zip code is 10023"
     },
     {
@@ -107,6 +110,7 @@
           "start": 29
         }
       ],
+      "stage": "engine",
       "text": "Mr. John Smith's zip code is 10023"
     },
     {
@@ -141,6 +145,7 @@
           "start": 5
         }
       ],
+      "stage": "engine",
       "text": "Threshold config"
     },
     {
@@ -161,6 +166,7 @@
           "start": 14
         }
       ],
+      "stage": "engine",
       "text": "Threshold config"
     },
     {
@@ -205,6 +211,7 @@
           "start": 5
         }
       ],
+      "stage": "recognizer",
       "text": "test"
     },
     {
@@ -214,7 +221,24 @@
       "nodeid": "tests/test_huggingface_ner_recognizer.py::test_hf_recognizer_prediction_edge_cases",
       "recognizer": "HuggingFaceNerRecognizer",
       "results": [],
+      "stage": "recognizer",
       "text": "test"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[AL47212110090000000235698741 ALL CAPS-1-expected_res328]",
+      "recognizer": "IbanRecognizer",
+      "results": true,
+      "stage": "validation",
+      "text": "AL47212110090000000235698741"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[AL47212110090000000235698741-1-expected_res0]",
+      "recognizer": "IbanRecognizer",
+      "results": true,
+      "stage": "validation",
+      "text": "AL47212110090000000235698741"
     },
     {
       "entities_requested": [
@@ -241,6 +265,23 @@
           "start": 0
         }
       ],
+      "stage": "recognizer",
+      "text": "AL47212110090000000235698741"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[list of ibans: AL47212110090000000235698741, AL47212110090000000235698741-2-expected_res324]",
+      "recognizer": "IbanRecognizer",
+      "results": true,
+      "stage": "validation",
+      "text": "AL47212110090000000235698741"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[list of ibans: AL47212110090000000235698741, AL47212110090000000235698741-2-expected_res324]",
+      "recognizer": "IbanRecognizer",
+      "results": true,
+      "stage": "validation",
       "text": "AL47212110090000000235698741"
     },
     {
@@ -250,6 +291,31 @@
       "nodeid": "tests/test_iban_recognizer.py::test_when_finditer_times_out_then_returns_empty_results",
       "recognizer": "IbanRecognizer",
       "results": [],
+      "stage": "recognizer",
+      "text": "AL47212110090000000235698741"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_iban_recognizer.py::test_when_format_validation_times_out_then_returns_no_results",
+      "recognizer": "IbanRecognizer",
+      "results": false,
+      "stage": "validation",
+      "text": "AL47212110090000000235698741"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_iban_recognizer.py::test_when_format_validation_times_out_then_returns_no_results",
+      "recognizer": "IbanRecognizer",
+      "results": false,
+      "stage": "validation",
+      "text": "AL47212110090000000235698741"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_iban_recognizer.py::test_when_format_validation_times_out_then_returns_no_results",
+      "recognizer": "IbanRecognizer",
+      "results": false,
+      "stage": "validation",
       "text": "AL47212110090000000235698741"
     },
     {
@@ -259,6 +325,7 @@
       "nodeid": "tests/test_iban_recognizer.py::test_when_format_validation_times_out_then_returns_no_results",
       "recognizer": "IbanRecognizer",
       "results": [],
+      "stage": "recognizer",
       "text": "AL47212110090000000235698741"
     },
     {
@@ -268,7 +335,128 @@
       "nodeid": "tests/test_iban_recognizer.py::test_when_iban_match_group_is_empty_string_then_skips",
       "recognizer": "IbanRecognizer",
       "results": [],
+      "stage": "recognizer",
       "text": "AL47212110090000000235698741"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
+      "recognizer": "LemmaContextAwareEnhancer",
+      "results": [
+        {
+          "end": 16,
+          "entity_type": "PERSON",
+          "explanation": {
+            "original_score": 0.85,
+            "pattern": null,
+            "pattern_name": null,
+            "recognizer": "SpacyRecognizer",
+            "score": 0.85,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+            "validation_result": null
+          },
+          "score": 0.85,
+          "start": 4
+        },
+        {
+          "end": 34,
+          "entity_type": "DATE_TIME",
+          "explanation": {
+            "original_score": 0.85,
+            "pattern": null,
+            "pattern_name": null,
+            "recognizer": "SpacyRecognizer",
+            "score": 0.85,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+            "validation_result": null
+          },
+          "score": 0.85,
+          "start": 29
+        },
+        {
+          "end": 34,
+          "entity_type": "ZIP",
+          "explanation": {
+            "original_score": 0.01,
+            "pattern": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
+            "pattern_name": "zip code (weak)",
+            "recognizer": "PatternRecognizer",
+            "score": 0.01,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `PatternRecognizer` using pattern `zip code (weak)`",
+            "validation_result": null
+          },
+          "score": 0.01,
+          "start": 29
+        }
+      ],
+      "stage": "context",
+      "text": "Mr. John Smith's zip code is 10023"
+    },
+    {
+      "entities_requested": [],
+      "nodeid": "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
+      "recognizer": "LemmaContextAwareEnhancer",
+      "results": [
+        {
+          "end": 16,
+          "entity_type": "PERSON",
+          "explanation": {
+            "original_score": 0.85,
+            "pattern": null,
+            "pattern_name": null,
+            "recognizer": "SpacyRecognizer",
+            "score": 0.85,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+            "validation_result": null
+          },
+          "score": 0.85,
+          "start": 4
+        },
+        {
+          "end": 34,
+          "entity_type": "DATE_TIME",
+          "explanation": {
+            "original_score": 0.85,
+            "pattern": null,
+            "pattern_name": null,
+            "recognizer": "SpacyRecognizer",
+            "score": 0.85,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
+            "validation_result": null
+          },
+          "score": 0.85,
+          "start": 29
+        },
+        {
+          "end": 34,
+          "entity_type": "ZIP",
+          "explanation": {
+            "original_score": 0.01,
+            "pattern": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
+            "pattern_name": "zip code (weak)",
+            "recognizer": "PatternRecognizer",
+            "score": 0.4,
+            "score_context_improvement": 0.39,
+            "supportive_context_word": "zip",
+            "textual_explanation": "Detected by `PatternRecognizer` using pattern `zip code (weak)`",
+            "validation_result": null
+          },
+          "score": 0.4,
+          "start": 29
+        }
+      ],
+      "stage": "context",
+      "text": "Mr. John Smith's zip code is 10023"
     },
     {
       "entities_requested": [
@@ -295,6 +483,7 @@
           "start": 0
         }
       ],
+      "stage": "recognizer",
       "text": "Diabetes is common."
     },
     {
@@ -322,6 +511,7 @@
           "start": 0
         }
       ],
+      "stage": "recognizer",
       "text": "Diabetes is common."
     }
   ],

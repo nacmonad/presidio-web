@@ -21,6 +21,21 @@ def _key(rec: dict) -> tuple:
     # config_hash is load-bearing: the same recognizer class constructed two ways
     # (e.g. DeVatIdRecognizer(strict_checksum=True)) returns different results for
     # identical input, and those are distinct cases, not a flaky test.
+    if rec["kind"] == "validation":
+        return (rec["kind"], rec["recognizer"], rec.get("config_hash"), rec["method"], rec["text"])
+    if rec["kind"] == "context":
+        # Lemmas are an *input* to enhancement, not a property of the text: the suite
+        # runs the same sentence through spacy/stanza/transformers engines, which
+        # tokenize differently and so produce different scores. Omitting them makes
+        # identical-looking cases collide and get quarantined as irreproducible.
+        return (
+            rec["kind"],
+            rec["enhancer"],
+            rec["text"],
+            json.dumps(rec.get("lemmas") or [], sort_keys=True),
+            json.dumps(rec.get("additional_context") or [], sort_keys=True),
+            json.dumps(rec.get("before") or [], sort_keys=True, default=str),
+        )
     return (
         rec["kind"],
         rec["recognizer"],
@@ -31,6 +46,23 @@ def _key(rec: dict) -> tuple:
         rec.get("nlp_artifacts_present", False),
         rec["text"],
     )
+
+
+def _outcome(rec: dict):
+    """The value that must be reproducible for a case to be a valid oracle case.
+
+    Differs per stage: validation records a tri-state bool, context records the
+    enhanced result set, everything else records RecognizerResults.
+    """
+    if rec["kind"] == "validation":
+        return rec.get("result")
+    if rec["kind"] == "context":
+        return rec.get("after")
+    return rec.get("results")
+
+
+def _label(rec: dict) -> str:
+    return rec.get("recognizer") or rec.get("enhancer") or rec["kind"]
 
 
 def _case(rec: dict) -> dict:
@@ -55,6 +87,8 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
     nondeterministic: list[str] = []
     by_variant: dict[tuple[str, str], list[dict]] = defaultdict(list)
     engine_cases: list[dict] = []
+    validation_cases: list[dict] = []
+    context_cases: list[dict] = []
     meta: dict[tuple[str, str], dict] = {}
 
     # Pass 1: find keys whose results disagree. A case that is not reproducible from
@@ -71,8 +105,9 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
             rec = json.loads(line)
             records.append(rec)
             k = _key(rec)
-            if rec["results"] not in results_for[k]:
-                results_for[k].append(rec["results"])
+            outcome = _outcome(rec)
+            if outcome not in results_for[k]:
+                results_for[k].append(outcome)
 
     conflicted = {k for k, v in results_for.items() if len(v) > 1}
     quarantine: list[dict] = []
@@ -82,20 +117,44 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
         if k in conflicted:
             quarantine.append(
                 {
-                    "recognizer": rec["recognizer"],
+                    "recognizer": _label(rec),
+                    "stage": rec["kind"],
                     "text": rec["text"],
                     "nodeid": rec.get("nodeid"),
                     "entities_requested": rec.get("entities_requested") or [],
-                    "results": rec["results"],
+                    "results": _outcome(rec),
                 }
             )
-            nondeterministic.append(f"{rec['recognizer']}: {rec['text'][:60]!r}")
+            nondeterministic.append(f"{_label(rec)}: {rec['text'][:60]!r}")
             continue
         if k in seen:
             continue
         seen[k] = rec
 
-        if rec["kind"] == "engine":
+        if rec["kind"] == "validation":
+            validation_cases.append(
+                {
+                    "recognizer": rec["recognizer"],
+                    "config_hash": rec.get("config_hash"),
+                    "method": rec["method"],
+                    "text": rec["text"],
+                    "result": rec["result"],
+                }
+            )
+        elif rec["kind"] == "context":
+            context_cases.append(
+                {
+                    "enhancer": rec["enhancer"],
+                    "text": rec["text"],
+                    "tokens": rec.get("tokens") or [],
+                    "lemmas": rec.get("lemmas") or [],
+                    "keywords": rec.get("keywords") or [],
+                    "additional_context": rec.get("additional_context") or [],
+                    "before": rec.get("before") or [],
+                    "after": rec.get("after") or [],
+                }
+            )
+        elif rec["kind"] == "engine":
             case = _case(rec)
             case["config_hash"] = rec.get("config_hash")
             engine_cases.append(case)
@@ -160,6 +219,41 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
         encoding="utf-8",
     )
 
+    # Stage 2 and stage 4 in isolation. These are what make a failure attributable:
+    # a score mismatch can be pinned to the checksum or the lemmatizer rather than
+    # guessed at from the fused end-to-end result.
+    validation_cases.sort(key=lambda c: (c["recognizer"], c["method"], c["text"]))
+    (out_dir / "validation.json").write_text(
+        json.dumps(
+            {
+                "description": "stage 2 -- validate_result/invalidate_result in isolation. "
+                "Tri-state: True promotes score to 1.0, False drops to 0.0, None leaves "
+                "the pattern's base score untouched.",
+                "case_count": len(validation_cases),
+                "cases": validation_cases,
+            },
+            indent=2, sort_keys=True, ensure_ascii=False,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
+    context_cases.sort(key=lambda c: (c["enhancer"], c["text"]))
+    (out_dir / "context.json").write_text(
+        json.dumps(
+            {
+                "description": "stage 4 -- enhance_using_context in isolation, with the "
+                "spaCy tokens/lemmas that drove it. The browser lemmatizer replacing spaCy "
+                "is the main port risk; these are its target.",
+                "case_count": len(context_cases),
+                "cases": context_cases,
+            },
+            indent=2, sort_keys=True, ensure_ascii=False,
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+
     quarantine.sort(key=lambda q: (q["recognizer"], q["text"], q["nodeid"] or ""))
     (out_dir / "quarantine.json").write_text(
         json.dumps(
@@ -187,7 +281,9 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
         },
         "recognizer_case_count": sum(counts.values()),
         "engine_case_count": len(engine_cases),
-        "total_case_count": sum(counts.values()) + len(engine_cases),
+        "validation_case_count": len(validation_cases),
+        "context_case_count": len(context_cases),
+        "total_case_count": sum(counts.values()) + len(engine_cases) + len(validation_cases) + len(context_cases),
         "nondeterministic_cases": sorted(set(nondeterministic)),
         "cases_per_recognizer": dict(sorted(counts.items())),
     }

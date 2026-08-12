@@ -254,6 +254,71 @@ def _wrap_engine(cls: type) -> None:
     cls.analyze = analyze
 
 
+def _wrap_validator(cls: type, method: str) -> None:
+    """Capture stage 2 (checksum validation) in isolation.
+
+    Presidio's suite calls validate_result/invalidate_result directly in 59 places
+    across 21 recognizers, because the return is *tri-state* and that distinction is
+    invisible end-to-end: True promotes the score to 1.0, False drops it to 0.0, and
+    None leaves the pattern's base score untouched. Capturing only analyze() fuses
+    stages 1-3 and loses the ability to attribute a score mismatch to the checksum.
+    """
+    original = cls.__dict__[method]
+
+    def wrapper(self, pattern_text, *args, **kwargs):
+        result = original(self, pattern_text, *args, **kwargs)
+        if isinstance(pattern_text, str):
+            cfg = _config(self)
+            _emit(
+                {
+                    "kind": "validation",
+                    "method": method,
+                    "recognizer": type(self).__name__,
+                    "config_hash": _config_hash(cfg),
+                    "text": pattern_text,
+                    "result": result,
+                }
+            )
+        return result
+
+    wrapper.__wrapped__ = original  # type: ignore[attr-defined]
+    setattr(cls, method, wrapper)
+
+
+def _wrap_enhancer(cls: type) -> None:
+    """Capture stage 4 (context-aware score enhancement) in isolation.
+
+    This is the highest-value capture for the port. The browser lemmatizer that
+    replaces spaCy is the main technical risk, and recording the lemmas spaCy actually
+    produced -- alongside the score delta they caused -- turns that risk into a
+    measurable target instead of something inferred from end-to-end score drift.
+    """
+    original = cls.__dict__["enhance_using_context"]
+
+    def enhance_using_context(self, text, raw_results, nlp_artifacts, recognizers, *args, **kwargs):
+        results = original(self, text, raw_results, nlp_artifacts, recognizers, *args, **kwargs)
+        if isinstance(text, str):
+            _emit(
+                {
+                    "kind": "context",
+                    "enhancer": type(self).__name__,
+                    "text": text,
+                    "tokens": list(getattr(nlp_artifacts, "tokens", []) or []),
+                    "lemmas": list(getattr(nlp_artifacts, "lemmas", []) or []),
+                    "keywords": sorted(getattr(nlp_artifacts, "keywords", []) or []),
+                    "additional_context": sorted(kwargs.get("context") or args[0] or [])
+                    if (kwargs.get("context") or (args and args[0]))
+                    else [],
+                    "before": [_result(r) for r in (raw_results or [])],
+                    "after": [_result(r) for r in (results or [])],
+                }
+            )
+        return results
+
+    enhance_using_context.__wrapped__ = original  # type: ignore[attr-defined]
+    cls.enhance_using_context = enhance_using_context
+
+
 def pytest_configure(config) -> None:
     global _out
 
@@ -273,10 +338,29 @@ def pytest_configure(config) -> None:
             _wrap_recognizer(cls)
             wrapped += 1
 
+    validators = 0
+    for cls in {EntityRecognizer, *_all_subclasses(EntityRecognizer)}:
+        for method in ("validate_result", "invalidate_result"):
+            if method in cls.__dict__ and not hasattr(cls.__dict__[method], "__wrapped__"):
+                _wrap_validator(cls, method)
+                validators += 1
+
     if "analyze" in AnalyzerEngine.__dict__:
         _wrap_engine(AnalyzerEngine)
 
+    enhancers = 0
+    from presidio_analyzer.context_aware_enhancers import ContextAwareEnhancer
+
+    for cls in {ContextAwareEnhancer, *_all_subclasses(ContextAwareEnhancer)}:
+        if "enhance_using_context" in cls.__dict__ and not hasattr(
+            cls.__dict__["enhance_using_context"], "__wrapped__"
+        ):
+            _wrap_enhancer(cls)
+            enhancers += 1
+
     config._oracle_wrapped = wrapped
+    config._oracle_validators = validators
+    config._oracle_enhancers = enhancers
 
 
 def pytest_terminal_summary(terminalreporter, exitstatus, config) -> None:
