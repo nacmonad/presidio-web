@@ -143,9 +143,42 @@ For each stage, in order:
 - [ ] Stage 4b: **browser lemmatizer** producing `tokens` / `tokens_indices` / `lemmas` /
       `keywords` to match spaCy. The remaining technical risk, now isolated: with 4a
       green, any divergence is attributable to the lemmatizer alone. Target data is the
-      recorded spaCy artifacts in `fixtures/context.json`. Candidates: `wink-nlp`
-      (~200 KB, has lemmas and offsets) or `compromise`. Measure per-token lemma
-      agreement before wiring it in.
+      recorded spaCy artifacts in `fixtures/context.json`.
+
+      **Measured 2026-08-13 — neither candidate tokenizes like spaCy:**
+
+      ```
+      spaCy      [' ','Credit','card',':','4095','-','2609','-','9393','-','4932']  11
+      wink-nlp   ['Credit','card',':','4095-2609-9393-4932']                          4
+      compromise ['Credit','card','4095-2609-9393-4932']                              3
+      ```
+
+      spaCy splits on hyphens and keeps whitespace/punctuation as tokens; both JS
+      libraries keep the number whole, and compromise drops punctuation.
+
+      | | wink-nlp | compromise |
+      | --- | --- | --- |
+      | packages | `wink-nlp` + `wink-eng-lite-web-model` | `compromise` |
+      | license | MIT | MIT |
+      | installed | 772 KB + 3.8 MB model | 4.0 MB |
+      | lemmas | yes (`its.lemma`) | no true lemmatizer; compose `.toInfinitive()` etc. |
+      | stopwords | yes (`its.stopWordFlag`) | via tags, indirect |
+      | offsets | yes (`its.span`) | yes (`.json({offset:true})`), verified |
+
+      Lean **wink-nlp**: its API maps 1:1 onto the four `NlpArtifacts` fields, where
+      compromise would need a lemmatizer built on POS transforms — new logic to get wrong.
+      (Correction to an earlier note in this file: wink-nlp is not ~200 KB. The library is
+      772 KB; the model it requires is 3.8 MB unpacked.)
+
+      **Therefore token-level agreement is the wrong benchmark** — it fails for both and
+      tells us nothing. Measure **outcome agreement** instead: does the score boost fire
+      identically? The enhancer only asks whether a recognizer context word appears among
+      the keyword-filtered lemmas inside the window, so differing tokenization may still
+      produce identical enhancement. `fixtures/context.json` has before/after scores for
+      all 133 cases; that is the number that matters.
+
+      If neither reaches acceptable outcome agreement, that is a finding about the
+      browser-detection premise itself and should be surfaced, not worked around.
 - [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
 - [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
       it is currently the only pattern falling back to ASCII-only character classes.
