@@ -79,7 +79,8 @@ Not upstream-worthy, recorded for context: Presidio imports `regex` rather than 
 
 - [x] Stage 2: 48 of 49 recognizers ported, 1,007 cases, zero mismatches.
       Only `EmailRecognizer` outstanding, pending the PSL decision above.
-- [ ] Stage 3: `Pattern` / `PatternRecognizer` / registry, wiring stages 1–3 together.
+- [x] Stage 3: `PatternRecognizer` wiring stages 1–3 together, 1,163 cases, zero
+      mismatches. Registry still to come with stage 5.
 - [ ] Stage 4: browser lemmatizer + `LemmaContextAwareEnhancer`. Main technical risk;
       target data is in `fixtures/context.json`.
 - [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
