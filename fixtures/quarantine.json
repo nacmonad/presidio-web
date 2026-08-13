@@ -1,5 +1,5 @@
 {
-  "case_count": 81,
+  "case_count": 79,
   "cases": [
     {
       "entities_requested": [
@@ -319,64 +319,6 @@
       ],
       "stage": "engine",
       "text": "My name is Bart Simpson, and Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
-    },
-    {
-      "entities_requested": [
-        "CREDIT_CARD",
-        "DATE_TIME",
-        "PERSON",
-        "URL"
-      ],
-      "nodeid": "tests/test_analyzer_engine.py::test_competing_threshold_sources_resolve_in_precedence_order[score_thresholds1-0.3-None-expected1]",
-      "reason": "conflicting results",
-      "recognizer": "AnalyzerEngine",
-      "results": [
-        {
-          "end": 18,
-          "entity_type": "DATE_TIME",
-          "explanation": null,
-          "score": 0.9,
-          "start": 14
-        },
-        {
-          "end": 13,
-          "entity_type": "URL",
-          "explanation": null,
-          "score": 0.75,
-          "start": 10
-        },
-        {
-          "end": 9,
-          "entity_type": "CREDIT_CARD",
-          "explanation": null,
-          "score": 0.65,
-          "start": 5
-        }
-      ],
-      "stage": "engine",
-      "text": "Threshold config"
-    },
-    {
-      "entities_requested": [
-        "CREDIT_CARD",
-        "DATE_TIME",
-        "PERSON",
-        "URL"
-      ],
-      "nodeid": "tests/test_analyzer_engine.py::test_competing_threshold_sources_resolve_in_precedence_order[score_thresholds2-0.3-None-expected2]",
-      "reason": "conflicting results",
-      "recognizer": "AnalyzerEngine",
-      "results": [
-        {
-          "end": 18,
-          "entity_type": "DATE_TIME",
-          "explanation": null,
-          "score": 0.9,
-          "start": 14
-        }
-      ],
-      "stage": "engine",
-      "text": "Threshold config"
     },
     {
       "entities_requested": [],
@@ -1199,23 +1141,6 @@
           "start": 42
         },
         {
-          "end": 23,
-          "entity_type": "PERSON",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 11
-        },
-        {
           "end": 87,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -1231,6 +1156,23 @@
           },
           "score": 0.75,
           "start": 76
+        },
+        {
+          "end": 23,
+          "entity_type": "PERSON",
+          "explanation": {
+            "original_score": 0.85,
+            "pattern": null,
+            "pattern_name": null,
+            "recognizer": "SpacyRecognizer",
+            "score": 0.85,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
+            "validation_result": null
+          },
+          "score": 0.85,
+          "start": 11
         }
       ],
       "stage": "context",

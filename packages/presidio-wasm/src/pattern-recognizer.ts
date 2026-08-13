@@ -122,10 +122,15 @@ export class PatternRecognizer {
     return hook ? hook(text, this.config) : null;
   }
 
-  analyze(text: string, entities?: string[], regexFlags?: number): RecognizerResult[] {
-    if (entities && entities.length > 0 && !entities.includes(this.supportedEntity)) {
-      return [];
-    }
+  /**
+   * @param _entities Accepted and ignored, exactly as upstream does. Selecting which
+   *   recognizers run is the registry's job; filtering again here looks harmless but is
+   *   not. The engine computes the entity list from its *registry*, so an ad-hoc
+   *   recognizer passed in per-request is handed a list that never contains its own
+   *   entity -- a filter here silences it completely. The corpus could not see this,
+   *   because it always calls a recognizer with its own entity.
+   */
+  analyze(text: string, _entities?: string[], regexFlags?: number): RecognizerResult[] {
     if (this.patterns.length === 0) return [];
 
     const flags = regexFlags ?? this.globalRegexFlags;

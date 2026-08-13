@@ -2,11 +2,11 @@
 
 ## ▶ Resume here
 
-**State:** stages 1–4b ported and verified. Tree clean, submodule clean, corpus
+**State:** stages 1–5 ported and verified. The pipeline runs end to end. Tree clean, submodule clean, corpus
 deterministic. Everything below is reproducible from the repo — no context needed.
 
 ```bash
-make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff type-drift
+make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff engine-diff type-drift
 pnpm --filter presidio-wasm test
 ```
 
@@ -18,8 +18,9 @@ pnpm --filter presidio-wasm test
 | stage 4a — context enhancer | 133 agreed, 0 mismatch |
 | stage 4b — browser lemmatizer, corpus | 44 / 44 cases, 34 / 34 boost cases |
 | stage 4b — browser lemmatizer, breadth | 338 / 340 context words kept (99.4%) |
+| stage 5 — `AnalyzerEngine` | 30 agreed, 0 mismatch (44 skipped, see below) |
 | type-drift | no drift |
-| unit tests | 37 pass |
+| unit tests | 52 pass |
 
 **The browser-detection premise now has a number behind it: a browser lemmatizer
 reproduces Presidio's context enhancement on 99.4% of the context words that work at
@@ -33,9 +34,10 @@ overrides are NLP-engine recognizers (`SpacyRecognizer`, `HuggingFaceNerRecogniz
 `MedicalNERRecognizer`, 39 cases) that GLiNER replaces, plus `ConcreteLMRecognizer` (3),
 which becomes the LLM provider interface.
 
-**Next task — stage 5: `AnalyzerEngine`.** Registry, entity filtering, score thresholds,
-allow-lists, and overlap resolution across recognizers. `fixtures/engine.json` has 71
-full-pipeline cases; with stages 1–4b green, this is the last piece before end-to-end.
+**Next task — GLiNER via ONNX Runtime Web**, evaluating `@lmoe/gliner-onnx`. It is the
+one remaining detection capability, and it unblocks 31 of the 44 skipped engine cases,
+whose registries hold `SpacyRecognizer`. Checklist and maturity caveats under *Product
+direction* below.
 
 Follow the working method below — types → capture → harness → implement.
 And check the corpus actually *discriminates* before trusting a green run: the IBAN
@@ -372,7 +374,43 @@ For each stage, in order:
       The gate also had to stop skipping NLP-bearing cases for these recognizers —
       Presidio threads `nlp_artifacts` through `PhoneRecognizer.analyze` without ever
       reading it, so skipping them discarded 26 cases of real evidence for no reason.
-- [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
+- [x] Stage 5: `AnalyzerEngine` + `RecognizerRegistry` — 30 of 74 cases, 0 mismatches.
+      `src/analyzer-engine.ts`, `src/registry.ts`, gate `make engine-diff`.
+
+      **Three capture gaps had to be closed first**, none of which an implementation
+      would have revealed as anything but a wrong answer:
+      1. `normalize.py` kept the engine `config_hash` and discarded the config body, so
+         15 engine configurations were indistinguishable.
+      2. The config recorded registry *class names* only. A name does not identify an
+         instance — two `PatternRecognizer`s differ by pattern set — so members are now
+         recorded with the stage-3 config fingerprint and resolve to a captured variant.
+      3. The NLP engine class was not recorded. `NlpEngineMock` and `NoOpNlpEngine`
+         produce no lemmas, so context enhancement cannot fire; `SpacyNlpEngine` does.
+         Without this the port boosts scores Presidio left alone — worth exactly 3 of 30.
+
+      **44 cases remain unreachable**, and only the first group is worth chasing:
+      | reason | cases |
+      | --- | --- |
+      | registry holds `SpacyRecognizer` — needs GLiNER | 31 |
+      | registry holds a recognizer defined in Presidio's tests | 6 |
+      | a member's config variant was never captured | 7 |
+
+      **The 30 that pass are a weaker gate than the number suggests.** Measured against
+      what they exercise: allFields dispatch 30, caller context words 17, context boost
+      actually firing 4, engine default threshold 1 — and **zero** for explicit entity
+      filters, per-request thresholds, recognizer thresholds, allow lists and ad-hoc
+      recognizers. All of those are covered instead by `src/analyzer-engine.test.ts`,
+      with every expectation taken from running Presidio directly.
+
+      Writing those tests found a real bug seeded back in stage 3: our
+      `PatternRecognizer.analyze` filtered by the `entities` argument, which upstream
+      ignores entirely. Harmless while the corpus only ever calls a recognizer with its
+      own entity — and silently fatal for ad-hoc recognizers, which the engine hands an
+      entity list computed from the registry they are not in. Fixed; stage 3 still 1626.
+
+      One deliberate behavioural match worth noting: requesting an entity no recognizer
+      supports **raises** rather than returning an empty list. For a redaction tool,
+      reporting "no PII found" for a caller typo is the dangerous answer.
 - [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
       it is currently the only pattern falling back to ASCII-only character classes.
 

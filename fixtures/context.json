@@ -3589,13 +3589,6 @@
       "additional_context": [],
       "after": [
         {
-          "end": 26,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.75,
-          "start": 20
-        },
-        {
           "end": 4,
           "entity_type": "PERSON",
           "explanation": null,
@@ -3622,17 +3615,17 @@
           "explanation": null,
           "score": 0.9,
           "start": 14
+        },
+        {
+          "end": 26,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": null,
+          "score": 0.75,
+          "start": 20
         }
       ],
       "before": [
         {
-          "end": 26,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.75,
-          "start": 20
-        },
-        {
           "end": 4,
           "entity_type": "PERSON",
           "explanation": null,
@@ -3659,6 +3652,13 @@
           "explanation": null,
           "score": 0.9,
           "start": 14
+        },
+        {
+          "end": 26,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": null,
+          "score": 0.75,
+          "start": 20
         }
       ],
       "config": {
@@ -3675,27 +3675,27 @@
         {
           "already_boosted": false,
           "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
           "recognizer": "FallbackRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
-          "recognizer": "ThresholdRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
-          "recognizer": "ThresholdRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
-          "recognizer": "ThresholdRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
-          "recognizer": "ThresholdRecognizer"
         }
       ],
       "text": "Threshold config",

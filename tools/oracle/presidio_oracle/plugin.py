@@ -265,6 +265,12 @@ def _wrap_engine(cls: type) -> None:
             _bump(-1)
         if isinstance(text, str):
             cfg = _config(self)
+            # Which NLP engine backed this request decides whether context enhancement
+            # can fire at all. Several suites build an engine with NlpEngineMock, whose
+            # artifacts carry no tokens or lemmas, so no score is ever boosted -- while
+            # the spaCy-backed suites do boost. Without this the two are indistinguishable
+            # and the port has to guess, which it will get wrong 3 cases out of 30.
+            cfg["nlp_engine"] = type(getattr(self, "nlp_engine", None)).__name__
             registry = getattr(getattr(self, "registry", None), "recognizers", []) or []
             # Registry composition changes results as much as any flag does.
             cfg["registry_recognizers"] = sorted(type(r).__name__ for r in registry)
@@ -283,6 +289,11 @@ def _wrap_engine(cls: type) -> None:
                         "supported_entities": sorted(getattr(r, "supported_entities", None) or []),
                         "supported_language": getattr(r, "supported_language", None),
                         "context_words": list(getattr(r, "context", None) or []),
+                        # A property backed by _score_thresholds, so _config() -- which
+                        # skips underscore-prefixed attributes -- never sees it. The
+                        # engine's threshold resolution reads it before falling back to
+                        # its own default, so it has to be captured explicitly.
+                        "score_thresholds": getattr(r, "score_thresholds", None) or {},
                         # Which class defines analyze(), so the port knows whether the
                         # generic PatternRecognizer path applies -- as in stage 3.
                         "analyze_owner": _owner(r, "analyze"),

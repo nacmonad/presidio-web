@@ -3,7 +3,7 @@
 A TypeScript/WASM port of [Microsoft Presidio](https://github.com/microsoft/presidio)'s
 analyzer, so PII detection can run **in the browser** — the document never leaves the machine.
 
-Status: **stages 1–4 ported and verified against Presidio.** Regex matching, checksum
+Status: **stages 1–5 ported and verified against Presidio — the pipeline runs end to end.** Regex matching, checksum
 validation, and scored recognizer results — including the custom `analyze()` overrides for
 IBANs and phone numbers — reproduce upstream behaviour case for case. Context
 enhancement does too, including the browser lemmatizer that replaces spaCy: it keeps 338 of the
@@ -133,13 +133,13 @@ ports — and to spaCy models that are not installed.
 | 4c | `PhoneRecognizer` + ZA subclasses via `libphonenumber-js` | done — 134 / 138, 4 unsupported |
 | 5 | `LemmaContextAwareEnhancer` (stage 4a) | done — 133, 0 mismatch |
 | 6 | Browser lemmatizer replacing spaCy (stage 4b) | done — 44 / 44 cases, 338 / 340 context words |
-| 7 | `AnalyzerEngine`: registry, thresholds, overlap resolution (stage 5) | next |
-| 8 | GLiNER via ONNX Runtime Web; LLM-recognizer provider interface | |
+| 7 | `AnalyzerEngine`: registry, thresholds, overlap resolution (stage 5) | done — 30 / 74 reachable, 0 mismatch |
+| 8 | GLiNER via ONNX Runtime Web; LLM-recognizer provider interface | next |
 
 Verify the ported stages with:
 
 ```bash
-make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff
+make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff engine-diff
 ```
 
 The one outstanding stage-2 recognizer is `EmailRecognizer`, which delegates to the Public
