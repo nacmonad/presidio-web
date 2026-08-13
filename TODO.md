@@ -83,6 +83,28 @@ constrains what the surrounding product can do, so record it here rather than re
       taxonomies, policy management), compliance artifacts (audit trail, attestation) and
       support/indemnity — not detection itself.
 
+## Working method (adopt for every remaining stage)
+
+Derived from getting it wrong: `NlpArtifacts.tokens_indices` was read during the initial
+port-surface survey and then dropped from the stage-4 capture, and the gap only surfaced
+when the enhancer could not locate its match token. Having the struct and not using it.
+
+For each stage, in order:
+
+1. **Types first.** Enumerate the Python struct's fields and write the TS interface to
+   match *before* implementing. `make type-drift` enforces this — it fails when a Python
+   field has no TS counterpart, and deliberate omissions must be declared with a reason
+   in `tools/oracle/presidio_oracle/type_drift.py`.
+2. **Capture second.** Extend the oracle to record everything the algorithm consumes,
+   then confirm a fixture actually contains it. Missing capture is invisible until an
+   implementation trips over it.
+3. **Conformance harness third**, before the implementation, so the first run of the
+   implementation is measured rather than eyeballed.
+4. **Implement last**, against a corpus that already exists.
+
+- [ ] Extend `type-drift` to cover `RecognizerResult` and the registry structs when
+      stage 5 lands, and the GLiNER I/O structs for the ONNX work.
+
 ## Decisions needed
 
 - [ ] **`EmailRecognizer` — bundle a Public Suffix List, or approximate?**

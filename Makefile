@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff type-drift
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -60,3 +60,7 @@ recognizer-diff:
 context-diff:
 	@pnpm --filter presidio-wasm build >/dev/null
 	@node packages/presidio-wasm/dist/conformance/context-diff.js
+
+## Fail if a Python struct has a field our TS types lack.
+type-drift:
+	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.type_drift
