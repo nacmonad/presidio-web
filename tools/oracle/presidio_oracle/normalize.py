@@ -89,6 +89,7 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
     engine_cases: list[dict] = []
     validation_cases: list[dict] = []
     validation_configs: dict[str, dict] = {}
+    engine_configs: dict[str, dict] = {}
     context_cases: list[dict] = []
     meta: dict[tuple[str, str], dict] = {}
 
@@ -174,6 +175,12 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
         elif rec["kind"] == "engine":
             case = _case(rec)
             case["config_hash"] = rec.get("config_hash")
+            # The config body, not just its hash. An engine case is not reproducible
+            # without knowing which recognizers were in the registry and what the score
+            # threshold was -- there are 15 distinct engine configurations in the suite
+            # and the hash alone identifies none of them.
+            if rec.get("config_hash"):
+                engine_configs.setdefault(rec["config_hash"], rec.get("config") or {})
             engine_cases.append(case)
         else:
             vkey = (rec["recognizer"], rec.get("config_hash") or "")
@@ -230,7 +237,11 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
     engine_cases.sort(key=lambda c: (c["text"], tuple(c["entities_requested"])))
     (out_dir / "engine.json").write_text(
         json.dumps(
-            {"case_count": len(engine_cases), "cases": engine_cases},
+            {
+                "case_count": len(engine_cases),
+                "configs": engine_configs,
+                "cases": engine_cases,
+            },
             indent=2,
             sort_keys=True,
             ensure_ascii=False,

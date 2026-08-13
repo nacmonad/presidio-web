@@ -265,10 +265,31 @@ def _wrap_engine(cls: type) -> None:
             _bump(-1)
         if isinstance(text, str):
             cfg = _config(self)
+            registry = getattr(getattr(self, "registry", None), "recognizers", []) or []
             # Registry composition changes results as much as any flag does.
-            cfg["registry_recognizers"] = sorted(
-                type(r).__name__
-                for r in getattr(getattr(self, "registry", None), "recognizers", []) or []
+            cfg["registry_recognizers"] = sorted(type(r).__name__ for r in registry)
+            # Class names alone do not identify a registry member. Two PatternRecognizers
+            # with different pattern sets share a name, and a class name cannot be looked
+            # up in fixtures/recognizers/<Name>.json when that file holds several config
+            # variants. Recording the same config fingerprint used for stage 3 makes each
+            # member resolvable to the exact variant whose behaviour is already captured.
+            members = []
+            for r in registry:
+                member_cfg = _config(r)
+                members.append(
+                    {
+                        "class": type(r).__name__,
+                        "config_hash": _config_hash(member_cfg),
+                        "supported_entities": sorted(getattr(r, "supported_entities", None) or []),
+                        "supported_language": getattr(r, "supported_language", None),
+                        "context_words": list(getattr(r, "context", None) or []),
+                        # Which class defines analyze(), so the port knows whether the
+                        # generic PatternRecognizer path applies -- as in stage 3.
+                        "analyze_owner": _owner(r, "analyze"),
+                    }
+                )
+            cfg["registry_members"] = sorted(
+                members, key=lambda m: (m["class"], m["config_hash"])
             )
             _emit(
                 {

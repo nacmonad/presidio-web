@@ -1,7 +1,7 @@
 # Upstream findings
 
 Issues discovered in Microsoft Presidio while building the port, at commit `760d6c8`.
-Recorded here because each one constrains the port; §2, §3, §4 and §5 are also worth
+Recorded here because each one constrains the port; §2 through §6 are also worth
 reporting upstream. A final section records findings in the libraries this port depends on.
 
 ---
@@ -175,7 +175,48 @@ by hand-written tests whose expectations were taken from running Presidio direct
 
 ---
 
-## 6. Regex compatibility surface (measured)
+## 6. `remove_duplicates` returns tied results in a nondeterministic order
+
+`entity_recognizer.py:285` begins with:
+
+```python
+results = list(set(results))
+results = sorted(results, key=lambda x: (-x.score, x.start, -(x.end - x.start)))
+```
+
+`RecognizerResult.__hash__` hashes an *f-string*, and Python randomizes string hashing per
+process, so `list(set(...))` produces a different order on every run. The sort that follows
+does not restore one: its key omits `entity_type`, so two results with the same score,
+start and length tie, and a stable sort preserves whatever order the set happened to yield.
+
+Measured over eight `PYTHONHASHSEED` values on three tied results, three distinct orderings
+appeared:
+
+```
+['C_TYPE', 'B_TYPE', 'A_TYPE']   4 seeds
+['C_TYPE', 'A_TYPE', 'B_TYPE']   3 seeds
+['A_TYPE', 'C_TYPE', 'B_TYPE']   1 seed
+```
+
+**Membership is not affected — only order.** Over the same eight seeds the returned set was
+identical every time, because a result is only dropped when it is contained in a kept result
+*of the same entity type*, and same-type results with identical spans are collapsed by
+equality first. So this is a reproducibility and presentation defect, not a detection one.
+
+It still matters to anyone diffing analyzer output between runs, and to Presidio's own test
+suite, which asserts on `results[0]` in several places — those assertions pass only because
+their fixtures happen not to tie.
+
+*Fix: add `entity_type` to the sort key, giving a total order.*
+
+**Port decision:** sort before comparing, everywhere. `recognizer-diff` and the stage 5
+engine gate both compare order-insensitively, and no test asserts on the order of tied
+results. The corpus records one arbitrary tie order and must never be read as authoritative
+about it.
+
+---
+
+## 7. Regex compatibility surface (measured)
 
 Across the 170 unique patterns in the corpus:
 

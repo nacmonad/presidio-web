@@ -2,7 +2,7 @@
   "case_count": 72,
   "cases": [
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -16,7 +16,7 @@
           "PHONE_NUMBER"
         ]
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [
         "CREDIT_CARD",
         "PHONE_NUMBER"
@@ -31,7 +31,7 @@
           "CREDIT_CARD"
         ]
       },
-      "config_hash": "f41d785f55d8",
+      "config_hash": "6ed6a9ff05e0",
       "entities_requested": [
         "CREDIT_CARD"
       ],
@@ -54,7 +54,7 @@
           "CREDIT_CARD"
         ]
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [
         "CREDIT_CARD"
       ],
@@ -78,7 +78,7 @@
           "PHONE_NUMBER"
         ]
       },
-      "config_hash": "47188be3966c",
+      "config_hash": "f994b4d41fbe",
       "entities_requested": [
         "CREDIT_CARD",
         "PHONE_NUMBER"
@@ -103,7 +103,7 @@
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -138,7 +138,7 @@
         ],
         "return_decision_process": true
       },
-      "config_hash": "fa5d2887afe5",
+      "config_hash": "41fefaa0b210",
       "entities_requested": [
         "ZIP"
       ],
@@ -165,7 +165,7 @@
       "text": "10023"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -177,7 +177,7 @@
           "phone"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -192,7 +192,7 @@
       "text": "202-555-1234"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -207,7 +207,7 @@
       "text": "2121551234"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -219,7 +219,7 @@
           "key_c"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -231,7 +231,7 @@
           "key_c"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -243,7 +243,7 @@
           "CREDIT_CARD"
         ]
       },
-      "config_hash": "fa5d2887afe5",
+      "config_hash": "41fefaa0b210",
       "entities_requested": [
         "CREDIT_CARD"
       ],
@@ -265,14 +265,14 @@
           "c"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
       "text": "A"
     },
     {
-      "config_hash": "f187dceff753",
+      "config_hash": "37770883f1ec",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -294,7 +294,7 @@
       "text": "ABC"
     },
     {
-      "config_hash": "fa1aa2f7bbb5",
+      "config_hash": "31568bfab6a0",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -321,7 +321,7 @@
           "PHONE_NUMBER"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -336,7 +336,7 @@
       "text": "Call me at 212-124-1244"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -351,7 +351,7 @@
       "text": "Call me at 2121551234"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -371,7 +371,7 @@
           "PHONE_NUMBER"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -386,14 +386,14 @@
       "text": "Fax number is 5125125125"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
       "text": "Hi"
     },
     {
-      "config_hash": "b3f2e325155d",
+      "config_hash": "e534f3d3aa9e",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -415,7 +415,7 @@
       "text": "I have a cool rocket and a fast missile."
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -426,7 +426,7 @@
         "correlation_id": "00000000-0000-0000-0000-000000000000",
         "return_decision_process": false
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -445,7 +445,7 @@
         "correlation_id": "00000000-0000-0000-0000-000000000000",
         "return_decision_process": true
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -480,7 +480,7 @@
         ],
         "score_threshold": 0.7
       },
-      "config_hash": "47188be3966c",
+      "config_hash": "ee5e6639c0fb",
       "entities_requested": [
         "CRYPTO",
         "DATE_TIME",
@@ -523,7 +523,7 @@
           }
         ]
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -545,7 +545,7 @@
       "text": "John Smith drivers license is AC432223 and his zip code is 10023"
     },
     {
-      "config_hash": "c0158de5954e",
+      "config_hash": "07411cd1958a",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -591,7 +591,7 @@
           }
         ]
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -613,7 +613,7 @@
       "text": "Mr. John Smith's drivers license is AC432223"
     },
     {
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -652,7 +652,7 @@
           }
         ]
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -694,7 +694,7 @@
           "PERSON"
         ]
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [
         "PERSON"
       ],
@@ -727,7 +727,7 @@
           "ZIP"
         ]
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [
         "ZIP"
       ],
@@ -772,7 +772,7 @@
           }
         ]
       },
-      "config_hash": "51f53494054d",
+      "config_hash": "48ee126ac276",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -794,7 +794,7 @@
       "text": "Mr. John Smith's zip code is 10023 or 999"
     },
     {
-      "config_hash": "b0785f07ed48",
+      "config_hash": "a44c6c81fe68",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -814,7 +814,7 @@
           "CREDIT_CARD"
         ]
       },
-      "config_hash": "fa5d2887afe5",
+      "config_hash": "41fefaa0b210",
       "entities_requested": [
         "CREDIT_CARD"
       ],
@@ -837,7 +837,7 @@
         ],
         "score_threshold": 0.5
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [
         "CREDIT_CARD"
       ],
@@ -855,14 +855,14 @@
       "text": "My credit card number is 4916994465041084"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
       "text": "My name is David"
     },
     {
-      "config_hash": "47188be3966c",
+      "config_hash": "42b59c1178f5",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -872,7 +872,7 @@
       "call_args": {
         "score_threshold": 0
       },
-      "config_hash": "47188be3966c",
+      "config_hash": "c0ee573dbb16",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -898,7 +898,7 @@
       "call_args": {
         "score_threshold": 0
       },
-      "config_hash": "47188be3966c",
+      "config_hash": "c0ee573dbb16",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -940,7 +940,7 @@
           "a"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -960,7 +960,7 @@
           "b"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -980,7 +980,7 @@
           "key_a1"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -995,7 +995,7 @@
       "text": "My phone number is 212-121-1424"
     },
     {
-      "config_hash": "72c4b22abac4",
+      "config_hash": "fb56152f78b7",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1010,7 +1010,7 @@
       "text": "My zip code is 12345"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -1022,7 +1022,7 @@
           "PHONE_NUMBER"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1046,7 +1046,7 @@
           "PHONE_NUMBER"
         ]
       },
-      "config_hash": "fd244511a5d1",
+      "config_hash": "5d0041aaa032",
       "entities_requested": [
         "CREDIT_CARD",
         "DATE_TIME",
@@ -1076,7 +1076,7 @@
         ],
         "score_threshold": 0.8
       },
-      "config_hash": "d4c18c47de34",
+      "config_hash": "72446376fcf5",
       "entities_requested": [
         "CREDIT_CARD",
         "DATE_TIME",
@@ -1106,7 +1106,7 @@
         ],
         "score_threshold": null
       },
-      "config_hash": "fd244511a5d1",
+      "config_hash": "5d0041aaa032",
       "entities_requested": [
         "CREDIT_CARD",
         "DATE_TIME",
@@ -1131,14 +1131,14 @@
           "emp_id"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
       "text": "XXX"
     },
     {
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1158,7 +1158,7 @@
           "microsoft.com"
         ]
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1179,7 +1179,7 @@
         ],
         "allow_list_match": "regex"
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1194,7 +1194,7 @@
       "text": "bing.com is his favorite website"
     },
     {
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1221,7 +1221,7 @@
           "bing.com"
         ]
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1242,14 +1242,14 @@
           "microsoft.com"
         ]
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [],
       "text": "bing.com is his favorite website, microsoft.com is his second favorite"
     },
     {
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1284,7 +1284,7 @@
         ],
         "allow_list_match": "regex"
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1313,7 +1313,7 @@
         ],
         "allow_list_match": "regex"
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1337,7 +1337,7 @@
         "allow_list_match": "regex",
         "regex_flags": 0
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1375,7 +1375,7 @@
         "allow_list_match": "regex",
         "regex_flags": 2
       },
-      "config_hash": "620dbd66ae7f",
+      "config_hash": "648aa0b1fa81",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -1387,7 +1387,7 @@
           "URL"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1402,7 +1402,7 @@
       "text": "bob.com"
     },
     {
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [],
@@ -1414,7 +1414,7 @@
           "url"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1434,7 +1434,7 @@
           "URL"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1454,7 +1454,7 @@
           "URL"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1474,7 +1474,7 @@
           "misc"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1520,7 +1520,7 @@
           "ZIP"
         ]
       },
-      "config_hash": "fa5d2887afe5",
+      "config_hash": "41fefaa0b210",
       "entities_requested": [
         "ZIP"
       ],
@@ -1542,7 +1542,7 @@
           "ROCKET"
         ]
       },
-      "config_hash": "98524e307533",
+      "config_hash": "ceb30dab8794",
       "entities_requested": [
         "ROCKET"
       ],
@@ -1564,7 +1564,7 @@
           "key_b"
         ]
       },
-      "config_hash": "adf3927824d3",
+      "config_hash": "ca967f48a2ae",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1578,5 +1578,2995 @@
       ],
       "text": "www.abc.com"
     }
-  ]
+  ],
+  "configs": {
+    "07411cd1958a": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "112548b69ee7",
+          "context_words": [],
+          "supported_entities": [
+            "ROCKET"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "DATE_TIME",
+            "LOCATION",
+            "NRP",
+            "ORGANIZATION",
+            "PERSON"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PatternRecognizer",
+        "PhoneRecognizer",
+        "SpacyRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "31568bfab6a0": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "MockRecognizer",
+          "class": "MockRecognizer",
+          "config_hash": "cf65c29189d1",
+          "context_words": [],
+          "supported_entities": [
+            "TEST"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "MockRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "37770883f1ec": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "MockRecognizer1",
+          "class": "MockRecognizer1",
+          "config_hash": "cf65c29189d1",
+          "context_words": [],
+          "supported_entities": [
+            "TEST1"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "MockRecognizer2",
+          "class": "MockRecognizer2",
+          "config_hash": "cf65c29189d1",
+          "context_words": [],
+          "supported_entities": [
+            "TEST2"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "MockRecognizer1",
+        "MockRecognizer2"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "41fefaa0b210": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PhoneRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "42b59c1178f5": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "DATE_TIME",
+            "NRP"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PhoneRecognizer",
+        "SpacyRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "48ee126ac276": {
+      "default_score_threshold": 0,
+      "log_decision_process": true,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "112548b69ee7",
+          "context_words": [],
+          "supported_entities": [
+            "ROCKET"
+          ],
+          "supported_language": "ru"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "DATE_TIME",
+            "LOCATION",
+            "NRP",
+            "ORGANIZATION",
+            "PERSON"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PatternRecognizer",
+        "PhoneRecognizer",
+        "SpacyRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "5d0041aaa032": {
+      "default_score_threshold": 0.8,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "FallbackRecognizer",
+          "class": "FallbackRecognizer",
+          "config_hash": "cf65c29189d1",
+          "context_words": [],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "ThresholdRecognizer",
+          "class": "ThresholdRecognizer",
+          "config_hash": "cf65c29189d1",
+          "context_words": [],
+          "supported_entities": [
+            "CREDIT_CARD",
+            "DATE_TIME",
+            "PERSON",
+            "URL"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "FallbackRecognizer",
+        "ThresholdRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "648aa0b1fa81": {
+      "default_score_threshold": 0,
+      "log_decision_process": true,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "DATE_TIME",
+            "LOCATION",
+            "NRP",
+            "ORGANIZATION",
+            "PERSON"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PhoneRecognizer",
+        "SpacyRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "6ed6a9ff05e0": {
+      "default_score_threshold": 0.9,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc ",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "ItFiscalCodeRecognizer",
+          "config_hash": "fffaa9ddc009",
+          "context_words": [
+            "codice fiscale",
+            "cf"
+          ],
+          "supported_entities": [
+            "IT_FISCAL_CODE"
+          ],
+          "supported_language": "de"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "ItFiscalCodeRecognizer",
+          "config_hash": "fffaa9ddc009",
+          "context_words": [
+            "codice fiscale",
+            "cf"
+          ],
+          "supported_entities": [
+            "IT_FISCAL_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "ItFiscalCodeRecognizer",
+          "config_hash": "fffaa9ddc009",
+          "context_words": [
+            "codice fiscale",
+            "cf"
+          ],
+          "supported_entities": [
+            "IT_FISCAL_CODE"
+          ],
+          "supported_language": "es"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "0ac913a2852a",
+          "context_words": [
+            "zip",
+            "code"
+          ],
+          "supported_entities": [
+            "ZIP"
+          ],
+          "supported_language": "de"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "6fd6160fce00",
+          "context_words": [
+            "credit"
+          ],
+          "supported_entities": [
+            "ZIP"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "6fd6160fce00",
+          "context_words": [
+            "tarjeta",
+            "credito"
+          ],
+          "supported_entities": [
+            "ZIP"
+          ],
+          "supported_language": "es"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "AGE",
+            "DATE_TIME",
+            "EMAIL",
+            "ID",
+            "LOCATION",
+            "ORGANIZATION",
+            "PERSON",
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "ItFiscalCodeRecognizer",
+        "ItFiscalCodeRecognizer",
+        "ItFiscalCodeRecognizer",
+        "PatternRecognizer",
+        "PatternRecognizer",
+        "PatternRecognizer",
+        "SpacyRecognizer"
+      ],
+      "supported_languages": [
+        "de",
+        "en",
+        "es"
+      ]
+    },
+    "72446376fcf5": {
+      "default_score_threshold": 0.1,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "FallbackRecognizer",
+          "class": "FallbackRecognizer",
+          "config_hash": "cf65c29189d1",
+          "context_words": [],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "ThresholdRecognizer",
+          "class": "ThresholdRecognizer",
+          "config_hash": "cf65c29189d1",
+          "context_words": [],
+          "supported_entities": [
+            "CREDIT_CARD",
+            "DATE_TIME",
+            "PERSON",
+            "URL"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "FallbackRecognizer",
+        "ThresholdRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "a44c6c81fe68": {
+      "default_score_threshold": 0.7,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc ",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "c0ee573dbb16": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "AGE",
+            "DATE_TIME",
+            "EMAIL",
+            "ID",
+            "LOCATION",
+            "NRP",
+            "ORGANIZATION",
+            "PERSON",
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PhoneRecognizer",
+        "SpacyRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "ca967f48a2ae": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc ",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "PhoneRecognizer",
+        "UrlRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "ceb30dab8794": {
+      "default_score_threshold": 0.9,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "02c3f10e65eb",
+          "context_words": [],
+          "supported_entities": [
+            "ROCKET"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "AGE",
+            "DATE_TIME",
+            "EMAIL",
+            "ID",
+            "LOCATION",
+            "NRP",
+            "ORGANIZATION",
+            "PERSON",
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "PatternRecognizer",
+        "SpacyRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "e534f3d3aa9e": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "2d5f6a136068",
+          "context_words": [
+            "cool"
+          ],
+          "supported_entities": [
+            "ROCKET"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "db1a916f2b75",
+          "context_words": [
+            "fast"
+          ],
+          "supported_entities": [
+            "missile"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "PatternRecognizer",
+        "PatternRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "ee5e6639c0fb": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "DATE_TIME",
+            "LOCATION",
+            "NRP",
+            "PERSON"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PhoneRecognizer",
+        "SpacyRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "f994b4d41fbe": {
+      "default_score_threshold": 0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CreditCardRecognizer",
+          "config_hash": "885727618a03",
+          "context_words": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "supported_entities": [
+            "CREDIT_CARD"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "CryptoRecognizer",
+          "config_hash": "3fc686c41c2e",
+          "context_words": [
+            "wallet",
+            "btc",
+            "bitcoin",
+            "crypto"
+          ],
+          "supported_entities": [
+            "CRYPTO"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "DateRecognizer",
+          "config_hash": "f8bd512bab3c",
+          "context_words": [
+            "date",
+            "birthday"
+          ],
+          "supported_entities": [
+            "DATE_TIME"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "EmailRecognizer",
+          "config_hash": "c9c4b06857e6",
+          "context_words": [
+            "email"
+          ],
+          "supported_entities": [
+            "EMAIL_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "IbanRecognizer",
+          "class": "IbanRecognizer",
+          "config_hash": "e5e29419176e",
+          "context_words": [
+            "iban",
+            "bank",
+            "transaction"
+          ],
+          "supported_entities": [
+            "IBAN_CODE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "IpRecognizer",
+          "config_hash": "09fef7403e97",
+          "context_words": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "supported_entities": [
+            "IP_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MacAddressRecognizer",
+          "config_hash": "a5fb12acb9de",
+          "context_words": [
+            "mac",
+            "mac address",
+            "hardware address",
+            "physical address",
+            "ethernet"
+          ],
+          "supported_entities": [
+            "MAC_ADDRESS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "MedicalLicenseRecognizer",
+          "config_hash": "3e99c7486ad9",
+          "context_words": [
+            "medical",
+            "certificate",
+            "DEA"
+          ],
+          "supported_entities": [
+            "MEDICAL_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "NhsRecognizer",
+          "config_hash": "35b9f352fd5a",
+          "context_words": [
+            "national health service",
+            "nhs",
+            "health services authority",
+            "health authority"
+          ],
+          "supported_entities": [
+            "UK_NHS"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PhoneRecognizer",
+          "class": "PhoneRecognizer",
+          "config_hash": "d79e5634abb6",
+          "context_words": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "supported_entities": [
+            "PHONE_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "SpacyRecognizer",
+          "class": "SpacyRecognizer",
+          "config_hash": "90aacf97e951",
+          "context_words": [],
+          "supported_entities": [
+            "DATE_TIME",
+            "LOCATION",
+            "NRP",
+            "ORGANIZATION",
+            "PERSON"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UrlRecognizer",
+          "config_hash": "e70a5c230e5d",
+          "context_words": [
+            "url",
+            "website",
+            "link"
+          ],
+          "supported_entities": [
+            "URL"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsBankRecognizer",
+          "config_hash": "f39f37872339",
+          "context_words": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "supported_entities": [
+            "US_BANK_NUMBER"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsItinRecognizer",
+          "config_hash": "c871d8c988e1",
+          "context_words": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "supported_entities": [
+            "US_ITIN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsLicenseRecognizer",
+          "config_hash": "6f3c45ed6bae",
+          "context_words": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "supported_entities": [
+            "US_DRIVER_LICENSE"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsPassportRecognizer",
+          "config_hash": "fd4bdd2f4e2b",
+          "context_words": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "supported_entities": [
+            "US_PASSPORT"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UsSsnRecognizer",
+          "config_hash": "a370ad58a0ab",
+          "context_words": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "supported_entities": [
+            "US_SSN"
+          ],
+          "supported_language": "en"
+        },
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "UuidRecognizer",
+          "config_hash": "0a4b5315bfa6",
+          "context_words": [
+            "uuid",
+            "guid",
+            "unique identifier"
+          ],
+          "supported_entities": [
+            "UUID"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "CreditCardRecognizer",
+        "CryptoRecognizer",
+        "DateRecognizer",
+        "EmailRecognizer",
+        "IbanRecognizer",
+        "IpRecognizer",
+        "MacAddressRecognizer",
+        "MedicalLicenseRecognizer",
+        "NhsRecognizer",
+        "PhoneRecognizer",
+        "SpacyRecognizer",
+        "UrlRecognizer",
+        "UsBankRecognizer",
+        "UsItinRecognizer",
+        "UsLicenseRecognizer",
+        "UsPassportRecognizer",
+        "UsSsnRecognizer",
+        "UuidRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    },
+    "fb56152f78b7": {
+      "default_score_threshold": 0.0,
+      "log_decision_process": false,
+      "registry_members": [
+        {
+          "analyze_owner": "PatternRecognizer",
+          "class": "PatternRecognizer",
+          "config_hash": "0ac913a2852a",
+          "context_words": [
+            "zip",
+            "code"
+          ],
+          "supported_entities": [
+            "ZIP"
+          ],
+          "supported_language": "en"
+        }
+      ],
+      "registry_recognizers": [
+        "PatternRecognizer"
+      ],
+      "supported_languages": [
+        "en"
+      ]
+    }
+  }
 }

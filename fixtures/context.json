@@ -214,23 +214,6 @@
       "additional_context": [],
       "after": [
         {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.75,
-            "score_context_improvement": 0.35,
-            "supportive_context_word": "phone",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.75,
-          "start": 48
-        },
-        {
           "end": 33,
           "entity_type": "CREDIT_CARD",
           "explanation": {
@@ -246,9 +229,43 @@
           },
           "score": 1.0,
           "start": 14
+        },
+        {
+          "end": 59,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": {
+            "original_score": 0.4,
+            "pattern": null,
+            "pattern_name": null,
+            "recognizer": "PhoneRecognizer",
+            "score": 0.75,
+            "score_context_improvement": 0.35,
+            "supportive_context_word": "phone",
+            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+            "validation_result": null
+          },
+          "score": 0.75,
+          "start": 48
         }
       ],
       "before": [
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
+        },
         {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
@@ -265,23 +282,6 @@
           },
           "score": 0.4,
           "start": 48
-        },
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
         }
       ],
       "config": {
@@ -329,19 +329,6 @@
         {
           "already_boosted": false,
           "context": [
-            "phone",
-            "number",
-            "telephone",
-            "cell",
-            "cellphone",
-            "mobile",
-            "call"
-          ],
-          "recognizer": "PhoneRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [
             "credit",
             "card",
             "visa",
@@ -355,6 +342,19 @@
             "instapayment"
           ],
           "recognizer": "CreditCardRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
         }
       ],
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090",
@@ -3589,6 +3589,13 @@
       "additional_context": [],
       "after": [
         {
+          "end": 26,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": null,
+          "score": 0.75,
+          "start": 20
+        },
+        {
           "end": 4,
           "entity_type": "PERSON",
           "explanation": null,
@@ -3615,17 +3622,17 @@
           "explanation": null,
           "score": 0.9,
           "start": 14
-        },
-        {
-          "end": 26,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.75,
-          "start": 20
         }
       ],
       "before": [
         {
+          "end": 26,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": null,
+          "score": 0.75,
+          "start": 20
+        },
+        {
           "end": 4,
           "entity_type": "PERSON",
           "explanation": null,
@@ -3652,13 +3659,6 @@
           "explanation": null,
           "score": 0.9,
           "start": 14
-        },
-        {
-          "end": 26,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.75,
-          "start": 20
         }
       ],
       "config": {
@@ -3675,27 +3675,27 @@
         {
           "already_boosted": false,
           "context": [],
-          "recognizer": "ThresholdRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
-          "recognizer": "ThresholdRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
-          "recognizer": "ThresholdRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
-          "recognizer": "ThresholdRecognizer"
-        },
-        {
-          "already_boosted": false,
-          "context": [],
           "recognizer": "FallbackRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
         }
       ],
       "text": "Threshold config",
