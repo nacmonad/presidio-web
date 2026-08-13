@@ -48,6 +48,41 @@ Not upstream-worthy, recorded for context: Presidio imports `regex` rather than 
 `re` (`pattern.py:4`, `pattern_recognizer.py:6`). Deliberate — it needs
 `finditer(timeout=)` — but undocumented and consequential for anyone reimplementing.
 
+## Product direction
+
+The point of this port is that **as much as possible runs in the client's browser**. That
+constrains what the surrounding product can do, so record it here rather than rediscover it.
+
+- [ ] **GLiNER via ONNX Runtime Web** is the other half of browser-side detection, and is
+      independently useful — same argument as this package: a browser-native PII NER model
+      has an audience well beyond one product.
+- [ ] **TEE/LLM inference stays optional.** It is the only component with marginal cost and
+      the only one that can be metered, which makes it the natural paid tier. It is also the
+      only component where data leaves the machine, so it must be opt-in and visibly so.
+- [ ] **Manual review UI** — good product, and the basis for a human-in-the-loop workflow.
+
+- [ ] ⚠️ **Do not harvest review corrections as training data.** A correction *is* the PII:
+      marking "this span is a person's name" exfiltrates the name plus the context that makes
+      it identifying — from exactly the users who chose a browser-only tool to prevent that.
+      Terms and conditions do not resolve this; it is an architectural contradiction, not a
+      consent gap. Under GDPR, "improving our models" is also a weak lawful basis, and weaker
+      still for special-category (health) data.
+      Viable alternatives, in preference order:
+      1. **Local-only learning** — corrections tune that user's own config (custom
+         recognizers, deny lists, thresholds) and never leave. Sells as retention
+         ("it learns your document types"), costs nothing, strengthens the pitch.
+      2. **Synthetic contribution** — on an opt-in correction, emit a synthetic analogue
+         (same shape, fabricated values); only that leaves. Shape carries most of the
+         training signal for pattern recognizers.
+      3. **Explicit paid data partnerships** with named, knowingly-consenting customers, as
+         a separate commercial motion.
+
+- [ ] **Monetisation tension to decide deliberately:** client-side execution means you cannot
+      meter what you cannot see. The moat and the revenue problem are the same property.
+      Likely chargeable surfaces are TEE inference passthrough, team features (shared
+      taxonomies, policy management), compliance artifacts (audit trail, attestation) and
+      support/indemnity — not detection itself.
+
 ## Decisions needed
 
 - [ ] **`EmailRecognizer` — bundle a Public Suffix List, or approximate?**
