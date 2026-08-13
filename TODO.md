@@ -131,19 +131,57 @@ The point of this port is that **as much as possible runs in the client's browse
 constrains what the surrounding product can do, so record it here rather than rediscover it.
 
 - [ ] **GLiNER via ONNX Runtime Web** is the other half of browser-side detection.
-      **Candidate found: [`@lmoe/gliner-onnx`](https://www.npmjs.com/package/@lmoe/gliner-onnx)**
-      — MIT, 181.6 kB unpacked, supports GLiNER 1 + 2 for NER and text classification.
-      Depends on `@huggingface/transformers` ^3 and `@huggingface/hub` ^1, so the 181 kB is
-      the wrapper only; the real cost is transformers.js + ONNX Runtime Web + model weights.
-      Using it would save building our own wrapper — evaluate rather than assume:
-      - [ ] Does it run in-browser (transformers.js v3 does WASM/WebGPU, but verify)?
-      - [ ] Does it load `knowledgator/gliner-pii-edge-v1.0` specifically?
-      - [ ] Real bundle + model download cost, measured, not from the package page.
-      - [ ] Recall against a PII benchmark — the point is detection quality, not just that
-            it runs.
-      **Maturity risk to weigh:** v0.1.0, a single published release, one maintainer, no
-      update in ~6 months. Fine to build on, but it is a dependency to be able to replace,
-      so keep it behind the `Detector` interface rather than calling it directly.
+
+      **`@lmoe/gliner-onnx` evaluated and rejected as a dependency — it cannot run in a
+      browser.** Not a configuration problem; an architecture mismatch. Both of its code
+      paths (`dist/runtime.js` and `dist/gliner1/runtime.js`) do:
+
+      ```js
+      import * as fs from 'node:fs';
+      import * as ort from 'onnxruntime-node';
+      ...
+      if (!fs.existsSync(modelPath) || !fs.statSync(modelPath).isDirectory()) throw ...
+      return ort.InferenceSession.create(filePath, { executionProviders: providers });
+      ```
+
+      It reads a model *directory* off disk and runs inference through the native N-API
+      binding. `node:fs` has no browser equivalent and `onnxruntime-node` is a compiled
+      addon. Only the tokenizer comes from `@huggingface/transformers`.
+
+      Notably this is the package's own choice, not a limitation of the ecosystem: its
+      dependency `@huggingface/transformers` 3.8.1 ships **both** `onnxruntime-web`
+      (1.22.0-dev) and `onnxruntime-node` (1.21.0) and selects per environment. The
+      browser path exists; gliner-onnx just does not take it.
+
+      **Still valuable as a reference implementation** (MIT). Its ~300 lines of
+      pre/post-processing are exactly what a browser runtime must reproduce: schema-prefix
+      NER input construction (`( [P] entities ( [E] label ... ) ) [SEP_TEXT] text`),
+      whitespace word offsets, `generateSpans` over `max_width`, span/label dot-product
+      scoring through `count_embed`, sigmoid, and same-label overlap dedup. Port it the way
+      Presidio was ported rather than depending on it.
+
+      **Model cost, measured** — `knowledgator/gliner-pii-edge-v1.0`, Apache-2.0, via the
+      HF API (no weights downloaded):
+
+      | file | size |
+      | --- | --- |
+      | `onnx/model.onnx` (fp32) | 172.7 MB |
+      | `onnx/model_fp16.onnx` | 86.6 MB |
+      | `onnx/model_quint8.onnx` | **43.7 MB** |
+      | `tokenizer.json` | 3.4 MB |
+
+      So ~47 MB quantized. Two orders of magnitude above the wink model (0.98 MB gzipped)
+      and ~1000x the phone metadata (39 KB). This has to be an explicit, lazily loaded,
+      cache-backed opt-in — never part of an initial page load, and worth a visible
+      progress affordance in any UI.
+
+      Remaining to verify once a runtime exists:
+      - [ ] Does `AutoModel` under transformers.js load this repo in-browser? Its `onnx/`
+            subfolder follows the transformers.js convention, which is promising.
+      - [ ] quint8 recall against a PII benchmark versus fp32 — 43.7 MB is only worth it
+            if quantization does not gut recall.
+      - [ ] WASM vs WebGPU throughput on realistic document sizes.
+
 - [ ] **TEE/LLM inference stays optional.** It is the only component with marginal cost and
       the only one that can be metered, which makes it the natural paid tier. It is also the
       only component where data leaves the machine, so it must be opt-in and visibly so.
