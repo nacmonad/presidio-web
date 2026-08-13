@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 19,
       "cases": [
         {
@@ -411,10 +412,12 @@
         "unique identifier",
         "uuid"
       ],
+      "invalidate_owner": "UuidRecognizer",
       "supported_entities": [
         "UUID"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

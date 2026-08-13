@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 5,
       "cases": [
         {
@@ -133,10 +134,12 @@
         "certificate",
         "medical"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "MEDICAL_LICENSE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "MedicalLicenseRecognizer"
     }
   ]
 }

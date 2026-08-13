@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 15,
       "cases": [
         {
@@ -327,10 +328,12 @@
         "versichertenkarte",
         "versichertennummer"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "DE_HEALTH_INSURANCE"
       ],
-      "supported_language": "de"
+      "supported_language": "de",
+      "validate_owner": "DeHealthInsuranceRecognizer"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "SpacyRecognizer",
       "case_count": 17,
       "cases": [
         {
@@ -435,6 +436,7 @@
       },
       "config_hash": "90aacf97e951",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "DATE_TIME",
         "LOCATION",
@@ -442,7 +444,8 @@
         "ORGANIZATION",
         "PERSON"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     }
   ]
 }

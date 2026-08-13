@@ -1,5 +1,5 @@
 {
-  "case_count": 85,
+  "case_count": 71,
   "cases": [
     {
       "config_hash": "adf3927824d3",
@@ -69,132 +69,6 @@
         }
       ],
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
-    },
-    {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "PHONE_NUMBER"
-        ],
-        "score_threshold": 0
-      },
-      "config_hash": "47188be3966c",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "PHONE_NUMBER"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": null,
-          "score": 1.0,
-          "start": 14
-        },
-        {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.4,
-          "start": 48
-        }
-      ],
-      "score_threshold": 0,
-      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
-    },
-    {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "PHONE_NUMBER"
-        ],
-        "score_threshold": 0.51
-      },
-      "config_hash": "47188be3966c",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "PHONE_NUMBER"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": null,
-          "score": 1.0,
-          "start": 14
-        }
-      ],
-      "score_threshold": 0.51,
-      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
-    },
-    {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "PHONE_NUMBER"
-        ]
-      },
-      "config_hash": "47649026bc12",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "PHONE_NUMBER"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": null,
-          "score": 1.0,
-          "start": 14
-        }
-      ],
-      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
-    },
-    {
-      "call_args": {
-        "score_threshold": 0
-      },
-      "config_hash": "47188be3966c",
-      "entities_requested": [],
-      "language": "en",
-      "results": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": null,
-          "score": 1.0,
-          "start": 14
-        },
-        {
-          "end": 81,
-          "entity_type": "URL",
-          "explanation": null,
-          "score": 0.5,
-          "start": 68
-        },
-        {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.4,
-          "start": 48
-        },
-        {
-          "end": 59,
-          "entity_type": "US_DRIVER_LICENSE",
-          "explanation": null,
-          "score": 0.01,
-          "start": 52
-        }
-      ],
-      "score_threshold": 0,
-      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090 Domain: microsoft.com"
     },
     {
       "config_hash": "adf3927824d3",
@@ -514,64 +388,6 @@
       "language": "en",
       "results": [],
       "text": "I was born at 1/5/1922"
-    },
-    {
-      "call_args": {
-        "entities": [
-          "PERSON"
-        ]
-      },
-      "config_hash": "34ac061c222e",
-      "entities_requested": [
-        "PERSON"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "text": "John"
-    },
-    {
-      "call_args": {
-        "entities": [
-          "PERSON"
-        ]
-      },
-      "config_hash": "148cf710760f",
-      "entities_requested": [
-        "PERSON"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "text": "John"
-    },
-    {
-      "call_args": {
-        "entities": [
-          "PERSON"
-        ]
-      },
-      "config_hash": "0dc76c88c8a9",
-      "entities_requested": [
-        "PERSON"
-      ],
-      "language": "en",
-      "results": [],
-      "text": "John"
     },
     {
       "call_args": {
@@ -1007,78 +823,6 @@
       "text": "My credit card number is 4916994465041084"
     },
     {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "PHONE_NUMBER",
-          "PERSON"
-        ],
-        "return_decision_process": true
-      },
-      "config_hash": "620dbd66ae7f",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "PERSON",
-        "PHONE_NUMBER"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 61,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0.7,
-            "supportive_context_word": "credit",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 42
-        },
-        {
-          "end": 23,
-          "entity_type": "PERSON",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 11
-        },
-        {
-          "end": 87,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.75,
-            "score_context_improvement": 0.35,
-            "supportive_context_word": "phone",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.75,
-          "start": 76
-        }
-      ],
-      "text": "My name is Bart Simpson, and Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
-    },
-    {
       "config_hash": "adf3927824d3",
       "entities_requested": [],
       "language": "en",
@@ -1404,27 +1148,6 @@
         "allow_list_match": "regex"
       },
       "config_hash": "620dbd66ae7f",
-      "entities_requested": [],
-      "language": "en",
-      "results": [
-        {
-          "end": 8,
-          "entity_type": "URL",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "text": "bing.com is his favorite website"
-    },
-    {
-      "call_args": {
-        "allow_list": [
-          "bing"
-        ],
-        "allow_list_match": "regex"
-      },
-      "config_hash": "51f53494054d",
       "entities_requested": [],
       "language": "en",
       "results": [
@@ -1783,47 +1506,6 @@
     },
     {
       "call_args": {
-        "ad_hoc_recognizers": [
-          {
-            "class": "PatternRecognizer",
-            "config": {
-              "deny_list": [],
-              "deny_list_score": 1.0,
-              "global_regex_flags": 26,
-              "is_loaded": true,
-              "patterns": [
-                {
-                  "name": "rocket",
-                  "regex": "rocket",
-                  "score": 0.5
-                }
-              ],
-              "version": "0.0.1"
-            }
-          }
-        ],
-        "entities": [
-          "ROCKET"
-        ]
-      },
-      "config_hash": "756220ead6df",
-      "entities_requested": [
-        "ROCKET"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 6,
-          "entity_type": "ROCKET",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "text": "rocket"
-    },
-    {
-      "call_args": {
         "entities": [
           "ROCKET"
         ]
@@ -1843,90 +1525,6 @@
         }
       ],
       "text": "rocket"
-    },
-    {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "ROCKET"
-        ]
-      },
-      "config_hash": "adf3927824d3",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "ROCKET"
-      ],
-      "language": "en",
-      "results": [],
-      "text": "rocket is my favorite transportation"
-    },
-    {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "ROCKET"
-        ]
-      },
-      "config_hash": "b3ffd0aa06fa",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "ROCKET"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 7,
-          "entity_type": "ROCKET",
-          "explanation": null,
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "text": "rocket is my favorite transportation"
-    },
-    {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "SPACESHIP"
-        ]
-      },
-      "config_hash": "adf3927824d3",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "SPACESHIP"
-      ],
-      "language": "en",
-      "results": [],
-      "text": "spaceship is my favorite transportation"
-    },
-    {
-      "call_args": {
-        "correlation_id": "00000000-0000-0000-0000-000000000000",
-        "entities": [
-          "CREDIT_CARD",
-          "SPACESHIP"
-        ]
-      },
-      "config_hash": "b3ffd0aa06fa",
-      "entities_requested": [
-        "CREDIT_CARD",
-        "SPACESHIP"
-      ],
-      "language": "en",
-      "results": [
-        {
-          "end": 10,
-          "entity_type": "SPACESHIP",
-          "explanation": null,
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "text": "spaceship is my favorite transportation"
     },
     {
       "call_args": {

@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 115,
       "cases": [
         {
@@ -2486,10 +2487,12 @@
         "ipv4",
         "ipv6"
       ],
+      "invalidate_owner": "IpRecognizer",
       "supported_entities": [
         "IP_ADDRESS"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

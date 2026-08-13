@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 20,
       "cases": [
         {
@@ -461,10 +462,12 @@
         "mac address",
         "physical address"
       ],
+      "invalidate_owner": "MacAddressRecognizer",
       "supported_entities": [
         "MAC_ADDRESS"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

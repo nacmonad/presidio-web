@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 8,
       "cases": [
         {
@@ -123,10 +124,12 @@
         "tax file number",
         "tfn"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "AU_TFN"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "AuTfnRecognizer"
     }
   ]
 }

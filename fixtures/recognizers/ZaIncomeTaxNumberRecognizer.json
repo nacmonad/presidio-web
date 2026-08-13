@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 8,
       "cases": [
         {
@@ -159,10 +160,12 @@
         "tax registration",
         "taxpayer"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "ZA_INCOME_TAX_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "ZaIncomeTaxNumberRecognizer"
     }
   ]
 }

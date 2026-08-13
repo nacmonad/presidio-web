@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 24,
       "cases": [
         {
@@ -385,10 +386,12 @@
         "quebec",
         "zip"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "CA_POSTAL_CODE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

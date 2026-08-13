@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 11,
       "cases": [
         {
@@ -301,10 +302,12 @@
         "uen",
         "unique entity number"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "SG_UEN"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "SgUenRecognizer"
     }
   ]
 }

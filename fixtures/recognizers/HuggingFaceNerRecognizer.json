@@ -1,45 +1,10 @@
 {
-  "case_count": 16,
+  "case_count": 15,
   "recognizer": "HuggingFaceNerRecognizer",
-  "variant_count": 6,
+  "variant_count": 5,
   "variants": [
     {
-      "case_count": 1,
-      "cases": [
-        {
-          "entities_requested": [],
-          "results": [],
-          "text": "some text"
-        }
-      ],
-      "config": {
-        "aggregation_strategy": "simple",
-        "device": -1,
-        "is_loaded": true,
-        "label_prefixes": [
-          "B-",
-          "I-",
-          "U-",
-          "L-"
-        ],
-        "model_name": "test-sample-model",
-        "ner_pipeline": null,
-        "threshold": 0.3,
-        "tokenizer_name": "test-sample-model",
-        "version": "0.0.1"
-      },
-      "config_hash": "2b7a7d3f3fe1",
-      "context_words": [],
-      "supported_entities": [
-        "DATE_TIME",
-        "LOCATION",
-        "MISC",
-        "ORGANIZATION",
-        "PERSON"
-      ],
-      "supported_language": "en"
-    },
-    {
+      "analyze_owner": "HuggingFaceNerRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -67,6 +32,7 @@
       },
       "config_hash": "50032e8d5ae4",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "DATE_TIME",
         "LOCATION",
@@ -74,9 +40,11 @@
         "ORGANIZATION",
         "PERSON"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "HuggingFaceNerRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -122,6 +90,7 @@
       },
       "config_hash": "5c2c5e4ca190",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "DATE_TIME",
         "LOCATION",
@@ -129,9 +98,11 @@
         "ORGANIZATION",
         "PERSON"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "HuggingFaceNerRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -177,12 +148,15 @@
       },
       "config_hash": "8bf7982185a6",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "PERSON"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "HuggingFaceNerRecognizer",
       "case_count": 6,
       "cases": [
         {
@@ -318,6 +292,7 @@
       },
       "config_hash": "da9e2507fd39",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "DATE_TIME",
         "LOCATION",
@@ -325,9 +300,11 @@
         "ORGANIZATION",
         "PERSON"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "HuggingFaceNerRecognizer",
       "case_count": 6,
       "cases": [
         {
@@ -515,6 +492,7 @@
       },
       "config_hash": "fe786d55736d",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "DATE_TIME",
         "LOCATION",
@@ -522,7 +500,8 @@
         "ORGANIZATION",
         "PERSON"
       ],
-      "supported_language": "ko"
+      "supported_language": "ko",
+      "validate_owner": null
     }
   ]
 }

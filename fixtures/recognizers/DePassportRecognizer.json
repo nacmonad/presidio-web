@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 15,
       "cases": [
         {
@@ -302,10 +303,12 @@
         "reisepass",
         "reisepassnummer"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "DE_PASSPORT"
       ],
-      "supported_language": "de"
+      "supported_language": "de",
+      "validate_owner": "DePassportRecognizer"
     }
   ]
 }

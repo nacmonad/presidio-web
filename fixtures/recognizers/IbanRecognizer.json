@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "IbanRecognizer",
       "case_count": 328,
       "cases": [
         {
@@ -5150,10 +5151,12 @@
         "iban",
         "transaction"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "IBAN_CODE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "IbanRecognizer"
     }
   ]
 }

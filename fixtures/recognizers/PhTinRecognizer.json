@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 12,
       "cases": [
         {
@@ -284,10 +285,12 @@
         "taxpayer identification number",
         "tin"
       ],
+      "invalidate_owner": "PhTinRecognizer",
       "supported_entities": [
         "PH_TIN"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 10,
       "cases": [
         {
@@ -300,10 +301,12 @@
         "registration",
         "vehicle"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "IN_VEHICLE_REGISTRATION"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "InVehicleRegistrationRecognizer"
     }
   ]
 }

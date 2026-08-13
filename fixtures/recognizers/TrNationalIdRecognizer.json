@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 24,
       "cases": [
         {
@@ -435,10 +436,12 @@
         "turkish id",
         "türk kimlik"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TR_NATIONAL_ID"
       ],
-      "supported_language": "tr"
+      "supported_language": "tr",
+      "validate_owner": "TrNationalIdRecognizer"
     }
   ]
 }

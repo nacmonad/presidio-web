@@ -1,5 +1,5 @@
 {
-  "case_count": 144,
+  "case_count": 133,
   "cases": [
     {
       "additional_context": [],
@@ -139,23 +139,6 @@
       "additional_context": [],
       "after": [
         {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.75,
-            "score_context_improvement": 0.35,
-            "supportive_context_word": "phone",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.75,
-          "start": 48
-        },
-        {
           "end": 33,
           "entity_type": "CREDIT_CARD",
           "explanation": {
@@ -171,9 +154,43 @@
           },
           "score": 1.0,
           "start": 14
+        },
+        {
+          "end": 59,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": {
+            "original_score": 0.4,
+            "pattern": null,
+            "pattern_name": null,
+            "recognizer": "PhoneRecognizer",
+            "score": 0.75,
+            "score_context_improvement": 0.35,
+            "supportive_context_word": "phone",
+            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
+            "validation_result": null
+          },
+          "score": 0.75,
+          "start": 48
         }
       ],
       "before": [
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
+        },
         {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
@@ -190,23 +207,6 @@
           },
           "score": 0.4,
           "start": 48
-        },
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
         }
       ],
       "enhancer": "LemmaContextAwareEnhancer",
@@ -264,234 +264,6 @@
         "425",
         "8829090"
       ]
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.4,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.4,
-          "start": 48
-        },
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        }
-      ],
-      "before": [
-        {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.4,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.4,
-          "start": 48
-        },
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090",
-      "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
-          "end": 59,
-          "entity_type": "US_DRIVER_LICENSE",
-          "explanation": {
-            "original_score": 0.01,
-            "pattern": "\\b([0-9]{6,14}|[0-9]{16})\\b",
-            "pattern_name": "Driver License - Digits (very weak)",
-            "recognizer": "UsLicenseRecognizer",
-            "score": 0.01,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `UsLicenseRecognizer` using pattern `Driver License - Digits (very weak)`",
-            "validation_result": null
-          },
-          "score": 0.01,
-          "start": 52
-        },
-        {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.4,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.4,
-          "start": 48
-        },
-        {
-          "end": 81,
-          "entity_type": "URL",
-          "explanation": {
-            "original_score": 0.5,
-            "pattern": "(?i)((www\\d{0,3}[.])?[a-z0-9.\\-]{1,253}[.](?:(?:com)|(?:edu)|(?:gov)|(?:int)|(?:mil)|(?:net)|(?:onl)|(?:org)|(?:pro)|(?:red)|(?:tel)|(?:uno)|(?:xxx)|(?:academy)|(?:accountant)|(?:accountants)|(?:actor)|(?:adult)|(?:africa)|(?:agency)|(?:airforce)|(?:apartments)|(?:app)|(?:archi)|(?:army)|(?:art)|(?:asia)|(?:associates)|(?:attorney)|(?:auction)|(?:audio)|(?:auto)|(?:autos)|(?:baby)|(?:band)|(?:bar)|(?:bargains)|(?:beer)|(?:berlin)|(?:best)|(?:bet)|(?:bid)|(?:bike)|(?:bio)|(?:black)|(?:blackfriday)|(?:blog)|(?:blue)|(?:boats)|(?:bond)|(?:boo)|(?:boston)|(?:bot)|(?:boutique)|(?:build)|(?:builders)|(?:business)|(?:buzz)|(?:cab)|(?:cafe)|(?:cam)|(?:camera)|(?:camp)|(?:capital)|(?:car)|(?:cards)|(?:care)|(?:careers)|(?:cars)|(?:casa)|(?:cash)|(?:casino)|(?:catering)|(?:center)|(?:ceo)|(?:cfd)|(?:charity)|(?:chat)|(?:cheap)|(?:christmas)|(?:church)|(?:city)|(?:claims)|(?:cleaning)|(?:click)|(?:clinic)|(?:clothing)|(?:cloud)|(?:club)|(?:codes)|(?:coffee)|(?:college)|(?:com)|(?:community)|(?:company)|(?:computer)|(?:condos)|(?:construction)|(?:consulting)|(?:contact)|(?:contractors)|(?:cooking)|(?:cool)|(?:coupons)|(?:courses)|(?:credit)|(?:creditcard)|(?:cricket)|(?:cruises)|(?:cyou)|(?:dad)|(?:dance)|(?:date)|(?:dating)|(?:day)|(?:degree)|(?:delivery)|(?:democrat)|(?:dental)|(?:dentist)|(?:desi)|(?:design)|(?:dev)|(?:diamonds)|(?:diet)|(?:digital)|(?:direct)|(?:directory)|(?:discount)|(?:doctor)|(?:dog)|(?:domains)|(?:download)|(?:earth)|(?:eco)|(?:education)|(?:email)|(?:energy)|(?:engineer)|(?:engineering)|(?:enterprises)|(?:equipment)|(?:esq)|(?:estate)|(?:events)|(?:exchange)|(?:expert)|(?:exposed)|(?:express)|(?:fail)|(?:faith)|(?:family)|(?:fans)|(?:farm)|(?:fashion)|(?:feedback)|(?:film)|(?:finance)|(?:financial)|(?:fish)|(?:fishing)|(?:fit)|(?:fitness)|(?:flights)|(?:florist)|(?:flowers)|(?:football)|(?:forsale)|(?:foundation)|(?:fun)|(?:fund)|(?:furniture)|(?:futbol)|(?:fyi)|(?:gallery)|(?:game)|(?:games)|(?:garden)|(?:gay)|(?:gdn)|(?:gifts)|(?:gives)|(?:giving)|(?:glass)|(?:global)|(?:gmbh)|(?:gold)|(?:golf)|(?:graphics)|(?:gratis)|(?:green)|(?:gripe)|(?:group)|(?:guide)|(?:guitars)|(?:guru)|(?:hair)|(?:hamburg)|(?:haus)|(?:health)|(?:healthcare)|(?:help)|(?:hiphop)|(?:hockey)|(?:holdings)|(?:holiday)|(?:homes)|(?:horse)|(?:hospital)|(?:host)|(?:hosting)|(?:house)|(?:how)|(?:icu)|(?:info)|(?:ink)|(?:institute)|(?:insure)|(?:international)|(?:investments)|(?:irish)|(?:jewelry)|(?:jetzt)|(?:juegos)|(?:kaufen)|(?:kids)|(?:kitchen)|(?:kiwi)|(?:krd)|(?:kyoto)|(?:land)|(?:lat)|(?:law)|(?:lawyer)|(?:lease)|(?:legal)|(?:lgbt)|(?:life)|(?:lighting)|(?:limited)|(?:limo)|(?:link)|(?:live)|(?:loan)|(?:loans)|(?:lol)|(?:london)|(?:love)|(?:ltd)|(?:ltda)|(?:luxury)|(?:maison)|(?:management)|(?:market)|(?:marketing)|(?:markets)|(?:mba)|(?:media)|(?:melbourne)|(?:meme)|(?:memorial)|(?:men)|(?:miami)|(?:mobi)|(?:moda)|(?:moe)|(?:mom)|(?:money)|(?:monster)|(?:mortgage)|(?:motorcycles)|(?:mov)|(?:movie)|(?:nagoya)|(?:name)|(?:navy)|(?:network)|(?:new)|(?:news)|(?:ngo)|(?:ninja)|(?:now)|(?:nyc)|(?:observer)|(?:okinawa)|(?:one)|(?:ong)|(?:onl)|(?:online)|(?:organic)|(?:osaka)|(?:page)|(?:paris)|(?:partners)|(?:parts)|(?:party)|(?:pet)|(?:phd)|(?:photo)|(?:photography)|(?:photos)|(?:pics)|(?:pictures)|(?:pink)|(?:pizza)|(?:place)|(?:plumbing)|(?:plus)|(?:poker)|(?:porn)|(?:press)|(?:pro)|(?:productions)|(?:prof)|(?:promo)|(?:properties)|(?:property)|(?:protection)|(?:pub)|(?:quest)|(?:racing)|(?:recipes)|(?:red)|(?:rehab)|(?:reise)|(?:reisen)|(?:rent)|(?:rentals)|(?:repair)|(?:report)|(?:republican)|(?:rest)|(?:restaurant)|(?:review)|(?:reviews)|(?:rip)|(?:rocks)|(?:rodeo)|(?:rsvp)|(?:run)|(?:saarland)|(?:sale)|(?:salon)|(?:sarl)|(?:sbs)|(?:school)|(?:schule)|(?:science)|(?:services)|(?:sex)|(?:sexy)|(?:sh)|(?:shoes)|(?:shop)|(?:shopping)|(?:show)|(?:singles)|(?:site)|(?:skin)|(?:soccer)|(?:social)|(?:software)|(?:solar)|(?:solutions)|(?:soy)|(?:space)|(?:spiegel)|(?:study)|(?:style)|(?:sucks)|(?:supply)|(?:support)|(?:surf)|(?:surgery)|(?:systems)|(?:tax)|(?:taxi)|(?:team)|(?:tech)|(?:technology)|(?:tel)|(?:theater)|(?:tips)|(?:tires)|(?:today)|(?:tools)|(?:top)|(?:tours)|(?:town)|(?:toys)|(?:trade)|(?:training)|(?:tube)|(?:uk)|(?:university)|(?:uno)|(?:vacations)|(?:ventures)|(?:vet)|(?:video)|(?:villas)|(?:vin)|(?:vip)|(?:vision)|(?:vlaanderen)|(?:vodka)|(?:vote)|(?:voting)|(?:voyage)|(?:wales)|(?:wang)|(?:watch)|(?:webcam)|(?:website)|(?:wedding)|(?:wiki)|(?:wine)|(?:work)|(?:works)|(?:world)|(?:wtf)|(?:xyz)|(?:yoga)|(?:yokohama)|(?:you)|(?:zone)|(?:ac)|(?:ad)|(?:ae)|(?:af)|(?:ag)|(?:ai)|(?:al)|(?:am)|(?:an)|(?:ao)|(?:aq)|(?:ar)|(?:as)|(?:at)|(?:au)|(?:aw)|(?:ax)|(?:az)|(?:ba)|(?:bb)|(?:bd)|(?:be)|(?:bf)|(?:bg)|(?:bh)|(?:bi)|(?:bj)|(?:bm)|(?:bn)|(?:bo)|(?:br)|(?:bs)|(?:bt)|(?:bv)|(?:bw)|(?:by)|(?:bz)|(?:ca)|(?:cc)|(?:cd)|(?:cf)|(?:cg)|(?:ch)|(?:ci)|(?:ck)|(?:cl)|(?:cm)|(?:cn)|(?:co)|(?:cr)|(?:cu)|(?:cv)|(?:cw)|(?:cx)|(?:cy)|(?:cz)|(?:de)|(?:dj)|(?:dk)|(?:dm)|(?:do)|(?:dz)|(?:ec)|(?:ee)|(?:eg)|(?:er)|(?:es)|(?:et)|(?:eu)|(?:fi)|(?:fj)|(?:fk)|(?:fm)|(?:fo)|(?:fr)|(?:ga)|(?:gb)|(?:gd)|(?:ge)|(?:gf)|(?:gg)|(?:gh)|(?:gi)|(?:gl)|(?:gm)|(?:gn)|(?:gp)|(?:gq)|(?:gr)|(?:gs)|(?:gt)|(?:gu)|(?:gw)|(?:gy)|(?:hk)|(?:hm)|(?:hn)|(?:hr)|(?:ht)|(?:hu)|(?:id)|(?:ie)|(?:il)|(?:im)|(?:in)|(?:io)|(?:iq)|(?:ir)|(?:is)|(?:it)|(?:je)|(?:jm)|(?:jo)|(?:jp)|(?:ke)|(?:kg)|(?:kh)|(?:ki)|(?:km)|(?:kn)|(?:kp)|(?:kr)|(?:kw)|(?:ky)|(?:kz)|(?:la)|(?:lb)|(?:lc)|(?:li)|(?:lk)|(?:lr)|(?:ls)|(?:lt)|(?:lu)|(?:lv)|(?:ly)|(?:ma)|(?:mc)|(?:md)|(?:me)|(?:mg)|(?:mh)|(?:mk)|(?:ml)|(?:mm)|(?:mn)|(?:mo)|(?:mp)|(?:mq)|(?:mr)|(?:ms)|(?:mt)|(?:mu)|(?:mv)|(?:mw)|(?:mx)|(?:my)|(?:mz)|(?:na)|(?:nc)|(?:ne)|(?:nf)|(?:ng)|(?:ni)|(?:nl)|(?:no)|(?:np)|(?:nr)|(?:nu)|(?:nz)|(?:om)|(?:pa)|(?:pe)|(?:pf)|(?:pg)|(?:ph)|(?:pk)|(?:pl)|(?:pm)|(?:pn)|(?:pr)|(?:ps)|(?:pt)|(?:pw)|(?:py)|(?:qa)|(?:re)|(?:ro)|(?:rs)|(?:ru)|(?:rw)|(?:sa)|(?:sb)|(?:sc)|(?:sd)|(?:se)|(?:sg)|(?:sh)|(?:si)|(?:sj)|(?:sk)|(?:sl)|(?:sm)|(?:sn)|(?:so)|(?:sr)|(?:st)|(?:su)|(?:sv)|(?:sx)|(?:sy)|(?:sz)|(?:tc)|(?:td)|(?:tf)|(?:tg)|(?:th)|(?:tj)|(?:tk)|(?:tl)|(?:tm)|(?:tn)|(?:to)|(?:tp)|(?:tr)|(?:tt)|(?:tv)|(?:tw)|(?:tz)|(?:ua)|(?:ug)|(?:uk)|(?:us)|(?:uy)|(?:uz)|(?:va)|(?:vc)|(?:ve)|(?:vg)|(?:vi)|(?:vn)|(?:vu)|(?:wf)|(?:ws)|(?:ye)|(?:yt)|(?:za)|(?:zm)|(?:zw))(?:/[^\\s()<>\\\"']*)?)",
-            "pattern_name": "Non schema URL",
-            "recognizer": "UrlRecognizer",
-            "score": 0.5,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `UrlRecognizer` using pattern `Non schema URL`",
-            "validation_result": null
-          },
-          "score": 0.5,
-          "start": 68
-        }
-      ],
-      "before": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
-          "end": 59,
-          "entity_type": "US_DRIVER_LICENSE",
-          "explanation": {
-            "original_score": 0.01,
-            "pattern": "\\b([0-9]{6,14}|[0-9]{16})\\b",
-            "pattern_name": "Driver License - Digits (very weak)",
-            "recognizer": "UsLicenseRecognizer",
-            "score": 0.01,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `UsLicenseRecognizer` using pattern `Driver License - Digits (very weak)`",
-            "validation_result": null
-          },
-          "score": 0.01,
-          "start": 52
-        },
-        {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.4,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.4,
-          "start": 48
-        },
-        {
-          "end": 81,
-          "entity_type": "URL",
-          "explanation": {
-            "original_score": 0.5,
-            "pattern": "(?i)((www\\d{0,3}[.])?[a-z0-9.\\-]{1,253}[.](?:(?:com)|(?:edu)|(?:gov)|(?:int)|(?:mil)|(?:net)|(?:onl)|(?:org)|(?:pro)|(?:red)|(?:tel)|(?:uno)|(?:xxx)|(?:academy)|(?:accountant)|(?:accountants)|(?:actor)|(?:adult)|(?:africa)|(?:agency)|(?:airforce)|(?:apartments)|(?:app)|(?:archi)|(?:army)|(?:art)|(?:asia)|(?:associates)|(?:attorney)|(?:auction)|(?:audio)|(?:auto)|(?:autos)|(?:baby)|(?:band)|(?:bar)|(?:bargains)|(?:beer)|(?:berlin)|(?:best)|(?:bet)|(?:bid)|(?:bike)|(?:bio)|(?:black)|(?:blackfriday)|(?:blog)|(?:blue)|(?:boats)|(?:bond)|(?:boo)|(?:boston)|(?:bot)|(?:boutique)|(?:build)|(?:builders)|(?:business)|(?:buzz)|(?:cab)|(?:cafe)|(?:cam)|(?:camera)|(?:camp)|(?:capital)|(?:car)|(?:cards)|(?:care)|(?:careers)|(?:cars)|(?:casa)|(?:cash)|(?:casino)|(?:catering)|(?:center)|(?:ceo)|(?:cfd)|(?:charity)|(?:chat)|(?:cheap)|(?:christmas)|(?:church)|(?:city)|(?:claims)|(?:cleaning)|(?:click)|(?:clinic)|(?:clothing)|(?:cloud)|(?:club)|(?:codes)|(?:coffee)|(?:college)|(?:com)|(?:community)|(?:company)|(?:computer)|(?:condos)|(?:construction)|(?:consulting)|(?:contact)|(?:contractors)|(?:cooking)|(?:cool)|(?:coupons)|(?:courses)|(?:credit)|(?:creditcard)|(?:cricket)|(?:cruises)|(?:cyou)|(?:dad)|(?:dance)|(?:date)|(?:dating)|(?:day)|(?:degree)|(?:delivery)|(?:democrat)|(?:dental)|(?:dentist)|(?:desi)|(?:design)|(?:dev)|(?:diamonds)|(?:diet)|(?:digital)|(?:direct)|(?:directory)|(?:discount)|(?:doctor)|(?:dog)|(?:domains)|(?:download)|(?:earth)|(?:eco)|(?:education)|(?:email)|(?:energy)|(?:engineer)|(?:engineering)|(?:enterprises)|(?:equipment)|(?:esq)|(?:estate)|(?:events)|(?:exchange)|(?:expert)|(?:exposed)|(?:express)|(?:fail)|(?:faith)|(?:family)|(?:fans)|(?:farm)|(?:fashion)|(?:feedback)|(?:film)|(?:finance)|(?:financial)|(?:fish)|(?:fishing)|(?:fit)|(?:fitness)|(?:flights)|(?:florist)|(?:flowers)|(?:football)|(?:forsale)|(?:foundation)|(?:fun)|(?:fund)|(?:furniture)|(?:futbol)|(?:fyi)|(?:gallery)|(?:game)|(?:games)|(?:garden)|(?:gay)|(?:gdn)|(?:gifts)|(?:gives)|(?:giving)|(?:glass)|(?:global)|(?:gmbh)|(?:gold)|(?:golf)|(?:graphics)|(?:gratis)|(?:green)|(?:gripe)|(?:group)|(?:guide)|(?:guitars)|(?:guru)|(?:hair)|(?:hamburg)|(?:haus)|(?:health)|(?:healthcare)|(?:help)|(?:hiphop)|(?:hockey)|(?:holdings)|(?:holiday)|(?:homes)|(?:horse)|(?:hospital)|(?:host)|(?:hosting)|(?:house)|(?:how)|(?:icu)|(?:info)|(?:ink)|(?:institute)|(?:insure)|(?:international)|(?:investments)|(?:irish)|(?:jewelry)|(?:jetzt)|(?:juegos)|(?:kaufen)|(?:kids)|(?:kitchen)|(?:kiwi)|(?:krd)|(?:kyoto)|(?:land)|(?:lat)|(?:law)|(?:lawyer)|(?:lease)|(?:legal)|(?:lgbt)|(?:life)|(?:lighting)|(?:limited)|(?:limo)|(?:link)|(?:live)|(?:loan)|(?:loans)|(?:lol)|(?:london)|(?:love)|(?:ltd)|(?:ltda)|(?:luxury)|(?:maison)|(?:management)|(?:market)|(?:marketing)|(?:markets)|(?:mba)|(?:media)|(?:melbourne)|(?:meme)|(?:memorial)|(?:men)|(?:miami)|(?:mobi)|(?:moda)|(?:moe)|(?:mom)|(?:money)|(?:monster)|(?:mortgage)|(?:motorcycles)|(?:mov)|(?:movie)|(?:nagoya)|(?:name)|(?:navy)|(?:network)|(?:new)|(?:news)|(?:ngo)|(?:ninja)|(?:now)|(?:nyc)|(?:observer)|(?:okinawa)|(?:one)|(?:ong)|(?:onl)|(?:online)|(?:organic)|(?:osaka)|(?:page)|(?:paris)|(?:partners)|(?:parts)|(?:party)|(?:pet)|(?:phd)|(?:photo)|(?:photography)|(?:photos)|(?:pics)|(?:pictures)|(?:pink)|(?:pizza)|(?:place)|(?:plumbing)|(?:plus)|(?:poker)|(?:porn)|(?:press)|(?:pro)|(?:productions)|(?:prof)|(?:promo)|(?:properties)|(?:property)|(?:protection)|(?:pub)|(?:quest)|(?:racing)|(?:recipes)|(?:red)|(?:rehab)|(?:reise)|(?:reisen)|(?:rent)|(?:rentals)|(?:repair)|(?:report)|(?:republican)|(?:rest)|(?:restaurant)|(?:review)|(?:reviews)|(?:rip)|(?:rocks)|(?:rodeo)|(?:rsvp)|(?:run)|(?:saarland)|(?:sale)|(?:salon)|(?:sarl)|(?:sbs)|(?:school)|(?:schule)|(?:science)|(?:services)|(?:sex)|(?:sexy)|(?:sh)|(?:shoes)|(?:shop)|(?:shopping)|(?:show)|(?:singles)|(?:site)|(?:skin)|(?:soccer)|(?:social)|(?:software)|(?:solar)|(?:solutions)|(?:soy)|(?:space)|(?:spiegel)|(?:study)|(?:style)|(?:sucks)|(?:supply)|(?:support)|(?:surf)|(?:surgery)|(?:systems)|(?:tax)|(?:taxi)|(?:team)|(?:tech)|(?:technology)|(?:tel)|(?:theater)|(?:tips)|(?:tires)|(?:today)|(?:tools)|(?:top)|(?:tours)|(?:town)|(?:toys)|(?:trade)|(?:training)|(?:tube)|(?:uk)|(?:university)|(?:uno)|(?:vacations)|(?:ventures)|(?:vet)|(?:video)|(?:villas)|(?:vin)|(?:vip)|(?:vision)|(?:vlaanderen)|(?:vodka)|(?:vote)|(?:voting)|(?:voyage)|(?:wales)|(?:wang)|(?:watch)|(?:webcam)|(?:website)|(?:wedding)|(?:wiki)|(?:wine)|(?:work)|(?:works)|(?:world)|(?:wtf)|(?:xyz)|(?:yoga)|(?:yokohama)|(?:you)|(?:zone)|(?:ac)|(?:ad)|(?:ae)|(?:af)|(?:ag)|(?:ai)|(?:al)|(?:am)|(?:an)|(?:ao)|(?:aq)|(?:ar)|(?:as)|(?:at)|(?:au)|(?:aw)|(?:ax)|(?:az)|(?:ba)|(?:bb)|(?:bd)|(?:be)|(?:bf)|(?:bg)|(?:bh)|(?:bi)|(?:bj)|(?:bm)|(?:bn)|(?:bo)|(?:br)|(?:bs)|(?:bt)|(?:bv)|(?:bw)|(?:by)|(?:bz)|(?:ca)|(?:cc)|(?:cd)|(?:cf)|(?:cg)|(?:ch)|(?:ci)|(?:ck)|(?:cl)|(?:cm)|(?:cn)|(?:co)|(?:cr)|(?:cu)|(?:cv)|(?:cw)|(?:cx)|(?:cy)|(?:cz)|(?:de)|(?:dj)|(?:dk)|(?:dm)|(?:do)|(?:dz)|(?:ec)|(?:ee)|(?:eg)|(?:er)|(?:es)|(?:et)|(?:eu)|(?:fi)|(?:fj)|(?:fk)|(?:fm)|(?:fo)|(?:fr)|(?:ga)|(?:gb)|(?:gd)|(?:ge)|(?:gf)|(?:gg)|(?:gh)|(?:gi)|(?:gl)|(?:gm)|(?:gn)|(?:gp)|(?:gq)|(?:gr)|(?:gs)|(?:gt)|(?:gu)|(?:gw)|(?:gy)|(?:hk)|(?:hm)|(?:hn)|(?:hr)|(?:ht)|(?:hu)|(?:id)|(?:ie)|(?:il)|(?:im)|(?:in)|(?:io)|(?:iq)|(?:ir)|(?:is)|(?:it)|(?:je)|(?:jm)|(?:jo)|(?:jp)|(?:ke)|(?:kg)|(?:kh)|(?:ki)|(?:km)|(?:kn)|(?:kp)|(?:kr)|(?:kw)|(?:ky)|(?:kz)|(?:la)|(?:lb)|(?:lc)|(?:li)|(?:lk)|(?:lr)|(?:ls)|(?:lt)|(?:lu)|(?:lv)|(?:ly)|(?:ma)|(?:mc)|(?:md)|(?:me)|(?:mg)|(?:mh)|(?:mk)|(?:ml)|(?:mm)|(?:mn)|(?:mo)|(?:mp)|(?:mq)|(?:mr)|(?:ms)|(?:mt)|(?:mu)|(?:mv)|(?:mw)|(?:mx)|(?:my)|(?:mz)|(?:na)|(?:nc)|(?:ne)|(?:nf)|(?:ng)|(?:ni)|(?:nl)|(?:no)|(?:np)|(?:nr)|(?:nu)|(?:nz)|(?:om)|(?:pa)|(?:pe)|(?:pf)|(?:pg)|(?:ph)|(?:pk)|(?:pl)|(?:pm)|(?:pn)|(?:pr)|(?:ps)|(?:pt)|(?:pw)|(?:py)|(?:qa)|(?:re)|(?:ro)|(?:rs)|(?:ru)|(?:rw)|(?:sa)|(?:sb)|(?:sc)|(?:sd)|(?:se)|(?:sg)|(?:sh)|(?:si)|(?:sj)|(?:sk)|(?:sl)|(?:sm)|(?:sn)|(?:so)|(?:sr)|(?:st)|(?:su)|(?:sv)|(?:sx)|(?:sy)|(?:sz)|(?:tc)|(?:td)|(?:tf)|(?:tg)|(?:th)|(?:tj)|(?:tk)|(?:tl)|(?:tm)|(?:tn)|(?:to)|(?:tp)|(?:tr)|(?:tt)|(?:tv)|(?:tw)|(?:tz)|(?:ua)|(?:ug)|(?:uk)|(?:us)|(?:uy)|(?:uz)|(?:va)|(?:vc)|(?:ve)|(?:vg)|(?:vi)|(?:vn)|(?:vu)|(?:wf)|(?:ws)|(?:ye)|(?:yt)|(?:za)|(?:zm)|(?:zw))(?:/[^\\s()<>\\\"']*)?)",
-            "pattern_name": "Non schema URL",
-            "recognizer": "UrlRecognizer",
-            "score": 0.5,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `UrlRecognizer` using pattern `Non schema URL`",
-            "validation_result": null
-          },
-          "score": 0.5,
-          "start": 68
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090 Domain: microsoft.com",
-      "tokens": []
     },
     {
       "additional_context": [],
@@ -1152,98 +924,6 @@
       "keywords": [],
       "lemmas": [],
       "text": "I was born at 1/5/1922",
-      "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        },
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "before": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        },
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "John",
-      "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "before": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "John",
-      "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "before": [
-        {
-          "end": 4,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "John",
       "tokens": []
     },
     {
@@ -1998,183 +1678,6 @@
       "lemmas": [],
       "text": "My credit card number is 4916994465041084",
       "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 23,
-          "entity_type": "PERSON",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 11
-        },
-        {
-          "end": 87,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.75,
-            "score_context_improvement": 0.35,
-            "supportive_context_word": "phone",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.75,
-          "start": 76
-        },
-        {
-          "end": 61,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0.7,
-            "supportive_context_word": "credit",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 42
-        }
-      ],
-      "before": [
-        {
-          "end": 23,
-          "entity_type": "PERSON",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 11
-        },
-        {
-          "end": 87,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": {
-            "original_score": 0.4,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "PhoneRecognizer",
-            "score": 0.4,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Recognized as US region phone number, using PhoneRecognizer",
-            "validation_result": null
-          },
-          "score": 0.4,
-          "start": 76
-        },
-        {
-          "end": 61,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 42
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [
-        " ",
-        "2609",
-        "4095",
-        "425",
-        "4932",
-        "8829090",
-        "9393",
-        "bart",
-        "card",
-        "credit",
-        "phone",
-        "simpson"
-      ],
-      "lemmas": [
-        "my",
-        "name",
-        "be",
-        "Bart",
-        "Simpson",
-        ",",
-        "and",
-        "Credit",
-        "card",
-        ":",
-        "4095",
-        "-",
-        "2609",
-        "-",
-        "9393",
-        "-",
-        "4932",
-        ",",
-        " ",
-        "my",
-        "phone",
-        "be",
-        "425",
-        "8829090"
-      ],
-      "text": "My name is Bart Simpson, and Credit card: 4095-2609-9393-4932,  my phone is 425 8829090",
-      "tokens": [
-        "My",
-        "name",
-        "is",
-        "Bart",
-        "Simpson",
-        ",",
-        "and",
-        "Credit",
-        "card",
-        ":",
-        "4095",
-        "-",
-        "2609",
-        "-",
-        "9393",
-        "-",
-        "4932",
-        ",",
-        " ",
-        "my",
-        "phone",
-        "is",
-        "425",
-        "8829090"
-      ]
     },
     {
       "additional_context": [],
@@ -7276,52 +6779,6 @@
             "original_score": 0.5,
             "pattern": "rocket",
             "pattern_name": "rocket",
-            "recognizer": "PatternRecognizer",
-            "score": 0.5,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `PatternRecognizer` using pattern `rocket`",
-            "validation_result": null
-          },
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "before": [
-        {
-          "end": 6,
-          "entity_type": "ROCKET",
-          "explanation": {
-            "original_score": 0.5,
-            "pattern": "rocket",
-            "pattern_name": "rocket",
-            "recognizer": "PatternRecognizer",
-            "score": 0.5,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `PatternRecognizer` using pattern `rocket`",
-            "validation_result": null
-          },
-          "score": 0.5,
-          "start": 0
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "rocket",
-      "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 6,
-          "entity_type": "ROCKET",
-          "explanation": {
-            "original_score": 0.5,
-            "pattern": "rocket",
-            "pattern_name": "rocket",
             "recognizer": "RocketRecognizer",
             "score": 0.5,
             "score_context_improvement": 0,
@@ -7363,62 +6820,6 @@
       "tokens": [
         "rocket"
       ]
-    },
-    {
-      "additional_context": [],
-      "after": [],
-      "before": [],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "rocket is my favorite transportation",
-      "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 7,
-          "entity_type": "ROCKET",
-          "explanation": {
-            "original_score": 0.8,
-            "pattern": "\\W*(rocket)\\W*",
-            "pattern_name": "rocket pattern",
-            "recognizer": "Rocket recognizer",
-            "score": 0.8,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `Rocket recognizer` using pattern `rocket pattern`",
-            "validation_result": null
-          },
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "before": [
-        {
-          "end": 7,
-          "entity_type": "ROCKET",
-          "explanation": {
-            "original_score": 0.8,
-            "pattern": "\\W*(rocket)\\W*",
-            "pattern_name": "rocket pattern",
-            "recognizer": "Rocket recognizer",
-            "score": 0.8,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `Rocket recognizer` using pattern `rocket pattern`",
-            "validation_result": null
-          },
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "rocket is my favorite transportation",
-      "tokens": []
     },
     {
       "additional_context": [],
@@ -7527,62 +6928,6 @@
         ":",
         "101205681"
       ]
-    },
-    {
-      "additional_context": [],
-      "after": [],
-      "before": [],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "spaceship is my favorite transportation",
-      "tokens": []
-    },
-    {
-      "additional_context": [],
-      "after": [
-        {
-          "end": 10,
-          "entity_type": "SPACESHIP",
-          "explanation": {
-            "original_score": 0.8,
-            "pattern": "\\W*(spaceship)\\W*",
-            "pattern_name": "spaceship pattern",
-            "recognizer": "Spaceship recognizer",
-            "score": 0.8,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `Spaceship recognizer` using pattern `spaceship pattern`",
-            "validation_result": null
-          },
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "before": [
-        {
-          "end": 10,
-          "entity_type": "SPACESHIP",
-          "explanation": {
-            "original_score": 0.8,
-            "pattern": "\\W*(spaceship)\\W*",
-            "pattern_name": "spaceship pattern",
-            "recognizer": "Spaceship recognizer",
-            "score": 0.8,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `Spaceship recognizer` using pattern `spaceship pattern`",
-            "validation_result": null
-          },
-          "score": 0.8,
-          "start": 0
-        }
-      ],
-      "enhancer": "LemmaContextAwareEnhancer",
-      "keywords": [],
-      "lemmas": [],
-      "text": "spaceship is my favorite transportation",
-      "tokens": []
     },
     {
       "additional_context": [],

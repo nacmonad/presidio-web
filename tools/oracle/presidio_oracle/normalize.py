@@ -115,18 +115,23 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
 
     for rec in records:
         k = _key(rec)
-        if k in conflicted:
+        # Cases produced while the originating test had internals monkeypatched record
+        # behaviour that cannot occur in normal operation. Quarantine on the direct
+        # signal rather than waiting for a key conflict, which only catches some of them.
+        if rec.get("test_uses_mock") or k in conflicted:
             quarantine.append(
                 {
                     "recognizer": _label(rec),
                     "stage": rec["kind"],
                     "text": rec["text"],
                     "nodeid": rec.get("nodeid"),
+                    "reason": "mocked test" if rec.get("test_uses_mock") else "conflicting results",
                     "entities_requested": rec.get("entities_requested") or [],
                     "results": _outcome(rec),
                 }
             )
-            nondeterministic.append(f"{_label(rec)}: {rec['text'][:60]!r}")
+            if not rec.get("test_uses_mock"):
+                nondeterministic.append(f"{_label(rec)}: {rec['text'][:60]!r}")
             continue
         if k in seen:
             continue
@@ -168,6 +173,9 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
                 vkey,
                 {
                     "config": rec.get("config") or {},
+                    "analyze_owner": rec.get("analyze_owner"),
+                    "validate_owner": rec.get("validate_owner"),
+                    "invalidate_owner": rec.get("invalidate_owner"),
                     "supported_entities": rec.get("supported_entities") or [],
                     "supported_language": rec.get("supported_language"),
                     "context_words": rec.get("context_words") or [],
@@ -262,9 +270,10 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
     (out_dir / "quarantine.json").write_text(
         json.dumps(
             {
-                "reason": "results not reproducible from (recognizer, config, entities, text) "
-                "alone -- typically upstream tests that monkeypatch internals. Excluded "
-                "from the corpus; triage before use.",
+                "reason": "excluded from the corpus. Either the originating test "
+                "monkeypatched internals (so the recorded behaviour cannot occur in "
+                "normal operation), or the results were not reproducible from "
+                "(recognizer, config, call args, entities, text) alone.",
                 "case_count": len(quarantine),
                 "cases": quarantine,
             },

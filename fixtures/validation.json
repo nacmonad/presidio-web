@@ -1,5 +1,5 @@
 {
-  "case_count": 2175,
+  "case_count": 2163,
   "cases": [
     {
       "config_hash": "64a58f279b46",
@@ -10048,13 +10048,6 @@
     },
     {
       "config_hash": "35b9f352fd5a",
-      "method": "invalidate_result",
-      "recognizer": "NhsRecognizer",
-      "result": null,
-      "text": "425 8829090"
-    },
-    {
-      "config_hash": "35b9f352fd5a",
       "method": "validate_result",
       "recognizer": "NhsRecognizer",
       "result": true,
@@ -10082,13 +10075,6 @@
       "text": "401-023-2138"
     },
     {
-      "config_hash": "35b9f352fd5a",
-      "method": "validate_result",
-      "recognizer": "NhsRecognizer",
-      "result": false,
-      "text": "425 8829090"
-    },
-    {
       "config_hash": "db1a916f2b75",
       "method": "invalidate_result",
       "recognizer": "PatternRecognizer",
@@ -10264,13 +10250,6 @@
       "text": "mrs."
     },
     {
-      "config_hash": "31b9bb660579",
-      "method": "invalidate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "rocket"
-    },
-    {
       "config_hash": "02c3f10e65eb",
       "method": "invalidate_result",
       "recognizer": "PatternRecognizer",
@@ -10278,28 +10257,7 @@
       "text": "rocket"
     },
     {
-      "config_hash": "112548b69ee7",
-      "method": "invalidate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "rocket "
-    },
-    {
-      "config_hash": "f053750028db",
-      "method": "invalidate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "spaceship "
-    },
-    {
       "config_hash": "bdfa37a05580",
-      "method": "invalidate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "test"
-    },
-    {
-      "config_hash": "b9fd93a94a7b",
       "method": "invalidate_result",
       "recognizer": "PatternRecognizer",
       "result": null,
@@ -10481,13 +10439,6 @@
       "text": "mrs."
     },
     {
-      "config_hash": "31b9bb660579",
-      "method": "validate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "rocket"
-    },
-    {
       "config_hash": "02c3f10e65eb",
       "method": "validate_result",
       "recognizer": "PatternRecognizer",
@@ -10495,28 +10446,7 @@
       "text": "rocket"
     },
     {
-      "config_hash": "112548b69ee7",
-      "method": "validate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "rocket "
-    },
-    {
-      "config_hash": "f053750028db",
-      "method": "validate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "spaceship "
-    },
-    {
       "config_hash": "bdfa37a05580",
-      "method": "validate_result",
-      "recognizer": "PatternRecognizer",
-      "result": null,
-      "text": "test"
-    },
-    {
-      "config_hash": "b9fd93a94a7b",
       "method": "validate_result",
       "recognizer": "PatternRecognizer",
       "result": null,
@@ -13425,13 +13355,6 @@
       "method": "invalidate_result",
       "recognizer": "UsLicenseRecognizer",
       "result": null,
-      "text": "8829090"
-    },
-    {
-      "config_hash": "6f3c45ed6bae",
-      "method": "invalidate_result",
-      "recognizer": "UsLicenseRecognizer",
-      "result": null,
       "text": "AC432223"
     },
     {
@@ -13489,13 +13412,6 @@
       "recognizer": "UsLicenseRecognizer",
       "result": null,
       "text": "7774567901234"
-    },
-    {
-      "config_hash": "6f3c45ed6bae",
-      "method": "validate_result",
-      "recognizer": "UsLicenseRecognizer",
-      "result": null,
-      "text": "8829090"
     },
     {
       "config_hash": "6f3c45ed6bae",
@@ -15745,20 +15661,6 @@
       ],
       "version": "0.0.1"
     },
-    "31b9bb660579": {
-      "deny_list": [],
-      "deny_list_score": 1.0,
-      "global_regex_flags": 26,
-      "is_loaded": true,
-      "patterns": [
-        {
-          "name": "rocket",
-          "regex": "rocket",
-          "score": 0.5
-        }
-      ],
-      "version": "0.0.1"
-    },
     "35b9f352fd5a": {
       "deny_list": [],
       "deny_list_score": 1.0,
@@ -16488,25 +16390,6 @@
       "strict_checksum": false,
       "version": "0.0.1"
     },
-    "b9fd93a94a7b": {
-      "deny_list": [],
-      "deny_list_score": 1.0,
-      "global_regex_flags": 26,
-      "is_loaded": true,
-      "patterns": [
-        {
-          "name": "slow",
-          "regex": "\\d+",
-          "score": 0.5
-        },
-        {
-          "name": "fast",
-          "regex": "[a-z]+",
-          "score": 0.6
-        }
-      ],
-      "version": "0.0.1"
-    },
     "ba61af841024": {
       "deny_list": [],
       "deny_list_score": 1.0,
@@ -16966,20 +16849,6 @@
           "name": "UK Passport (weak)",
           "regex": "\\b[A-Z]{2}\\d{7}\\b",
           "score": 0.1
-        }
-      ],
-      "version": "0.0.1"
-    },
-    "f053750028db": {
-      "deny_list": [],
-      "deny_list_score": 1.0,
-      "global_regex_flags": 26,
-      "is_loaded": true,
-      "patterns": [
-        {
-          "name": "spaceship pattern",
-          "regex": "\\W*(spaceship)\\W*",
-          "score": 0.8
         }
       ],
       "version": "0.0.1"

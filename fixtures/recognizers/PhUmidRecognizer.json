@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 32,
       "cases": [
         {
@@ -658,10 +659,12 @@
         "unified multi-purpose id",
         "unified multipurpose id"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "PH_UMID"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

@@ -4,6 +4,7 @@
   "variant_count": 2,
   "variants": [
     {
+      "analyze_owner": "LMRecognizer",
       "case_count": 2,
       "cases": [
         {
@@ -46,14 +47,17 @@
       },
       "config_hash": "241def4484b5",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "EMAIL_ADDRESS",
         "GENERIC_PII_ENTITY",
         "PERSON"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "LMRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -76,12 +80,14 @@
       },
       "config_hash": "42d0cd91180a",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "EMAIL_ADDRESS",
         "GENERIC_PII_ENTITY",
         "PERSON"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     }
   ]
 }

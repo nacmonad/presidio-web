@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 9,
       "cases": [
         {
@@ -160,10 +161,12 @@
       "context_words": [
         "PESEL"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "PL_PESEL"
       ],
-      "supported_language": "pl"
+      "supported_language": "pl",
+      "validate_owner": "PlPeselRecognizer"
     }
   ]
 }

@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -50,3 +50,8 @@ gen-iban:
 ## Regenerate India RTO district tables.
 gen-in-vehicle:
 	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.gen_in_vehicle
+
+## Stage 3 conformance: PatternRecognizer.analyze vs Presidio.
+recognizer-diff:
+	@pnpm --filter presidio-wasm build >/dev/null
+	@node packages/presidio-wasm/dist/conformance/recognizer-diff.js

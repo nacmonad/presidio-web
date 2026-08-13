@@ -4,6 +4,7 @@
   "variant_count": 2,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -82,12 +83,15 @@
       },
       "config_hash": "0ab1994934cf",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TEST"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "MockRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 2,
       "cases": [
         {
@@ -159,10 +163,12 @@
       },
       "config_hash": "b299720f69ca",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "ENTITY_1"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "MockRecognizer"
     }
   ]
 }

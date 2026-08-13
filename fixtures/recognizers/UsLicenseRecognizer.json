@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 10,
       "cases": [
         {
@@ -289,10 +290,12 @@
         "license",
         "permit"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "US_DRIVER_LICENSE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

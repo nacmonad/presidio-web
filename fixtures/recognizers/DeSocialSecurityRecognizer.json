@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 12,
       "cases": [
         {
@@ -216,10 +217,12 @@
         "svnr",
         "versicherungsnummer"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "DE_SOCIAL_SECURITY"
       ],
-      "supported_language": "de"
+      "supported_language": "de",
+      "validate_owner": "DeSocialSecurityRecognizer"
     }
   ]
 }

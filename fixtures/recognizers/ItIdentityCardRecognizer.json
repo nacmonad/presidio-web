@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 3,
       "cases": [
         {
@@ -133,10 +134,12 @@
         "identità",
         "riconoscimento"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "IT_IDENTITY_CARD"
       ],
-      "supported_language": "it"
+      "supported_language": "it",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

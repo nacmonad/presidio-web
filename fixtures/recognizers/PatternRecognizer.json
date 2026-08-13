@@ -1,9 +1,10 @@
 {
-  "case_count": 31,
+  "case_count": 29,
   "recognizer": "PatternRecognizer",
-  "variant_count": 14,
+  "variant_count": 12,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -68,12 +69,15 @@
       },
       "config_hash": "1476aa7d1995",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TITLE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 11,
       "cases": [
         {
@@ -304,12 +308,15 @@
       },
       "config_hash": "2dbaa5b12f89",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TITLE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -354,12 +361,15 @@
       },
       "config_hash": "2f997e645e01",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TEST"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 4,
       "cases": [
         {
@@ -481,12 +491,15 @@
       },
       "config_hash": "3fa6d9f520db",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TITLE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -553,12 +566,15 @@
       },
       "config_hash": "5e0d9444a5c4",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TEST"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -605,12 +621,15 @@
       },
       "config_hash": "6d4eb22e8d41",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TITLE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -640,12 +659,15 @@
       "context_words": [
         "cool"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "ROCKET"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -693,99 +715,15 @@
       },
       "config_hash": "9c4e848864e3",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TITLE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
-      "case_count": 1,
-      "cases": [
-        {
-          "entities_requested": [
-            "TEST"
-          ],
-          "results": [],
-          "text": "Test 123"
-        }
-      ],
-      "config": {
-        "deny_list": [],
-        "deny_list_score": 1.0,
-        "global_regex_flags": 26,
-        "is_loaded": true,
-        "patterns": [
-          {
-            "name": "slow",
-            "regex": "\\d+",
-            "score": 0.5
-          }
-        ],
-        "version": "0.0.1"
-      },
-      "config_hash": "9dae8b30eb5b",
-      "context_words": [],
-      "supported_entities": [
-        "TEST"
-      ],
-      "supported_language": "en"
-    },
-    {
-      "case_count": 1,
-      "cases": [
-        {
-          "entities_requested": [
-            "TEST"
-          ],
-          "results": [
-            {
-              "end": 4,
-              "entity_type": "TEST",
-              "explanation": {
-                "original_score": 0.6,
-                "pattern": "[a-z]+",
-                "pattern_name": "fast",
-                "recognizer": "PatternRecognizer",
-                "score": 0.6,
-                "score_context_improvement": 0,
-                "supportive_context_word": "",
-                "textual_explanation": "Detected by `PatternRecognizer` using pattern `fast`",
-                "validation_result": null
-              },
-              "score": 0.6,
-              "start": 0
-            }
-          ],
-          "text": "test123"
-        }
-      ],
-      "config": {
-        "deny_list": [],
-        "deny_list_score": 1.0,
-        "global_regex_flags": 26,
-        "is_loaded": true,
-        "patterns": [
-          {
-            "name": "slow",
-            "regex": "\\d+",
-            "score": 0.5
-          },
-          {
-            "name": "fast",
-            "regex": "[a-z]+",
-            "score": 0.6
-          }
-        ],
-        "version": "0.0.1"
-      },
-      "config_hash": "b9fd93a94a7b",
-      "context_words": [],
-      "supported_entities": [
-        "TEST"
-      ],
-      "supported_language": "en"
-    },
-    {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 4,
       "cases": [
         {
@@ -875,12 +813,15 @@
       },
       "config_hash": "bdfa37a05580",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TEST"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -907,12 +848,15 @@
       },
       "config_hash": "c77e8fec0d07",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TEST"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 2,
       "cases": [
         {
@@ -967,12 +911,15 @@
       },
       "config_hash": "d58fae9a7ee1",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TEST"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -1002,10 +949,12 @@
       },
       "config_hash": "ede8633783e7",
       "context_words": [],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "TITLE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

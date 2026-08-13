@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 13,
       "cases": [
         {
@@ -276,10 +277,12 @@
         "wohnanschrift",
         "wohnort"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "DE_PLZ"
       ],
-      "supported_language": "de"
+      "supported_language": "de",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

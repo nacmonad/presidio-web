@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 16,
       "cases": [
         {
@@ -265,10 +266,12 @@
         "ni number",
         "nino"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "UK_NINO"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

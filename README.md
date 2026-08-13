@@ -45,13 +45,13 @@ end-to-end, so a future mismatch is attributable rather than merely detectable:
 
 | Stage | What it isolates | Cases |
 | --- | --- | --- |
-| 1. regex match | character offsets, before any score exists | 3,552 pattern × text pairs |
-| 2. validation | `validate_result` / `invalidate_result`, 88 recognizers | 2,175 |
-| 3. recognizer | `analyze()` — stages 1–3 fused | 1,837 |
-| 4. context | `enhance_using_context`, with the spaCy lemmas that drove it | 144 |
-| 5. engine | `AnalyzerEngine.analyze()` — the full pipeline | 85 |
-| | **Total** | **4,241** |
-| | Quarantined | 23 (0.5%) |
+| 1. regex match | character offsets, before any score exists | 3,549 pattern × text pairs |
+| 2. validation | `validate_result` / `invalidate_result`, 88 recognizers | 2,163 |
+| 3. recognizer | `analyze()` — stages 1–3 fused | 1,834 |
+| 4. context | `enhance_using_context`, with the spaCy lemmas that drove it | 133 |
+| 5. engine | `AnalyzerEngine.analyze()` — the full pipeline | 71 |
+| | **Total** | **4,201** |
+| | Quarantined | 87 (2%) — 71 from mocked tests, 16 irreproducible |
 
 Each recognizer case records the input text, requested entities, per-call arguments, and the
 full result set including `start`/`end`/`score` and the `AnalysisExplanation` — pattern name,

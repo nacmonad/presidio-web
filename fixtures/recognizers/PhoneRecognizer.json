@@ -4,6 +4,7 @@
   "variant_count": 7,
   "variants": [
     {
+      "analyze_owner": "PhoneRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -76,12 +77,15 @@
         "phone",
         "telephone"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "PHONE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "PhoneRecognizer",
       "case_count": 2,
       "cases": [
         {
@@ -180,12 +184,15 @@
         "phone",
         "telephone"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "PHONE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "PhoneRecognizer",
       "case_count": 38,
       "cases": [
         {
@@ -968,12 +975,15 @@
         "viber",
         "whatsapp"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "TR_PHONE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "PhoneRecognizer",
       "case_count": 42,
       "cases": [
         {
@@ -1915,12 +1925,15 @@
         "viber",
         "whatsapp"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "PH_MOBILE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "PhoneRecognizer",
       "case_count": 2,
       "cases": [
         {
@@ -2019,12 +2032,15 @@
         "phone",
         "telephone"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "PHONE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "PhoneRecognizer",
       "case_count": 14,
       "cases": [
         {
@@ -2561,12 +2577,15 @@
         "phone",
         "telephone"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "PHONE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     },
     {
+      "analyze_owner": "PhoneRecognizer",
       "case_count": 11,
       "cases": [
         {
@@ -2901,10 +2920,12 @@
         "phone",
         "telephone"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "PHONE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     }
   ]
 }

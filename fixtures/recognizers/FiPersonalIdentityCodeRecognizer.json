@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 38,
       "cases": [
         {
@@ -803,10 +804,12 @@
         "personal identity code",
         "personbeteckningen"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "FI_PERSONAL_IDENTITY_CODE"
       ],
-      "supported_language": "fi"
+      "supported_language": "fi",
+      "validate_owner": "FiPersonalIdentityCodeRecognizer"
     }
   ]
 }

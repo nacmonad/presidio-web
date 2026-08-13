@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "ZaPhoneNumberRecognizer",
       "case_count": 14,
       "cases": [
         {
@@ -313,10 +314,12 @@
         "whatsapp",
         "work number"
       ],
+      "invalidate_owner": null,
       "supported_entities": [
         "ZA_TELEPHONE_NUMBER"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     }
   ]
 }

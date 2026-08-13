@@ -33,6 +33,17 @@ Found while porting; each is independently useful to upstream regardless of this
       *Fix: add parametrized cases for lowercase and mixed-case checksum-valid IBANs.
       Ours are in `packages/presidio-wasm/src/recognizers/iban.test.ts`.*
 
+- [ ] **`MedicalLicenseRecognizer.__luhn_checksum` is not Luhn.**
+      `medical_license_recognizer.py:65` implements the DEA registration-number check —
+      `2 * (2nd + 4th + 6th) + (1st + 3rd + 5th) - check ≡ 0 (mod 10)` over
+      `sanitized_value[2:]` — which is a different algorithm from the Luhn used by
+      `CreditCardRecognizer.__luhn_checksum` a few files away. The behaviour is correct;
+      the name is not, and the collision invites exactly the mistake it caused here
+      (reusing a shared `luhn()` helper, which strips letters instead of skipping two
+      characters, shifting every digit's parity and failing every prefixed DEA number).
+      *Fix: rename to `__dea_checksum` and document the algorithm. Low risk — the method
+      is private and has one caller.*
+
 Not upstream-worthy, recorded for context: Presidio imports `regex` rather than stdlib
 `re` (`pattern.py:4`, `pattern_recognizer.py:6`). Deliberate — it needs
 `finditer(timeout=)` — but undocumented and consequential for anyone reimplementing.
@@ -53,6 +64,9 @@ Not upstream-worthy, recorded for context: Presidio imports `regex` rather than 
       Options: (a) bundle the PSL, (b) bundle a trimmed ICANN-only PSL, (c) make it an
       injectable dependency so callers choose, (d) document the divergence and ship the
       approximation.
+      **Leaning (c)** — expose a `TldResolver` interface so an existing npm package
+      (`tldts`, `parse-domain`, …) can be swapped in, with no resolver bundled by
+      default. Keeps the core dependency-free and makes the PSL cost opt-in.
 
 - [ ] **`ZaIdNumberRecognizer` is time-dependent.** It resolves the birth-date century
       with `date.today().year % 100` and rejects future dates, so its answers change as

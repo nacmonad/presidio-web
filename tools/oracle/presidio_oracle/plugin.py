@@ -133,6 +133,21 @@ def _call_args(args: tuple, kwargs: dict) -> dict:
     return out
 
 
+def _owner(obj: Any, method: str) -> str | None:
+    """Which class in the MRO actually defines `method`.
+
+    Lets the conformance harness decide what the generic PatternRecognizer path is
+    even expected to reproduce, instead of maintaining a hand-written list of
+    recognizers that override analyze(). That list was already wrong: it named
+    ZaPhoneNumberRecognizer but not its subclasses ZaMobileNumberRecognizer and
+    ZaTelephoneNumberRecognizer, which inherit the override and carry no patterns.
+    """
+    for cls in type(obj).__mro__:
+        if method in cls.__dict__:
+            return cls.__name__
+    return None
+
+
 def _config_hash(cfg: dict) -> str:
     import hashlib
 
@@ -151,26 +166,44 @@ def _result(r: Any) -> dict:
 
 
 _current_nodeid = ""
+_current_uses_mock = False
+
+_MOCK_MARKERS = ("mock.patch", "patch(", "MagicMock", "Mock(", "monkeypatch")
 
 
 def _emit(record: dict) -> None:
     if _out is None:
         return
     record["nodeid"] = _current_nodeid
+    record["test_uses_mock"] = _current_uses_mock
     with _lock:
         _out.write(json.dumps(record, sort_keys=True, default=str) + "\n")
 
 
 def pytest_runtest_protocol(item, nextitem) -> None:
-    """Attribute every captured case to the upstream test that produced it.
+    """Attribute every captured case to its test, and flag tests that monkeypatch.
 
-    Needed for triage: some tests monkeypatch recognizer internals (e.g.
-    test_when_finditer_times_out_then_returns_empty_results patches re.finditer to
-    raise) and so record behaviour that is impossible in normal operation. Those
-    cases must be quarantined, not shipped as fixtures -- see normalize.py.
+    Both matter for triage. Tests that patch recognizer internals record behaviour that
+    is impossible in normal operation -- patching `re.compile` so `finditer` raises
+    TimeoutError makes a valid pattern return nothing, and patching `re.finditer` makes
+    IbanRecognizer find nothing in a valid IBAN.
+
+    The conflict-based quarantine in normalize.py catches only some of these: it fires
+    when two cases share a key but disagree. A mocked test whose configuration happens
+    to differ (a pattern named "slow" instead of "test") produces no conflict and slips
+    through, so detect the mocking directly instead of inferring it.
     """
-    global _current_nodeid
+    global _current_nodeid, _current_uses_mock
     _current_nodeid = item.nodeid
+
+    _current_uses_mock = False
+    try:
+        import inspect
+
+        source = inspect.getsource(item.function)
+        _current_uses_mock = any(marker in source for marker in _MOCK_MARKERS)
+    except (OSError, TypeError, AttributeError):
+        pass
     return None
 
 
@@ -198,6 +231,9 @@ def _wrap_recognizer(cls: type) -> None:
                     "recognizer": type(self).__name__,
                     "config": cfg,
                     "config_hash": _config_hash(cfg),
+                    "analyze_owner": _owner(self, "analyze"),
+                    "validate_owner": _owner(self, "validate_result"),
+                    "invalidate_owner": _owner(self, "invalidate_result"),
                     "supported_entities": sorted(
                         getattr(self, "supported_entities", []) or []
                     ),

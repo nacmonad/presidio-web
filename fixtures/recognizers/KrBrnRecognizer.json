@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 9,
       "cases": [
         {
@@ -172,10 +173,12 @@
         "사업자등록번호",
         "사업자번호"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "KR_BRN"
       ],
-      "supported_language": "ko"
+      "supported_language": "ko",
+      "validate_owner": "KrBrnRecognizer"
     }
   ]
 }

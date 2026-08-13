@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 13,
       "cases": [
         {
@@ -283,10 +284,12 @@
         "vehicle",
         "vehicle registration"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "NG_VEHICLE_REGISTRATION"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

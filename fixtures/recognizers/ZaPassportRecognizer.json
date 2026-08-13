@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 10,
       "cases": [
         {
@@ -208,10 +209,12 @@
         "south african passport",
         "travel document"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "ZA_PASSPORT"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "ZaPassportRecognizer"
     }
   ]
 }

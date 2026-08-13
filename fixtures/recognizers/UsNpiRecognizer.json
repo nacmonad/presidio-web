@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 15,
       "cases": [
         {
@@ -302,10 +303,12 @@
         "provider identifier",
         "taxonomy"
       ],
+      "invalidate_owner": "UsNpiRecognizer",
       "supported_entities": [
         "US_NPI"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "UsNpiRecognizer"
     }
   ]
 }

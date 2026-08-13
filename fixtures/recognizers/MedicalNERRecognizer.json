@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "HuggingFaceNerRecognizer",
       "case_count": 7,
       "cases": [
         {
@@ -181,6 +182,7 @@
       },
       "config_hash": "c3cdb67279b1",
       "context_words": [],
+      "invalidate_owner": null,
       "supported_entities": [
         "MEDICAL_BIOLOGICAL_ATTRIBUTE",
         "MEDICAL_BIOLOGICAL_STRUCTURE",
@@ -191,7 +193,8 @@
         "MEDICAL_MEDICATION",
         "MEDICAL_THERAPEUTIC_PROCEDURE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": null
     }
   ]
 }

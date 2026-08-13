@@ -4,6 +4,7 @@
   "variant_count": 2,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 14,
       "cases": [
         {
@@ -286,12 +287,15 @@
         "NIE",
         "número de identificación de extranjero"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "ES_NIE"
       ],
-      "supported_language": "es"
+      "supported_language": "es",
+      "validate_owner": "EsNieRecognizer"
     },
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 1,
       "cases": [
         {
@@ -321,10 +325,12 @@
         "NIE",
         "número de identificación de extranjero"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "ES_NIE"
       ],
-      "supported_language": "es"
+      "supported_language": "es",
+      "validate_owner": "EsNieRecognizer"
     }
   ]
 }

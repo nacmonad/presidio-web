@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 7,
       "cases": [
         {
@@ -115,10 +116,12 @@
       "context_words": [
         "medicare"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "AU_MEDICARE"
       ],
-      "supported_language": "en"
+      "supported_language": "en",
+      "validate_owner": "AuMedicareRecognizer"
     }
   ]
 }

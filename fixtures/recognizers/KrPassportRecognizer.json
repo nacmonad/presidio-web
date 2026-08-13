@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 35,
       "cases": [
         {
@@ -639,10 +640,12 @@
         "대한민국 여권",
         "여권"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "KR_PASSPORT"
       ],
-      "supported_language": "ko"
+      "supported_language": "ko",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }

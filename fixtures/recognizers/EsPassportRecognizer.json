@@ -4,6 +4,7 @@
   "variant_count": 1,
   "variants": [
     {
+      "analyze_owner": "PatternRecognizer",
       "case_count": 15,
       "cases": [
         {
@@ -349,10 +350,12 @@
         "passport",
         "passport number"
       ],
+      "invalidate_owner": "PatternRecognizer",
       "supported_entities": [
         "ES_PASSPORT"
       ],
-      "supported_language": "es"
+      "supported_language": "es",
+      "validate_owner": "PatternRecognizer"
     }
   ]
 }
