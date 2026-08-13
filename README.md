@@ -3,8 +3,9 @@
 A TypeScript/WASM port of [Microsoft Presidio](https://github.com/microsoft/presidio)'s
 analyzer, so PII detection can run **in the browser** — the document never leaves the machine.
 
-Status: **Phase 1 complete.** The differential-testing oracle is built; the port itself has not
-started.
+Status: **stages 1–3 ported and verified exact against Presidio.** Regex matching, checksum
+validation, and scored recognizer results all reproduce upstream behaviour case for case. The
+NLP-dependent stages (context enhancement, the analyzer engine) are next.
 
 ## Why
 
@@ -113,17 +114,27 @@ ports — and to spaCy models that are not installed.
 
 ## Roadmap
 
-| Phase | | Status |
+| | | Status |
 | --- | --- | --- |
 | 0 | Repo, pinned reference, fixture extractor | done |
 | 1 | Conformance corpus + baseline | done |
-| 2 | Regex translation layer (stage 1) | done — 3552/3552 |
-| 2 | Port `Pattern`/`PatternRecognizer`/registry + 73 pattern recognizers (stages 2–3) | next |
-| 3 | Browser lemmatizer + `LemmaContextAwareEnhancer` (stage 4) | |
-| 4 | GLiNER via ONNX Runtime Web | |
-| 5 | LLM-recognizer provider interface | |
+| 2 | Regex translation layer (stage 1) | done — 3549 / 3549 |
+| 3 | Checksum + structural validators (stage 2), 48 of 49 recognizers | done — 1006, 0 mismatch |
+| 4 | `PatternRecognizer`: regex + validation + scoring (stage 3) | done — 1163, 0 mismatch |
+| 5 | Browser lemmatizer + `LemmaContextAwareEnhancer` (stage 4) | next |
+| 6 | `AnalyzerEngine`: registry, thresholds, overlap resolution (stage 5) | |
+| 7 | GLiNER via ONNX Runtime Web; LLM-recognizer provider interface | |
 
-Phase 3 carries the main technical risk. `LemmaContextAwareEnhancer` uses spaCy lemmas to raise
+Verify the ported stages with:
+
+```bash
+make regex-diff validation-diff recognizer-diff
+```
+
+The one outstanding stage-2 recognizer is `EmailRecognizer`, which delegates to the Public
+Suffix List; see [TODO.md](TODO.md) for that decision.
+
+Phase 5 carries the main technical risk. `LemmaContextAwareEnhancer` uses spaCy lemmas to raise
 a pattern match's score when context words appear nearby ("card number:" next to a Luhn hit).
 Without an equivalent, every pattern recognizer loses its context boost and all tuned thresholds
 shift. `fixtures/context.json` records spaCy's actual tokens and lemmas alongside the score delta
