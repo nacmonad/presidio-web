@@ -1,5 +1,5 @@
 {
-  "case_count": 71,
+  "case_count": 72,
   "cases": [
     {
       "config_hash": "adf3927824d3",
@@ -66,6 +66,38 @@
           "explanation": null,
           "score": 1.0,
           "start": 14
+        }
+      ],
+      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
+    },
+    {
+      "call_args": {
+        "correlation_id": "00000000-0000-0000-0000-000000000000",
+        "entities": [
+          "CREDIT_CARD",
+          "PHONE_NUMBER"
+        ]
+      },
+      "config_hash": "47188be3966c",
+      "entities_requested": [
+        "CREDIT_CARD",
+        "PHONE_NUMBER"
+      ],
+      "language": "en",
+      "results": [
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": null,
+          "score": 1.0,
+          "start": 14
+        },
+        {
+          "end": 59,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": null,
+          "score": 0.75,
+          "start": 48
         }
       ],
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"

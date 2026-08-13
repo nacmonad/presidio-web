@@ -86,10 +86,33 @@ Not upstream-worthy, recorded for context: Presidio imports `regex` rather than 
 - [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
       it is currently the only pattern falling back to ASCII-only character classes.
 
+## Coverage gaps — recognizers with zero conformance evidence
+
+These 8 override `analyze()` in Python, so the generic `PatternRecognizer` path is not
+what Presidio runs for them. They are **unported, not merely unverified**: right now the
+port would produce nothing for these entity types. 509 corpus cases sit behind them.
+
+| Recognizer | Cases | Why it overrides | Circle back? |
+| --- | --- | --- | --- |
+| `IbanRecognizer` | 328 | Custom `__analyze_patterns` with false-positive trimming | **Yes — highest priority.** Its *validator* is ported and verified (420 stage-2 cases), but without the custom analyze there is no IBAN detection at all |
+| `PhoneRecognizer` | 110 | Delegates to the `phonenumbers` library | **Yes** — needs `libphonenumber-js`, already identified as the one external dep in the pattern layer |
+| `ZaTelephoneNumberRecognizer` | 14 | Inherits `ZaPhoneNumberRecognizer` | Yes, falls out of PhoneRecognizer |
+| `ZaMobileNumberRecognizer` | 14 | Inherits `ZaPhoneNumberRecognizer` | Yes, falls out of PhoneRecognizer |
+| `SpacyRecognizer` | 17 | NLP engine recognizer | No — replaced by GLiNER/ONNX |
+| `HuggingFaceNerRecognizer` | 15 | NLP engine recognizer | No — replaced |
+| `MedicalNERRecognizer` | 7 | NLP engine recognizer | No — replaced |
+| `ConcreteLMRecognizer` | 3 | LLM recognizer | No — becomes the provider interface |
+
+So ~466 of the 509 are real gaps (IBAN + phones); ~42 are recognizers this port replaces
+by design. Every other recognizer with patterns is fully verified.
+
 ## Corpus
 
-- [ ] 23 quarantined cases. Most are upstream tests that monkeypatch internals and are
-      correctly excluded, but `test_analyzer_engine.py`'s 5 entries use mocked NLP
-      engines whose config is not fingerprintable — revisit when stage 5 lands.
+- [ ] 81 quarantined cases: 71 from tests that monkeypatch internals (correctly excluded —
+      including them would force the port to reproduce a mocked `TimeoutError`), and 10
+      whose results are not reproducible from recorded state. Of those 10, five are
+      `AnalyzerEngine` cases using mocked NLP engines whose config is not fingerprintable
+      — revisit when stage 5 lands. The rest are HuggingFace/MedicalNER/LemmaContext
+      cases that depend on NLP artifact *content*, recorded only as a boolean.
 - [ ] Branch-coverage audit for the rest of stage 2, as done for IBAN: the corpus proves
       agreement only on paths Presidio's own tests exercise.

@@ -1,33 +1,6 @@
 {
-  "case_count": 87,
+  "case_count": 81,
   "cases": [
-    {
-      "entities_requested": [
-        "CREDIT_CARD",
-        "PHONE_NUMBER"
-      ],
-      "nodeid": "tests/test_analyzer_engine.py::test_when_analyze_with_multiple_predefined_recognizers_then_succeed",
-      "reason": "conflicting results",
-      "recognizer": "AnalyzerEngine",
-      "results": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": null,
-          "score": 1.0,
-          "start": 14
-        },
-        {
-          "end": 59,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.75,
-          "start": 48
-        }
-      ],
-      "stage": "engine",
-      "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090"
-    },
     {
       "entities_requested": [
         "CREDIT_CARD",
@@ -690,71 +663,6 @@
       "results": [],
       "stage": "recognizer",
       "text": "test"
-    },
-    {
-      "entities_requested": [],
-      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[AL47212110090000000235698741 ALL CAPS-1-expected_res328]",
-      "reason": "conflicting results",
-      "recognizer": "IbanRecognizer",
-      "results": true,
-      "stage": "validation",
-      "text": "AL47212110090000000235698741"
-    },
-    {
-      "entities_requested": [],
-      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[AL47212110090000000235698741-1-expected_res0]",
-      "reason": "conflicting results",
-      "recognizer": "IbanRecognizer",
-      "results": true,
-      "stage": "validation",
-      "text": "AL47212110090000000235698741"
-    },
-    {
-      "entities_requested": [
-        "IBAN_CODE"
-      ],
-      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[AL47212110090000000235698741-1-expected_res0]",
-      "reason": "conflicting results",
-      "recognizer": "IbanRecognizer",
-      "results": [
-        {
-          "end": 28,
-          "entity_type": "IBAN_CODE",
-          "explanation": {
-            "original_score": 0.5,
-            "pattern": "(?<![A-Z0-9])([A-Z]{2}[0-9]{2}(?:[ -]?[A-Z0-9]{4}){2,6})((?:[ -]?[A-Z0-9]{4})?)((?:[ -]?[A-Z0-9]{1,3})?)(?![A-Z0-9])",
-            "pattern_name": "IBAN Generic",
-            "recognizer": "IbanRecognizer",
-            "score": 0.5,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `IbanRecognizer` using pattern `IBAN Generic`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 0
-        }
-      ],
-      "stage": "recognizer",
-      "text": "AL47212110090000000235698741"
-    },
-    {
-      "entities_requested": [],
-      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[list of ibans: AL47212110090000000235698741, AL47212110090000000235698741-2-expected_res324]",
-      "reason": "conflicting results",
-      "recognizer": "IbanRecognizer",
-      "results": true,
-      "stage": "validation",
-      "text": "AL47212110090000000235698741"
-    },
-    {
-      "entities_requested": [],
-      "nodeid": "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[list of ibans: AL47212110090000000235698741, AL47212110090000000235698741-2-expected_res324]",
-      "reason": "conflicting results",
-      "recognizer": "IbanRecognizer",
-      "results": true,
-      "stage": "validation",
-      "text": "AL47212110090000000235698741"
     },
     {
       "entities_requested": [

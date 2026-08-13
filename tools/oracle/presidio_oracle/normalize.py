@@ -105,6 +105,12 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
                 continue
             rec = json.loads(line)
             records.append(rec)
+            # Mocked records are excluded from conflict detection, not just from the
+            # corpus. Otherwise a mocked case poisons the key it shares with a
+            # legitimate one and both get quarantined -- five valid IbanRecognizer
+            # cases were lost that way, as collateral from the finditer-timeout tests.
+            if rec.get("test_uses_mock"):
+                continue
             k = _key(rec)
             outcome = _outcome(rec)
             if outcome not in results_for[k]:

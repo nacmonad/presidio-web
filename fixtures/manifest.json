@@ -31,7 +31,7 @@
     "EsPassportRecognizer": 15,
     "FiPersonalIdentityCodeRecognizer": 38,
     "HuggingFaceNerRecognizer": 15,
-    "IbanRecognizer": 328,
+    "IbanRecognizer": 329,
     "InAadhaarRecognizer": 13,
     "InGstinRecognizer": 16,
     "InPanRecognizer": 9,
@@ -98,7 +98,7 @@
     "ZaVatNumberRecognizer": 8
   },
   "context_case_count": 133,
-  "engine_case_count": 71,
+  "engine_case_count": 72,
   "multi_variant_recognizers": {
     "ConcreteLMRecognizer": 2,
     "DeVatIdRecognizer": 2,
@@ -110,15 +110,13 @@
   },
   "nondeterministic_cases": [
     "AnalyzerEngine: \"Mr. John Smith's zip code is 10023\"",
-    "AnalyzerEngine: ' Credit card: 4095-2609-9393-4932,  my phone is 425 8829090'",
     "AnalyzerEngine: 'Threshold config'",
     "HuggingFaceNerRecognizer: 'test'",
-    "IbanRecognizer: 'AL47212110090000000235698741'",
     "LemmaContextAwareEnhancer: \"Mr. John Smith's zip code is 10023\"",
     "MedicalNERRecognizer: 'Diabetes is common.'"
   ],
   "presidio_commit": "760d6c83ae89274a268e01aef3e6da7910664a83",
-  "quarantined_case_count": 87,
+  "quarantined_case_count": 81,
   "quarantined_tests": [
     "tests/test_analyzer_engine.py::test_ad_hoc_recognizer_uses_its_score_thresholds",
     "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
@@ -130,7 +128,6 @@
     "tests/test_analyzer_engine.py::test_missing_or_unmatched_recognizer_identifier_uses_engine_default[not-a-selected-recognizer-did not match]",
     "tests/test_analyzer_engine.py::test_when_analyze_added_pattern_recognizer_then_succeed",
     "tests/test_analyzer_engine.py::test_when_analyze_then_apptracer_has_value",
-    "tests/test_analyzer_engine.py::test_when_analyze_with_multiple_predefined_recognizers_then_succeed",
     "tests/test_analyzer_engine.py::test_when_default_threshold_is_more_than_half_then_only_one_passes",
     "tests/test_analyzer_engine.py::test_when_default_threshold_is_zero_then_all_results_pass",
     "tests/test_analyzer_engine.py::test_when_entities_is_none_then_return_all_fields",
@@ -140,9 +137,6 @@
     "tests/test_analyzer_engine.py::test_when_threshold_is_zero_then_all_results_pass",
     "tests/test_huggingface_ner_recognizer.py::test_hf_recognizer_analyze_lazy_load",
     "tests/test_huggingface_ner_recognizer.py::test_hf_recognizer_prediction_edge_cases",
-    "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[AL47212110090000000235698741 ALL CAPS-1-expected_res328]",
-    "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[AL47212110090000000235698741-1-expected_res0]",
-    "tests/test_iban_recognizer.py::test_when_all_ibans_then_succeed[list of ibans: AL47212110090000000235698741, AL47212110090000000235698741-2-expected_res324]",
     "tests/test_iban_recognizer.py::test_when_finditer_times_out_then_returns_empty_results",
     "tests/test_iban_recognizer.py::test_when_format_validation_times_out_then_returns_no_results",
     "tests/test_iban_recognizer.py::test_when_iban_match_group_is_empty_string_then_skips",
@@ -151,9 +145,9 @@
     "tests/test_pattern_recognizer.py::test_when_regex_times_out_then_other_patterns_still_run",
     "tests/test_pattern_recognizer.py::test_when_regex_times_out_then_pattern_is_skipped"
   ],
-  "recognizer_case_count": 1834,
+  "recognizer_case_count": 1835,
   "recognizer_count": 96,
-  "total_case_count": 4201,
-  "validation_case_count": 2163,
+  "total_case_count": 4204,
+  "validation_case_count": 2164,
   "variant_count": 121
 }

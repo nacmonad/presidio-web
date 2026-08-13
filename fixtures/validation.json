@@ -1,5 +1,5 @@
 {
-  "case_count": 2163,
+  "case_count": 2164,
   "cases": [
     {
       "config_hash": "64a58f279b46",
@@ -4403,6 +4403,13 @@
       "recognizer": "IbanRecognizer",
       "result": true,
       "text": "AL47-2121-1009-0000-0002-3569-8741"
+    },
+    {
+      "config_hash": "ea6fe3f72649",
+      "method": "validate_result",
+      "recognizer": "IbanRecognizer",
+      "result": true,
+      "text": "AL47212110090000000235698741"
     },
     {
       "config_hash": "ea6fe3f72649",
