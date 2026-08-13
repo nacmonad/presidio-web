@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff type-drift
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff lemma-diff context-word-diff gen-context-words gen-stopwords type-drift
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -60,6 +60,24 @@ recognizer-diff:
 context-diff:
 	@pnpm --filter presidio-wasm build >/dev/null
 	@node packages/presidio-wasm/dist/conformance/context-diff.js
+
+## Stage 4b conformance: browser lemmatizer vs the spaCy artifacts it replaces.
+lemma-diff:
+	@pnpm --filter presidio-wasm build >/dev/null
+	@node packages/presidio-wasm/dist/conformance/lemma-diff.js
+
+## Regenerate the context-word breadth fixture (needs spaCy, so it runs from the venv).
+gen-context-words:
+	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.gen_context_words
+
+## Regenerate spaCy's English stopword table used when building keywords.
+gen-stopwords:
+	@PYTHONPATH=$(ROOT)/tools/oracle $(PY) -m presidio_oracle.gen_stopwords
+
+## Stage 4b breadth: how many of the 541 declared context words survive the lemmatizer.
+context-word-diff:
+	@pnpm --filter presidio-wasm build >/dev/null
+	@node packages/presidio-wasm/dist/conformance/context-word-diff.js
 
 ## Fail if a Python struct has a field our TS types lack.
 type-drift:

@@ -3,9 +3,10 @@
 A TypeScript/WASM port of [Microsoft Presidio](https://github.com/microsoft/presidio)'s
 analyzer, so PII detection can run **in the browser** — the document never leaves the machine.
 
-Status: **stages 1–3 ported and verified exact against Presidio.** Regex matching, checksum
-validation, and scored recognizer results all reproduce upstream behaviour case for case. The
-NLP-dependent stages (context enhancement, the analyzer engine) are next.
+Status: **stages 1–4 ported and verified against Presidio.** Regex matching, checksum
+validation, and scored recognizer results reproduce upstream behaviour case for case. Context
+enhancement does too, including the browser lemmatizer that replaces spaCy: it keeps 338 of the
+340 context words that are matchable at all upstream. The analyzer engine (stage 5) is next.
 
 ## Why
 
@@ -50,8 +51,9 @@ end-to-end, so a future mismatch is attributable rather than merely detectable:
 | 2. validation | `validate_result` / `invalidate_result`, 88 recognizers | 2,163 |
 | 3. recognizer | `analyze()` — stages 1–3 fused | 1,834 |
 | 4. context | `enhance_using_context`, with the spaCy lemmas that drove it | 133 |
+| 4b. context words | every context word the recognizers declare, in a carrier sentence | 541 |
 | 5. engine | `AnalyzerEngine.analyze()` — the full pipeline | 71 |
-| | **Total** | **4,201** |
+| | **Total** | **4,201** + 541 |
 | | Quarantined | 87 (2%) — 71 from mocked tests, 16 irreproducible |
 
 Each recognizer case records the input text, requested entities, per-call arguments, and the
@@ -65,6 +67,10 @@ only checked the finished result, a wrong score would have five candidate causes
 capture is tri-state (`True` → 1.0, `False` → 0.0, `None` → leave alone), a distinction that is
 invisible end-to-end, and stage 4's capture includes spaCy's actual lemmas — the direct target
 for the browser lemmatizer that replaces it.
+
+The stage-4b fixture is generated separately (`make gen-context-words`) rather than captured
+from the test suite, because the suite exercises only about a dozen distinct context words —
+too few to judge a lemmatizer swap on.
 
 ### Two things the corpus gets right that are easy to get wrong
 
@@ -88,7 +94,8 @@ fixtures/                     the corpus — committed, deterministic, byte-stab
   manifest.json               counts, pinned presidio commit, quarantine summary
   recognizers/<Name>.json     stage 3 -- per recognizer, split by config variant
   validation.json             stage 2 -- checksum validation in isolation
-  context.json                stage 4 -- context enhancement + the lemmas behind it
+  context.json                stage 4a -- context enhancement + the lemmas behind it
+  context-words.json          stage 4b -- every declared context word + spaCy's artifacts
   engine.json                 stage 5 -- full-pipeline AnalyzerEngine cases
   quarantine.json             excluded cases + why
 reference/presidio/           submodule, pinned
@@ -121,24 +128,55 @@ ports — and to spaCy models that are not installed.
 | 2 | Regex translation layer (stage 1) | done — 3549 / 3549 |
 | 3 | Checksum + structural validators (stage 2), 48 of 49 recognizers | done — 1006, 0 mismatch |
 | 4 | `PatternRecognizer`: regex + validation + scoring (stage 3) | done — 1163, 0 mismatch |
-| 5 | Browser lemmatizer + `LemmaContextAwareEnhancer` (stage 4) | next |
-| 6 | `AnalyzerEngine`: registry, thresholds, overlap resolution (stage 5) | |
-| 7 | GLiNER via ONNX Runtime Web; LLM-recognizer provider interface | |
+| 5 | `LemmaContextAwareEnhancer` (stage 4a) | done — 133, 0 mismatch |
+| 6 | Browser lemmatizer replacing spaCy (stage 4b) | done — 44 / 44 cases, 338 / 340 context words |
+| 7 | `AnalyzerEngine`: registry, thresholds, overlap resolution (stage 5) | next |
+| 8 | GLiNER via ONNX Runtime Web; LLM-recognizer provider interface | |
 
 Verify the ported stages with:
 
 ```bash
-make regex-diff validation-diff recognizer-diff
+make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff
 ```
 
 The one outstanding stage-2 recognizer is `EmailRecognizer`, which delegates to the Public
 Suffix List; see [TODO.md](TODO.md) for that decision.
 
-Phase 5 carries the main technical risk. `LemmaContextAwareEnhancer` uses spaCy lemmas to raise
-a pattern match's score when context words appear nearby ("card number:" next to a Luhn hit).
-Without an equivalent, every pattern recognizer loses its context boost and all tuned thresholds
-shift. `fixtures/context.json` records spaCy's actual tokens and lemmas alongside the score delta
-they caused, so the substitute is measured against a concrete target rather than guessed at.
+### Stage 4 carried the main technical risk — and it is now measured
+
+`LemmaContextAwareEnhancer` uses spaCy lemmas to raise a pattern match's score when context
+words appear nearby ("card number:" next to a Luhn hit). Without an equivalent, every pattern
+recognizer loses its context boost and all tuned thresholds shift. spaCy does not run in a
+browser, and no JavaScript library tokenizes the way it does.
+
+It was split in two so the risk could be attributed. **Stage 4a** is the enhancement algorithm,
+fed the lemmas spaCy actually produced (recorded in `fixtures/context.json`) — 133 cases, exact.
+**Stage 4b** swaps in [wink-nlp](https://winkjs.org/wink-nlp/) and re-runs the same algorithm, so
+any divergence belongs to the lemmatizer alone.
+
+The benchmark is deliberately **outcome** agreement, not token agreement: wink keeps
+`4095-2609-9393-4932` as one token where spaCy emits seven, so comparing tokens fails for every
+candidate and distinguishes none of them. What downstream actually reads is the score boost.
+
+| gate | measures | result |
+| --- | --- | --- |
+| `make lemma-diff` | the 44 corpus cases with a real NLP engine behind them | 44 / 44 |
+| `make context-word-diff` | all 541 context words the shipped recognizers declare | 338 / 340 |
+
+The denominator is 340, not 541: keywords are single tokens, so the 201 declared context words
+containing a space or hyphen cannot be matched by *any* engine, spaCy included — see
+[docs/upstream-findings.md](docs/upstream-findings.md) §4. The two remaining losses are a Turkish
+and a German word that an English tokenizer splits apart.
+
+Two deliberate divergences from Presidio make that number possible, both measured rather than
+assumed and both pinned in `src/nlp/wink.test.ts`: `NlpArtifacts.surfaces` carries each token's
+surface form alongside its lemma (wink stems "routing" to "rout"), and spaCy's own stopword list
+replaces wink's per-token flag (wink lemmatizes "plz" to "please", then discards it as a
+stopword). Artifacts without `surfaces` behave exactly as Presidio does, which is how stage 4a
+keeps verifying.
+
+**Browser cost:** ~0.98 MB gzipped for the wink model plus ~39 KB for the library, ~50 ms to
+initialize. Lazy-load it — it should not sit in an initial bundle.
 
 ## License
 

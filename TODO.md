@@ -2,11 +2,11 @@
 
 ## ▶ Resume here
 
-**State:** stages 1–4a ported and verified exact. Tree clean, submodule clean, corpus
+**State:** stages 1–4b ported and verified. Tree clean, submodule clean, corpus
 deterministic. Everything below is reproducible from the repo — no context needed.
 
 ```bash
-make regex-diff validation-diff recognizer-diff context-diff type-drift
+make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff type-drift
 pnpm --filter presidio-wasm test
 ```
 
@@ -16,31 +16,24 @@ pnpm --filter presidio-wasm test
 | stage 2 — validators (48 of 49 recognizers) | 1007 agreed, 0 mismatch |
 | stage 3 — `PatternRecognizer` | 1163 agreed, 0 mismatch |
 | stage 4a — context enhancer | 133 agreed, 0 mismatch |
+| stage 4b — browser lemmatizer, corpus | 44 / 44 cases, 34 / 34 boost cases |
+| stage 4b — browser lemmatizer, breadth | 338 / 340 context words kept (99.4%) |
 | type-drift | no drift |
-| unit tests | 9 pass |
+| unit tests | 17 pass |
 
-**Next task — stage 4b, browser lemmatizer. Decision made: use `wink-nlp`.**
+**The browser-detection premise now has a number behind it: a browser lemmatizer
+reproduces Presidio's context enhancement on 99.4% of the context words that work at
+all under spaCy.** The two it loses — `kayıt`, `st.-nr` — are non-English words the
+English tokenizer splits apart (`kay`/`ı`/`t`, `st.`/`-`/`nr`). Tokenization failures,
+not lemmatization ones, so no adapter tuning will recover them; only a per-language
+model would.
 
-Follow the working method below (types → capture → harness → implement). Concretely:
+**Next task — `IbanRecognizer.analyze`.** 328 corpus cases, the largest single gap. Its
+validator is already ported and exact, but nothing calls it, so the port currently
+detects no IBANs at all. Then `PhoneRecognizer` via `libphonenumber-js` (110 + 28
+cases), then stage 5 (`AnalyzerEngine`, registry, thresholds, overlap resolution).
 
-1. `NlpArtifacts` already exists in `src/context-enhancer.ts` and passes `type-drift`.
-   No new types needed unless wink's output needs a wrapper.
-2. Capture is already complete — `fixtures/context.json` has spaCy's `tokens`,
-   `tokens_indices`, `lemmas`, `keywords` plus before/after scores for 133 cases.
-3. **Write the harness before the adapter.** It must measure **outcome agreement**
-   (does the score boost fire identically?), *not* token agreement — the two libraries
-   provably do not tokenize like spaCy, so token comparison fails for both and tells us
-   nothing. Reuse `enhanceUsingContext`, substituting wink-derived artifacts for the
-   recorded spaCy ones, and diff the resulting scores against `after`.
-4. Then write the wink adapter: `its.lemma` → lemmas, `its.span` → tokensIndices,
-   `its.stopWordFlag` (+ punctuation, `-PRON-`, `be`, lowercase, `:`-split) → keywords.
-
-If outcome agreement is poor, that is a finding about the browser-detection premise
-itself — surface it rather than tuning around it.
-
-**After 4b, in priority order:** `IbanRecognizer.analyze` (328 cases, highest — its
-validator is exact but nothing calls it, so there is no IBAN detection at all), then
-`PhoneRecognizer` via `libphonenumber-js` (110 + 28), then stage 5 (`AnalyzerEngine`).
+Follow the working method below — types → capture → harness → implement — for each.
 
 **Reading order for a cold start:** this file → `README.md` (architecture and corpus
 design) → `docs/upstream-findings.md` (Presidio bugs).
@@ -88,6 +81,21 @@ Found while porting; each is independently useful to upstream regardless of this
       characters, shifting every digit's parity and failing every prefixed DEA number).
       *Fix: rename to `__dea_checksum` and document the algorithm. Low risk — the method
       is private and has one caller.*
+
+- [ ] **201 of 541 declared context words can never match.** Keywords are single tokens,
+      and `_find_supportive_word_in_context` asks `context_word in keyword`, so any context
+      word containing a space or hyphen — `"social insurance number"`,
+      `"australian business number"`, `"kv-nummer"` — is inert under every tokenizer.
+      Measured with `make gen-context-words && make context-word-diff`; 37% of declared
+      context is dead. They read as intentional, so intent and mechanism disagree.
+      Moderate rather than severe: no recognizer's context list is *entirely* inert.
+      *Fix: match phrases against the raw surrounding text, or split declared context
+      words on whitespace at registration. Detail in upstream-findings §4.*
+
+Also found, but against winkjs rather than Presidio: **wink-nlp 2.4.0 types `its.lemma`,
+`its.stopWordFlag` and `its.type` against `RawDocumentData` while `.out()` requires a
+`TokenItsFunction`**, so the documented call cannot type-check. Worked around with one
+cast helper in `src/nlp/wink.ts`.
 
 Not upstream-worthy, recorded for context: Presidio imports `regex` rather than stdlib
 `re` (`pattern.py:4`, `pattern_recognizer.py:6`). Deliberate — it needs
@@ -181,6 +189,17 @@ For each stage, in order:
       (`tldts`, `parse-domain`, …) can be swapped in, with no resolver bundled by
       default. Keeps the core dependency-free and makes the PSL cost opt-in.
 
+- [ ] **Non-English context enhancement.** wink's English model is the only one bundled,
+      and it is what loses `kayıt` (Turkish) and `st.-nr` (German) — both split apart by an
+      English tokenizer. Presidio has the same shape of problem when `en_core_web_lg` runs
+      over German text, but ships per-language spaCy models as the answer.
+      Options: (a) accept English-only enhancement and document it, (b) load a per-language
+      wink model where one exists, (c) skip lemmatization for non-English text entirely.
+      Note (c) does **not** help here: these are tokenization failures, so surface forms
+      are split the same way. Only (b) addresses the actual cause.
+      Low priority — 2 words out of 340, both in recognizers whose other context words
+      still work.
+
 - [ ] **`ZaIdNumberRecognizer` is time-dependent.** It resolves the birth-date century
       with `date.today().year % 100` and rejects future dates, so its answers change as
       the clock advances. The captured corpus for it has a shelf life; the same applies
@@ -196,10 +215,63 @@ For each stage, in order:
       mismatches. Registry still to come with stage 5.
 - [x] Stage 4a: `LemmaContextAwareEnhancer` algorithm, 133 cases, zero mismatches.
       Takes NLP artifacts as input, so it is proven independently of the lemmatizer.
-- [ ] Stage 4b: **browser lemmatizer** producing `tokens` / `tokens_indices` / `lemmas` /
-      `keywords` to match spaCy. The remaining technical risk, now isolated: with 4a
-      green, any divergence is attributable to the lemmatizer alone. Target data is the
-      recorded spaCy artifacts in `fixtures/context.json`.
+- [x] Stage 4b: **browser lemmatizer** (`src/nlp/wink.ts`) producing `tokens` /
+      `tokensIndices` / `lemmas` / `keywords`. Two gates, both green:
+
+      | gate | measures | result |
+      | --- | --- | --- |
+      | `make lemma-diff` | the 44 corpus cases with a real NLP engine behind them | 44 / 44, incl. 34 / 34 where Presidio changed a score |
+      | `make context-word-diff` | all 541 context words the shipped recognizers declare | 338 / 340 matchable words kept (99.4%) |
+
+      Both gates run every adapter configuration side by side, so each option's
+      contribution is measured rather than asserted:
+
+      | configuration | context words kept |
+      | --- | --- |
+      | wink lemmas alone | 334 / 340 (98.2%) |
+      | `+surface` | 337 / 340 (99.1%) |
+      | `+surface +spacy-stopwords` (default) | 338 / 340 (99.4%) |
+
+      The second gate exists because the first is too narrow — the upstream suite exercises
+      about a dozen distinct context words. `make gen-context-words` renders each declared
+      word into a carrier sentence and records spaCy's artifacts; the TS side runs the same
+      sentence through wink and asks whether the boost still fires. Denominator is 340, not
+      541: 201 context words are multi-token and unmatchable by *any* engine
+      (upstream-findings §4).
+
+      **The two remaining losses are tokenization, not lemmatization:** `kayıt` becomes
+      `kay`/`ı`/`t` and `st.-nr` becomes `st.`/`-`/`nr`. A context word split across tokens
+      can never be a keyword, so no adapter option recovers them — only a per-language
+      model would. (`plz` was a third until spaCy's stopword list replaced wink's; wink
+      lemmatizes it to "please" and then flags that as a stopword.)
+
+      **Second deliberate divergence: spaCy's stopword list, not wink's.** Presidio asks
+      spaCy about each *lemma string*; wink only reports a flag per token, which is the
+      wrong granularity — a surface form and its lemma are different strings and can differ
+      in stopword-ness. `make gen-stopwords` emits spaCy's 326 entries
+      (`src/nlp/stopwords.ts`, ~3 KB) and `isSpacyStopword` reproduces `Lexeme.is_stop`
+      exactly, which is `text.lower() in STOP_WORDS` — verified against the loaded model.
+
+      **First deliberate divergence: `NlpArtifacts.surfaces`.** wink stems
+      harder than spaCy — "routing" becomes "rout", losing `AbaRoutingRecognizer`'s context
+      word. Since matching is substring with the collected word as haystack, a lemma and a
+      surface form each catch words the other misses ("license" matches the *lemma* of
+      "licence"; "routing" matches only the *surface* of "routing"). The adapter supplies
+      both; `addNWords` offers both and charges them one shared budget slot. Worth +3
+      context words and the one corpus case. Artifacts without `surfaces` behave exactly as
+      Presidio does, which is how stage 4a keeps verifying — both directions are pinned in
+      `src/nlp/wink.test.ts`.
+
+      **Browser cost, measured:** ~0.98 MB gzipped for the model (3.8 MB raw, dominated by
+      a 2.9 MB POS model) plus ~39 KB gzipped for wink itself. Init is ~50 ms, all of it
+      model loading. The pipeline is restricted to `['pos']` — the only stage lemmatizing
+      needs — which cuts per-document work but not the download. **A UI must lazy-load
+      this**; it should not sit in the initial bundle.
+
+      **wink-nlp 2.4.0 typing bug, worked around:** `its.lemma`, `its.stopWordFlag` and
+      `its.type` are typed against `RawDocumentData` while `.out()` demands a
+      `TokenItsFunction`, so the documented call does not type-check. Isolated to one cast
+      helper at the library boundary. Candidate upstream report to winkjs.
 
       **Measured 2026-08-13 — neither candidate tokenizes like spaCy:**
 
@@ -230,11 +302,8 @@ For each stage, in order:
       tells us nothing. Measure **outcome agreement** instead: does the score boost fire
       identically? The enhancer only asks whether a recognizer context word appears among
       the keyword-filtered lemmas inside the window, so differing tokenization may still
-      produce identical enhancement. `fixtures/context.json` has before/after scores for
-      all 133 cases; that is the number that matters.
-
-      If neither reaches acceptable outcome agreement, that is a finding about the
-      browser-detection premise itself and should be surfaced, not worked around.
+      produce identical enhancement. *Confirmed by the result above: wink shares almost no
+      tokenization with spaCy and still reproduces 99.1% of the enhancement.*
 - [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
 - [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
       it is currently the only pattern falling back to ASCII-only character classes.

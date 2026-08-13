@@ -1,7 +1,7 @@
 # Upstream findings
 
 Issues discovered in Microsoft Presidio while building the port, at commit `760d6c8`.
-Recorded here because each one constrains the port; the first two are also worth
+Recorded here because each one constrains the port; §2, §3 and §4 are also worth
 reporting upstream.
 
 ---
@@ -85,7 +85,50 @@ JS flags. Behaviour is preserved; the fragility is not inherited.
 
 ---
 
-## 4. Regex compatibility surface (measured)
+## 4. 201 of 541 declared context words can never match
+
+Context words are compared against `NlpArtifacts.keywords`, and keywords are built from
+lemmas — one entry per token, then split on `:`. A keyword is therefore always a single
+token. `LemmaContextAwareEnhancer._find_supportive_word_in_context` asks whether a keyword
+*contains* the context word:
+
+```python
+if context_word in keyword:   # keyword is one token; context_word may not be
+```
+
+So any context word containing a space or a hyphen can never be found, because no
+tokenizer emits it as one token. Measured across the 87 shipped recognizers that declare
+context (`make gen-context-words && make context-word-diff`):
+
+| | |
+| --- | --- |
+| Distinct context words declared | 541 |
+| Matchable — spaCy produces a keyword containing them | 340 |
+| Inert — multi-token, unmatchable by any engine | 201 (37%) |
+
+Examples: `"social insurance number"` (`CaSinRecognizer`), `"australian business number"`
+(`AuAbnRecognizer`), `"kv-nummer"` (`DeBsnrRecognizer`, `DeLanrRecognizer`),
+`"driver's license"` (`UkDrivingLicenceRecognizer` and two others). These read
+as deliberate — someone wrote the phrase intending it to be matched — so the intent and
+the mechanism disagree.
+
+Severity is moderate, not high: no recognizer's context list is *entirely* inert, so every
+one retains some working words. The effect is reduced context sensitivity, not a failure.
+
+Note this applies only to a recognizer's declared `context`. Words passed at call time as
+`additional_context` are appended to the surrounding-words list verbatim and are compared
+the same way, so multi-word entries there are equally inert.
+
+*Possible fixes upstream:* match phrases against the raw surrounding text rather than
+single keywords, or split declared context words on whitespace at registration.
+
+**Port decision:** reproduce the behaviour. It is recorded here because it changes how the
+port must be *evaluated* — 37% of context words failing is the upstream baseline, so a
+browser lemmatizer must be scored against the 340 matchable ones, not all 541.
+
+---
+
+## 5. Regex compatibility surface (measured)
 
 Across the 170 unique patterns in the corpus:
 

@@ -21,6 +21,18 @@ export interface NlpArtifacts {
   lemmas: string[];
   /** Lemmas minus stopwords, punctuation, "-PRON-" and "be", lowercased and `:`-split. */
   keywords: string[];
+  /**
+   * Port extension, absent from Presidio: the surface form of each token, supplied only
+   * when a lemmatizer stems more aggressively than spaCy does.
+   *
+   * Context matching is substring with the collected word as the haystack, so a lemma and
+   * a surface form each catch words the other misses -- "license" matches the lemma of
+   * "licence" but not its surface, and "routing" matches the surface of "routing" but not
+   * wink's lemma "rout". Offering both recovers context words that would otherwise be lost
+   * to the browser lemmatizer. Omit it and the enhancer behaves exactly as Presidio does,
+   * which is how the stage 4a corpus keeps verifying.
+   */
+  surfaces?: string[];
 }
 
 export interface ContextEnhancerOptions {
@@ -76,14 +88,21 @@ function addNWords(
   lemmas: string[],
   keywords: string[],
   backward: boolean,
+  surfaces?: string[],
 ): string[] {
   const collected: string[] = [];
   let remaining = nWords + 1;
   let i = index;
   while (i >= 0 && i < lemmas.length && remaining > 0) {
     const lower = lemmas[i].toLowerCase();
-    if (keywords.includes(lower)) {
-      collected.push(lower);
+    const surface = surfaces?.[i]?.toLowerCase();
+    const lemmaHit = keywords.includes(lower);
+    // A surface form is an alternative spelling of the same token, so it shares the
+    // token's budget slot rather than consuming another.
+    const surfaceHit = surface !== undefined && surface !== lower && keywords.includes(surface);
+    if (lemmaHit || surfaceHit) {
+      if (lemmaHit) collected.push(lower);
+      if (surfaceHit) collected.push(surface as string);
       remaining--;
     }
     i = backward ? i - 1 : i + 1;
@@ -103,8 +122,8 @@ function extractSurroundingWords(
   if (index === -1) return [''];
 
   return [
-    ...addNWords(index, prefixCount, artifacts.lemmas, artifacts.keywords, true),
-    ...addNWords(index, suffixCount, artifacts.lemmas, artifacts.keywords, false),
+    ...addNWords(index, prefixCount, artifacts.lemmas, artifacts.keywords, true, artifacts.surfaces),
+    ...addNWords(index, suffixCount, artifacts.lemmas, artifacts.keywords, false, artifacts.surfaces),
   ];
 }
 
