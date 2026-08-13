@@ -5,14 +5,16 @@
  * Cases requiring NLP artifacts are skipped -- those belong to stages 4/5 and cannot
  * pass until the NLP-engine substitute exists.
  *
- * Recognizers that override `analyze` in Python (IbanRecognizer, PhoneRecognizer, ...)
- * are expected to diverge here; they are listed separately rather than counted as
- * failures, since the generic PatternRecognizer path is not what Presidio runs for them.
+ * Recognizers that override `analyze` in Python are routed to their own implementation
+ * when one is registered in `recognizers/index.ts`, so the same gate covers both paths.
+ * The rest are listed separately rather than counted as failures, since the generic
+ * PatternRecognizer path is not what Presidio runs for them.
  */
 
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PatternRecognizer } from '../pattern-recognizer.js';
+import { specializedRecognizerFor } from '../recognizers/index.js';
 import type { Pattern, RecognizerResult } from '../types.js';
 import { validatorsFor } from '../validators/index.js';
 
@@ -98,6 +100,7 @@ export function run(fixturesDir: string): number {
   let mismatched = 0;
   let skippedNlp = 0;
   let skippedOverride = 0;
+  let overridesPorted = 0;
   let skippedUnportable = 0;
 
   const perRecognizer = new Map<string, { ok: number; bad: number }>();
@@ -108,7 +111,8 @@ export function run(fixturesDir: string): number {
     const data: RecognizerFile = JSON.parse(readFileSync(join(dir, file), 'utf8'));
 
     for (const variant of data.variants) {
-      if (!usesGenericAnalyze(variant)) {
+      const specialized = specializedRecognizerFor(data.recognizer);
+      if (!usesGenericAnalyze(variant) && !specialized) {
         skippedOverride += variant.cases.length;
         continue;
       }
@@ -120,7 +124,7 @@ export function run(fixturesDir: string): number {
       const entity = variant.supported_entities[0];
       if (!entity) continue;
 
-      const recognizer = new PatternRecognizer({
+      const options = {
         name: data.recognizer,
         supportedEntity: entity,
         patterns,
@@ -130,7 +134,11 @@ export function run(fixturesDir: string): number {
         supportedLanguage: variant.supported_language ?? 'en',
         globalRegexFlags: (variant.config.global_regex_flags as number) ?? 26,
         config: variant.config,
-      });
+      };
+      // A specialized recognizer is used whenever one is registered, so its own analyze()
+      // is exercised by the same gate rather than a parallel one.
+      const recognizer = specialized ? specialized(options) : new PatternRecognizer(options);
+      if (specialized) overridesPorted += variant.cases.length;
 
       for (const testCase of variant.cases) {
         if (testCase.nlp_artifacts_present) {
@@ -165,7 +173,10 @@ export function run(fixturesDir: string): number {
   console.log(`  agreed              ${agreed}`);
   console.log(`  MISMATCH            ${mismatched}`);
   console.log(`  skipped (nlp)       ${skippedNlp}   stages 4/5`);
-  console.log(`  skipped (overrides) ${skippedOverride}   python overrides analyze()`);
+  console.log(`  skipped (overrides) ${skippedOverride}   python overrides analyze(), not ported yet`);
+  if (overridesPorted) {
+    console.log(`  via override impl   ${overridesPorted}   counted above, ran their own analyze()`);
+  }
   console.log(`  skipped (test-only) ${skippedUnportable}   validator defined in presidio's test suite`);
 
   const failing = [...perRecognizer.entries()]

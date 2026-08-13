@@ -1,7 +1,7 @@
 # Upstream findings
 
 Issues discovered in Microsoft Presidio while building the port, at commit `760d6c8`.
-Recorded here because each one constrains the port; §2, §3 and §4 are also worth
+Recorded here because each one constrains the port; §2, §3, §4 and §5 are also worth
 reporting upstream.
 
 ---
@@ -128,7 +128,54 @@ browser lemmatizer must be scored against the 340 matchable ones, not all 541.
 
 ---
 
-## 5. Regex compatibility surface (measured)
+## 5. `IbanRecognizer.__analyze_patterns` has drifted from the method it was copied from
+
+`iban_recognizer.py:139` is a near-copy of `pattern_recognizer.py:214` with the group
+fallback added. Three lines of the original are missing, and one of them is a bug.
+
+**The bug — the explanation keeps a stale score.** `PatternRecognizer` ends its loop with:
+
+```python
+# Update analysis explanation score after validation or invalidation
+description.score = pattern_result.score
+```
+
+The IBAN copy omits it, so a validated IBAN is returned with `score == 1.0` while its own
+`AnalysisExplanation.score` still reads `0.5`. Anything consuming explanations for audit or
+debugging — which is what they are for — sees a number that contradicts the result beside
+it. The corpus records it plainly: `"score": 1.0` alongside `"explanation": {"score": 0.5}`.
+*Fix is one line, and `original_score` already preserves the pre-validation value, so
+nothing is lost by setting it.*
+
+**Two further omissions, currently harmless.** `invalidate_result` is never called, so a
+subclass overriding it would be silently ignored (`IbanRecognizer` does not, so behaviour
+is unchanged today). And `remove_duplicates` is not applied, which is fine only because the
+`break` after the first accepted group already prevents overlapping spans.
+
+**Port decision:** reproduce all three. The stale explanation score is pinned by a test in
+`packages/presidio-wasm/src/recognizers/iban-recognizer.test.ts` so that a later upstream
+fix surfaces as a visible failure rather than silent drift.
+
+### Coverage note: the corpus barely tests the group fallback
+
+The whole reason this method is overridden is trailing-character trimming, and 329 corpus
+cases run through it. Which candidate group actually won:
+
+| winning group | results |
+| --- | --- |
+| 3 (widest, no trimming) | 156 |
+| 2 (trims one token) | 2 |
+| 1 (narrowest) | 0 |
+
+Replacing the entire fallback loop with "validate the full match only" still passes
+**327 of 329** cases. The `None` validation branch is likewise unreachable through
+`analyze()` with default flags, since the outer pattern requires `[A-Z]` and the recognizer
+compiles without `IGNORECASE` — so no corpus result scores below 1.0. Both gaps are covered
+by hand-written tests whose expectations were taken from running Presidio directly.
+
+---
+
+## 6. Regex compatibility surface (measured)
 
 Across the 170 unique patterns in the corpus:
 

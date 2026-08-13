@@ -14,12 +14,12 @@ pnpm --filter presidio-wasm test
 | --- | --- |
 | stage 1 — regex translation | 3550 / 3550 |
 | stage 2 — validators (48 of 49 recognizers) | 1007 agreed, 0 mismatch |
-| stage 3 — `PatternRecognizer` | 1163 agreed, 0 mismatch |
+| stage 3 — `PatternRecognizer` + `IbanRecognizer` | 1492 agreed, 0 mismatch |
 | stage 4a — context enhancer | 133 agreed, 0 mismatch |
 | stage 4b — browser lemmatizer, corpus | 44 / 44 cases, 34 / 34 boost cases |
 | stage 4b — browser lemmatizer, breadth | 338 / 340 context words kept (99.4%) |
 | type-drift | no drift |
-| unit tests | 17 pass |
+| unit tests | 27 pass |
 
 **The browser-detection premise now has a number behind it: a browser lemmatizer
 reproduces Presidio's context enhancement on 99.4% of the context words that work at
@@ -28,12 +28,19 @@ English tokenizer splits apart (`kay`/`ı`/`t`, `st.`/`-`/`nr`). Tokenization fa
 not lemmatization ones, so no adapter tuning will recover them; only a per-language
 model would.
 
-**Next task — `IbanRecognizer.analyze`.** 328 corpus cases, the largest single gap. Its
-validator is already ported and exact, but nothing calls it, so the port currently
-detects no IBANs at all. Then `PhoneRecognizer` via `libphonenumber-js` (110 + 28
-cases), then stage 5 (`AnalyzerEngine`, registry, thresholds, overlap resolution).
+**Next task — `PhoneRecognizer` via `libphonenumber-js`** (110 cases, plus 28 for the two
+ZA subclasses that inherit its override). It is the last recognizer with real corpus
+evidence behind it; the remaining three overrides are NLP-engine recognizers this port
+replaces with GLiNER rather than ports. Then stage 5 (`AnalyzerEngine`, registry,
+thresholds, overlap resolution).
+
+Register it in `src/recognizers/index.ts` — `make recognizer-diff` routes any recognizer
+found there to its own `analyze()`, so no new gate is needed.
 
 Follow the working method below — types → capture → harness → implement — for each.
+And check the corpus actually *discriminates* before trusting a green run: the IBAN
+override scored 329/329 immediately, but a deliberately naive implementation scored
+327/329, so the number alone proved almost nothing about the mechanism.
 
 **Reading order for a cold start:** this file → `README.md` (architecture and corpus
 design) → `docs/upstream-findings.md` (Presidio bugs).
@@ -81,6 +88,17 @@ Found while porting; each is independently useful to upstream regardless of this
       characters, shifting every digit's parity and failing every prefixed DEA number).
       *Fix: rename to `__dea_checksum` and document the algorithm. Low risk — the method
       is private and has one caller.*
+
+- [ ] **`IbanRecognizer.__analyze_patterns` drops `description.score = pattern_result.score`.**
+      It is a near-copy of `PatternRecognizer.__analyze_patterns` with the group fallback
+      added, and omits the base class's final explanation-score update. A validated IBAN is
+      returned with `score == 1.0` while its own `AnalysisExplanation.score` still reads
+      `0.5` — visible in the corpus. Explanations exist for audit and debugging, so one
+      contradicting its own result is a real defect.
+      *Fix is one line; `original_score` already preserves the pre-validation value.*
+      Also omitted, currently harmless: `invalidate_result` is never called (a subclass
+      overriding it would be silently ignored), and `remove_duplicates` is not applied.
+      Detail in upstream-findings §5.
 
 - [ ] **201 of 541 declared context words can never match.** Keywords are single tokens,
       and `_find_supportive_word_in_context` asks `context_word in keyword`, so any context
@@ -304,19 +322,36 @@ For each stage, in order:
       the keyword-filtered lemmas inside the window, so differing tokenization may still
       produce identical enhancement. *Confirmed by the result above: wink shares almost no
       tokenization with spaCy and still reproduces 99.1% of the enhancement.*
+- [x] `IbanRecognizer.analyze` — the group-fallback override, 329 cases, zero mismatches.
+      Routed through `make recognizer-diff` via `src/recognizers/index.ts` rather than a
+      separate gate, so future overrides slot in the same way.
+
+      **The green run proved less than it looked.** A deliberately naive implementation —
+      validate the full match, no group fallback at all — still passes 327 / 329. Which
+      candidate group actually wins: group 3 on 156 results, group 2 on 2, group 1 on
+      **none**. The `None` validation branch is unreachable through `analyze()` with
+      default flags, since the pattern needs `[A-Z]` and the recognizer compiles without
+      IGNORECASE, so no corpus result scores below 1.0.
+      Both gaps are now pinned in `src/recognizers/iban-recognizer.test.ts`, with every
+      expectation taken from running real Presidio rather than derived from the port.
+
+      Three divergences from `PatternRecognizer` reproduced deliberately: no
+      `invalidate_result`, no `remove_duplicates`, and the explanation keeps its
+      pre-validation score. The last is an upstream defect — see above and §5.
 - [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
 - [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
       it is currently the only pattern falling back to ASCII-only character classes.
 
 ## Coverage gaps — recognizers with zero conformance evidence
 
-These 8 override `analyze()` in Python, so the generic `PatternRecognizer` path is not
-what Presidio runs for them. They are **unported, not merely unverified**: right now the
-port would produce nothing for these entity types. 509 corpus cases sit behind them.
+These override `analyze()` in Python, so the generic `PatternRecognizer` path is not what
+Presidio runs for them — they are **unported, not merely unverified**, and until ported the
+port produces nothing for their entity types. `IbanRecognizer` is now done; 180 cases
+remain, of which 138 are real gaps.
 
 | Recognizer | Cases | Why it overrides | Circle back? |
 | --- | --- | --- | --- |
-| `IbanRecognizer` | 328 | Custom `__analyze_patterns` with false-positive trimming | **Yes — highest priority.** Its *validator* is ported and verified (420 stage-2 cases), but without the custom analyze there is no IBAN detection at all |
+| ~~`IbanRecognizer`~~ | ~~329~~ | Custom `__analyze_patterns` with false-positive trimming | **Done** — `src/recognizers/iban-recognizer.ts`, 329 / 329 |
 | `PhoneRecognizer` | 110 | Delegates to the `phonenumbers` library | **Yes** — needs `libphonenumber-js`, already identified as the one external dep in the pattern layer |
 | `ZaTelephoneNumberRecognizer` | 14 | Inherits `ZaPhoneNumberRecognizer` | Yes, falls out of PhoneRecognizer |
 | `ZaMobileNumberRecognizer` | 14 | Inherits `ZaPhoneNumberRecognizer` | Yes, falls out of PhoneRecognizer |
@@ -325,8 +360,8 @@ port would produce nothing for these entity types. 509 corpus cases sit behind t
 | `MedicalNERRecognizer` | 7 | NLP engine recognizer | No — replaced |
 | `ConcreteLMRecognizer` | 3 | LLM recognizer | No — becomes the provider interface |
 
-So ~466 of the 509 are real gaps (IBAN + phones); ~42 are recognizers this port replaces
-by design. Every other recognizer with patterns is fully verified.
+So 138 of the remaining 180 are real gaps (the phone recognizers); 42 are recognizers this
+port replaces by design. Every other recognizer with patterns is fully verified.
 
 ## Corpus
 

@@ -47,7 +47,7 @@ function escapeRegex(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\\-#&~]/g, '\\$&');
 }
 
-function buildExplanation(
+export function buildExplanation(
   recognizerName: string,
   pattern: Pattern,
   validationResult: ValidationResult,

@@ -4,7 +4,8 @@ A TypeScript/WASM port of [Microsoft Presidio](https://github.com/microsoft/pres
 analyzer, so PII detection can run **in the browser** — the document never leaves the machine.
 
 Status: **stages 1–4 ported and verified against Presidio.** Regex matching, checksum
-validation, and scored recognizer results reproduce upstream behaviour case for case. Context
+validation, and scored recognizer results — including `IbanRecognizer`'s custom
+`analyze()` — reproduce upstream behaviour case for case. Context
 enhancement does too, including the browser lemmatizer that replaces spaCy: it keeps 338 of the
 340 context words that are matchable at all upstream. The analyzer engine (stage 5) is next.
 
@@ -128,6 +129,7 @@ ports — and to spaCy models that are not installed.
 | 2 | Regex translation layer (stage 1) | done — 3549 / 3549 |
 | 3 | Checksum + structural validators (stage 2), 48 of 49 recognizers | done — 1006, 0 mismatch |
 | 4 | `PatternRecognizer`: regex + validation + scoring (stage 3) | done — 1163, 0 mismatch |
+| 4b | `IbanRecognizer.analyze`: the first `analyze()` override | done — 329, 0 mismatch |
 | 5 | `LemmaContextAwareEnhancer` (stage 4a) | done — 133, 0 mismatch |
 | 6 | Browser lemmatizer replacing spaCy (stage 4b) | done — 44 / 44 cases, 338 / 340 context words |
 | 7 | `AnalyzerEngine`: registry, thresholds, overlap resolution (stage 5) | next |
