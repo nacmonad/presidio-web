@@ -1,6 +1,51 @@
 # TODO
 
-Tracking file. Detail for the upstream items lives in [docs/upstream-findings.md](docs/upstream-findings.md).
+## ▶ Resume here
+
+**State:** stages 1–4a ported and verified exact. Tree clean, submodule clean, corpus
+deterministic. Everything below is reproducible from the repo — no context needed.
+
+```bash
+make regex-diff validation-diff recognizer-diff context-diff type-drift
+pnpm --filter presidio-wasm test
+```
+
+| gate | result |
+| --- | --- |
+| stage 1 — regex translation | 3550 / 3550 |
+| stage 2 — validators (48 of 49 recognizers) | 1007 agreed, 0 mismatch |
+| stage 3 — `PatternRecognizer` | 1163 agreed, 0 mismatch |
+| stage 4a — context enhancer | 133 agreed, 0 mismatch |
+| type-drift | no drift |
+| unit tests | 9 pass |
+
+**Next task — stage 4b, browser lemmatizer. Decision made: use `wink-nlp`.**
+
+Follow the working method below (types → capture → harness → implement). Concretely:
+
+1. `NlpArtifacts` already exists in `src/context-enhancer.ts` and passes `type-drift`.
+   No new types needed unless wink's output needs a wrapper.
+2. Capture is already complete — `fixtures/context.json` has spaCy's `tokens`,
+   `tokens_indices`, `lemmas`, `keywords` plus before/after scores for 133 cases.
+3. **Write the harness before the adapter.** It must measure **outcome agreement**
+   (does the score boost fire identically?), *not* token agreement — the two libraries
+   provably do not tokenize like spaCy, so token comparison fails for both and tells us
+   nothing. Reuse `enhanceUsingContext`, substituting wink-derived artifacts for the
+   recorded spaCy ones, and diff the resulting scores against `after`.
+4. Then write the wink adapter: `its.lemma` → lemmas, `its.span` → tokensIndices,
+   `its.stopWordFlag` (+ punctuation, `-PRON-`, `be`, lowercase, `:`-split) → keywords.
+
+If outcome agreement is poor, that is a finding about the browser-detection premise
+itself — surface it rather than tuning around it.
+
+**After 4b, in priority order:** `IbanRecognizer.analyze` (328 cases, highest — its
+validator is exact but nothing calls it, so there is no IBAN detection at all), then
+`PhoneRecognizer` via `libphonenumber-js` (110 + 28), then stage 5 (`AnalyzerEngine`).
+
+**Reading order for a cold start:** this file → `README.md` (architecture and corpus
+design) → `docs/upstream-findings.md` (Presidio bugs).
+
+Detail for the upstream items lives in [docs/upstream-findings.md](docs/upstream-findings.md).
 
 ## Upstream PR candidates (microsoft/presidio)
 
@@ -53,9 +98,20 @@ Not upstream-worthy, recorded for context: Presidio imports `regex` rather than 
 The point of this port is that **as much as possible runs in the client's browser**. That
 constrains what the surrounding product can do, so record it here rather than rediscover it.
 
-- [ ] **GLiNER via ONNX Runtime Web** is the other half of browser-side detection, and is
-      independently useful — same argument as this package: a browser-native PII NER model
-      has an audience well beyond one product.
+- [ ] **GLiNER via ONNX Runtime Web** is the other half of browser-side detection.
+      **Candidate found: [`@lmoe/gliner-onnx`](https://www.npmjs.com/package/@lmoe/gliner-onnx)**
+      — MIT, 181.6 kB unpacked, supports GLiNER 1 + 2 for NER and text classification.
+      Depends on `@huggingface/transformers` ^3 and `@huggingface/hub` ^1, so the 181 kB is
+      the wrapper only; the real cost is transformers.js + ONNX Runtime Web + model weights.
+      Using it would save building our own wrapper — evaluate rather than assume:
+      - [ ] Does it run in-browser (transformers.js v3 does WASM/WebGPU, but verify)?
+      - [ ] Does it load `knowledgator/gliner-pii-edge-v1.0` specifically?
+      - [ ] Real bundle + model download cost, measured, not from the package page.
+      - [ ] Recall against a PII benchmark — the point is detection quality, not just that
+            it runs.
+      **Maturity risk to weigh:** v0.1.0, a single published release, one maintainer, no
+      update in ~6 months. Fine to build on, but it is a dependency to be able to replace,
+      so keep it behind the `Detector` interface rather than calling it directly.
 - [ ] **TEE/LLM inference stays optional.** It is the only component with marginal cost and
       the only one that can be metered, which makes it the natural paid tier. It is also the
       only component where data leaves the machine, so it must be opt-in and visibly so.
@@ -165,7 +221,7 @@ For each stage, in order:
       | stopwords | yes (`its.stopWordFlag`) | via tags, indirect |
       | offsets | yes (`its.span`) | yes (`.json({offset:true})`), verified |
 
-      Lean **wink-nlp**: its API maps 1:1 onto the four `NlpArtifacts` fields, where
+      **Decided: `wink-nlp`.** Its API maps 1:1 onto the four `NlpArtifacts` fields, where
       compromise would need a lemmatizer built on POS transforms — new logic to get wrong.
       (Correction to an earlier note in this file: wink-nlp is not ~200 KB. The library is
       772 KB; the model it requires is 3.8 MB unpacked.)
