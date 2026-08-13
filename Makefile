@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff lemma-diff context-word-diff gen-context-words gen-stopwords engine-diff type-drift
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff lemma-diff context-word-diff gen-context-words gen-stopwords engine-diff gliner-models gliner-bench type-drift
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -83,6 +83,22 @@ context-word-diff:
 engine-diff:
 	@pnpm --filter presidio-wasm build >/dev/null
 	@node packages/presidio-wasm/dist/conformance/engine-diff.js
+
+## Download GLiNER weights (~220 MB, gitignored). Apache-2.0.
+gliner-models:
+	@mkdir -p models/gliner-pii-edge-v1.0/onnx
+	@cd models/gliner-pii-edge-v1.0 && \
+		B=https://huggingface.co/knowledgator/gliner-pii-edge-v1.0/resolve/main && \
+		for f in gliner_config.json special_tokens_map.json tokenizer.json tokenizer_config.json; do \
+			test -s $$f || curl -sL -o $$f "$$B/$$f"; done && \
+		test -s onnx/model_quint8.onnx || curl -sL -o onnx/model_quint8.onnx "$$B/onnx/model_quint8.onnx" && \
+		test -s onnx/model.onnx || curl -sL -o onnx/model.onnx "$$B/onnx/model.onnx"
+	@du -h models/gliner-pii-edge-v1.0/onnx/*.onnx
+
+## Measure quantized vs full-precision GLiNER recall.
+gliner-bench:
+	@pnpm --filter presidio-wasm build >/dev/null
+	@node packages/presidio-wasm/bench/gliner.mjs
 
 ## Fail if a Python struct has a field our TS types lack.
 type-drift:

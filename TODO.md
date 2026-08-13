@@ -175,12 +175,45 @@ constrains what the surrounding product can do, so record it here rather than re
       cache-backed opt-in — never part of an initial page load, and worth a visible
       progress affordance in any UI.
 
-      Remaining to verify once a runtime exists:
-      - [ ] Does `AutoModel` under transformers.js load this repo in-browser? Its `onnx/`
-            subfolder follows the transformers.js convention, which is promising.
-      - [ ] quint8 recall against a PII benchmark versus fp32 — 43.7 MB is only worth it
-            if quantization does not gut recall.
-      - [ ] WASM vs WebGPU throughput on realistic document sizes.
+      **Ported instead: `src/nlp/gliner.ts`.** Runs, verified against both precisions.
+      The session, tokenizer and tensor factory are all injected, so it holds no reference
+      to a filesystem or a backend and the same code runs under `onnxruntime-web` in a
+      browser and `onnxruntime-node` in tests.
+
+      **This model is token-level GLiNER**, which is a second and independent reason
+      gliner-onnx could never have driven it: the graph takes
+      `input_ids, attention_mask, words_mask, text_lengths` and returns one `logits`
+      tensor of `[batch, words, labels, 3]`. There is no `span_idx`/`span_mask`, so a
+      span-mode decoder has nothing to feed.
+
+      The three channels are **start, end, inside**, identified by running the model rather
+      than guessing: on "1600 Pennsylvania Avenue Northwest Washington", channel 0 fires
+      only on "1600" (0.887), channel 1 only on "Washington" (0.846), and channel 2 across
+      all five words (~0.95). A span therefore scores as its weakest link,
+      `min(start[i], end[j], inside[i..j])`.
+
+      **Quantization is expensive here — `make gliner-bench`:**
+
+      | precision | download | label recall | avg |
+      | --- | --- | --- | --- |
+      | quint8 | 43.7 MB | **6 / 13** | 10 ms/doc |
+      | fp32 | 172.7 MB | **10 / 13** | 18 ms/doc |
+
+      quint8 loses names, credit cards, and international phone numbers that fp32 finds —
+      about 31 points of recall for a 4x smaller download. **Do not ship quint8 on this
+      evidence.** Caveat: 8 sentences and 13 labels, scored on whether the label was found
+      at all, not on span boundaries. Enough to reject a precision, not to accept one.
+
+      - [ ] **Measure fp16 (86.6 MB)** — the untested middle, and now the most valuable
+            single measurement. Not yet downloaded.
+      - [ ] Build a real PII benchmark before trusting any of these numbers.
+      - [ ] **Span boundaries are loose**: whitespace splitting keeps punctuation attached,
+            so spans come back as `"078-05-1120."` and
+            `"1600 Pennsylvania Avenue Northwest, and"`. Faithful to GLiNER's own splitter,
+            but wrong for redaction — needs boundary trimming before it reaches a UI.
+      - [ ] Wire it in behind the `Detector` interface and into `RecognizerRegistry`, so it
+            fills the `SpacyRecognizer` slot and unblocks the 31 skipped engine cases.
+      - [ ] WASM vs WebGPU throughput in an actual browser; timings above are Node.
 
 - [ ] **TEE/LLM inference stays optional.** It is the only component with marginal cost and
       the only one that can be metered, which makes it the natural paid tier. It is also the
