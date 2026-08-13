@@ -2,7 +2,7 @@
 
 Issues discovered in Microsoft Presidio while building the port, at commit `760d6c8`.
 Recorded here because each one constrains the port; §2, §3, §4 and §5 are also worth
-reporting upstream.
+reporting upstream. A final section records findings in the libraries this port depends on.
 
 ---
 
@@ -198,3 +198,58 @@ module but ASCII-only in JavaScript without the `u` flag. Since dropping `u` is 
 §2's malformed pattern parse, the two requirements conflict. This will show up as corpus
 failures on non-ASCII recognizers (German, Italian, Spanish, Portuguese, Thai, Korean) and
 must be resolved per-pattern rather than globally.
+
+---
+
+## Findings in libraries this port depends on
+
+Not Presidio issues, but they shape the port and are worth reporting to their own projects.
+
+### `libphonenumber-js` — `VALID` leniency omits `isNationalPrefixPresentIfRequired`
+
+Google defines `Leniency.VALID` as two checks: the number is valid, **and** a number written
+in national format carries its national prefix when one is normally written for numbers of
+that type. `source/findNumbers/Leniency.js` implements only the first:
+
+```js
+// Skipped for simplicity.
+// return isNationalPrefixPresentIfRequired(phoneNumber, { defaultCountry, metadata })
+return true
+```
+
+The consequence is over-detection against python-phonenumbers. Measured on Presidio's own
+corpus, five cases differ — `"9171234567"` is accepted as a Philippine mobile though PH
+writes the "0" prefix, and the fragment `"5552606"` is accepted as a German landline.
+For a PII tool the failure mode is at least the safe direction (redact more), but it is a
+divergence, so the check is reimplemented in `src/recognizers/phone-recognizer.ts`.
+
+Two reasons it cannot simply be re-enabled:
+
+1. **It reads a field that is never populated.** The function ends with
+   `return Boolean(phoneNumber.nationalPrefix)`, and no parsing path in this version sets
+   `nationalPrefix` — so re-enabling it would reject every national-format number. The port
+   tests the raw matched text instead.
+2. **It reads the optional-prefix flag from the wrong level.** It asks
+   `metadata.numberingPlan.nationalPrefixIsOptionalWhenFormattingInNationalFormat()`, but
+   Google reads `national_prefix_optional_when_formatting` from the *matching number
+   format*. The two differ, and the difference is load-bearing: Turkey and the Philippines
+   have identical numbering-plan metadata — national prefix `0`, same
+   `nationalPrefixForParsing` — yet Presidio accepts `"2121234567"` (TR) and rejects
+   `"9171234567"` (PH), because TR's matching format marks the prefix optional and PH's does
+   not. Reading the plan-level flag cannot tell them apart; it cost 7 corpus cases here
+   before being corrected.
+
+### `libphonenumber-js` — `PhoneNumberMatcher` rejects two leniency levels it implements
+
+`Leniency.js` defines `STRICT_GROUPING` and `EXACT_GROUPING`, but the `PhoneNumberMatcher`
+constructor validates against `POSSIBLE` and `VALID` only and throws for the other two.
+Presidio exposes leniency as an integer 0–3 and its tests exercise all four, so 4 corpus
+cases cannot be reproduced. The port raises an explicit error for those levels rather than
+silently downgrading to `VALID`, which would return more matches with nothing to say why.
+
+### `wink-nlp` 2.4.0 — `its.lemma` cannot be passed to `.out()`
+
+`its.lemma`, `its.stopWordFlag` and `its.type` are typed against `RawDocumentData` while
+`.out()` requires a `TokenItsFunction`, so the documented call does not type-check. Runtime
+behaviour is correct; only the types are wrong. Worked around with a single cast helper at
+the library boundary in `src/nlp/wink.ts`.

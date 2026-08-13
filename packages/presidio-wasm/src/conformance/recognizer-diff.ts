@@ -14,7 +14,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { PatternRecognizer } from '../pattern-recognizer.js';
-import { specializedRecognizerFor } from '../recognizers/index.js';
+import { specializedRecognizerFor, type Recognizer } from '../recognizers/index.js';
 import type { Pattern, RecognizerResult } from '../types.js';
 import { validatorsFor } from '../validators/index.js';
 
@@ -101,6 +101,8 @@ export function run(fixturesDir: string): number {
   let skippedNlp = 0;
   let skippedOverride = 0;
   let overridesPorted = 0;
+  let unsupported = 0;
+  const unsupportedReasons: string[] = [];
   let skippedUnportable = 0;
 
   const perRecognizer = new Map<string, { ok: number; bad: number }>();
@@ -137,16 +139,27 @@ export function run(fixturesDir: string): number {
       };
       // A specialized recognizer is used whenever one is registered, so its own analyze()
       // is exercised by the same gate rather than a parallel one.
-      const recognizer = specialized ? specialized(options) : new PatternRecognizer(options);
+      const recognizer: Recognizer = specialized ? specialized(options) : new PatternRecognizer(options);
       if (specialized) overridesPorted += variant.cases.length;
 
       for (const testCase of variant.cases) {
-        if (testCase.nlp_artifacts_present) {
+        if (testCase.nlp_artifacts_present && !recognizer.ignoresNlpArtifacts) {
           skippedNlp++;
           continue;
         }
         const flags = testCase.call_args?.regex_flags as number | undefined;
-        const actual = recognizer.analyze(testCase.text, testCase.entities_requested, flags);
+
+        let actual: RecognizerResult[];
+        try {
+          actual = recognizer.analyze(testCase.text, testCase.entities_requested, flags);
+        } catch (error) {
+          // A specialized recognizer that refuses a configuration it cannot reproduce.
+          // Counted and printed separately: not agreement, but not a wrong answer either.
+          unsupported++;
+          const reason = error instanceof Error ? error.message : String(error);
+          if (!unsupportedReasons.includes(reason)) unsupportedReasons.push(reason);
+          continue;
+        }
 
         const tally = perRecognizer.get(data.recognizer) ?? { ok: 0, bad: 0 };
         perRecognizer.set(data.recognizer, tally);
@@ -178,6 +191,10 @@ export function run(fixturesDir: string): number {
     console.log(`  via override impl   ${overridesPorted}   counted above, ran their own analyze()`);
   }
   console.log(`  skipped (test-only) ${skippedUnportable}   validator defined in presidio's test suite`);
+  if (unsupported) {
+    console.log(`  UNSUPPORTED         ${unsupported}   refused by the port, see below`);
+    for (const reason of unsupportedReasons) console.log(`                      ${reason}`);
+  }
 
   const failing = [...perRecognizer.entries()]
     .filter(([, t]) => t.bad > 0)

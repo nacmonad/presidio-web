@@ -22,6 +22,7 @@
     "typescript": "^5.7.0"
   },
   "dependencies": {
+    "libphonenumber-js": "^1.13.10",
     "wink-eng-lite-web-model": "^1.8.1",
     "wink-nlp": "^2.4.0"
   }

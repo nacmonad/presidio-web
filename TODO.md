@@ -14,12 +14,12 @@ pnpm --filter presidio-wasm test
 | --- | --- |
 | stage 1 — regex translation | 3550 / 3550 |
 | stage 2 — validators (48 of 49 recognizers) | 1007 agreed, 0 mismatch |
-| stage 3 — `PatternRecognizer` + `IbanRecognizer` | 1492 agreed, 0 mismatch |
+| stage 3 — `PatternRecognizer` + IBAN + phones | 1626 agreed, 0 mismatch, 4 unsupported |
 | stage 4a — context enhancer | 133 agreed, 0 mismatch |
 | stage 4b — browser lemmatizer, corpus | 44 / 44 cases, 34 / 34 boost cases |
 | stage 4b — browser lemmatizer, breadth | 338 / 340 context words kept (99.4%) |
 | type-drift | no drift |
-| unit tests | 27 pass |
+| unit tests | 37 pass |
 
 **The browser-detection premise now has a number behind it: a browser lemmatizer
 reproduces Presidio's context enhancement on 99.4% of the context words that work at
@@ -28,19 +28,20 @@ English tokenizer splits apart (`kay`/`ı`/`t`, `st.`/`-`/`nr`). Tokenization fa
 not lemmatization ones, so no adapter tuning will recover them; only a per-language
 model would.
 
-**Next task — `PhoneRecognizer` via `libphonenumber-js`** (110 cases, plus 28 for the two
-ZA subclasses that inherit its override). It is the last recognizer with real corpus
-evidence behind it; the remaining three overrides are NLP-engine recognizers this port
-replaces with GLiNER rather than ports. Then stage 5 (`AnalyzerEngine`, registry,
-thresholds, overlap resolution).
+**Every recognizer with corpus evidence is now ported.** The three remaining `analyze()`
+overrides are NLP-engine recognizers (`SpacyRecognizer`, `HuggingFaceNerRecognizer`,
+`MedicalNERRecognizer`, 39 cases) that GLiNER replaces, plus `ConcreteLMRecognizer` (3),
+which becomes the LLM provider interface.
 
-Register it in `src/recognizers/index.ts` — `make recognizer-diff` routes any recognizer
-found there to its own `analyze()`, so no new gate is needed.
+**Next task — stage 5: `AnalyzerEngine`.** Registry, entity filtering, score thresholds,
+allow-lists, and overlap resolution across recognizers. `fixtures/engine.json` has 71
+full-pipeline cases; with stages 1–4b green, this is the last piece before end-to-end.
 
-Follow the working method below — types → capture → harness → implement — for each.
+Follow the working method below — types → capture → harness → implement.
 And check the corpus actually *discriminates* before trusting a green run: the IBAN
-override scored 329/329 immediately, but a deliberately naive implementation scored
-327/329, so the number alone proved almost nothing about the mechanism.
+override scored 329/329 immediately, yet a deliberately naive implementation scored
+327/329, so the number alone proved almost nothing about the mechanism. The phone corpus
+by contrast is sharp — it caught two distinct bugs worth 5 and 7 cases.
 
 **Reading order for a cold start:** this file → `README.md` (architecture and corpus
 design) → `docs/upstream-findings.md` (Presidio bugs).
@@ -110,10 +111,13 @@ Found while porting; each is independently useful to upstream regardless of this
       *Fix: match phrases against the raw surrounding text, or split declared context
       words on whitespace at registration. Detail in upstream-findings §4.*
 
-Also found, but against winkjs rather than Presidio: **wink-nlp 2.4.0 types `its.lemma`,
-`its.stopWordFlag` and `its.type` against `RawDocumentData` while `.out()` requires a
-`TokenItsFunction`**, so the documented call cannot type-check. Worked around with one
-cast helper in `src/nlp/wink.ts`.
+Findings against libraries this port depends on rather than Presidio — two in
+`libphonenumber-js` (its `VALID` leniency skips
+`isNationalPrefixPresentIfRequired`; its `PhoneNumberMatcher` rejects two leniency levels
+it implements) and one in `wink-nlp` (`its.lemma` cannot be passed to `.out()` under its
+own types) — are written up in the last section of
+[docs/upstream-findings.md](docs/upstream-findings.md). Each is worth reporting to its own
+project.
 
 Not upstream-worthy, recorded for context: Presidio imports `regex` rather than stdlib
 `re` (`pattern.py:4`, `pattern_recognizer.py:6`). Deliberate — it needs
@@ -338,6 +342,36 @@ For each stage, in order:
       Three divergences from `PatternRecognizer` reproduced deliberately: no
       `invalidate_result`, no `remove_duplicates`, and the explanation keeps its
       pre-validation score. The last is an upstream defect — see above and §5.
+- [x] `PhoneRecognizer` + the two ZA subclasses via `libphonenumber-js` — 134 of 138 cases,
+      0 mismatches, 4 refused explicitly.
+
+      Presidio delegates to python-phonenumbers' `PhoneNumberMatcher`;
+      `libphonenumber-js` is a re-implementation against the same metadata, and the
+      **metadata is only 156 KB raw / 39 KB gzipped** (`max` bundle, needed because the ZA
+      subclasses classify by number type). Library code adds ~140 KB gzipped. Cheap next to
+      the wink model, and it makes phone detection fully browser-side.
+
+      The corpus proved sharply discriminating here — two separate bugs, both real:
+
+      | bug | cost | cause |
+      | --- | --- | --- |
+      | missing `isNationalPrefixPresentIfRequired` | 5 cases | libphonenumber-js's `VALID` leniency skips Google's second check, so "9171234567" passes as a PH mobile without its "0" |
+      | flag read at plan level, not format level | 7 cases | `national_prefix_optional_when_formatting` belongs to the matching *format*; TR and PH have identical plan metadata but Presidio accepts TR without a prefix and rejects PH |
+
+      The second only surfaced *because* fixing the first broke Turkey — worth remembering
+      as an argument for re-running the whole gate after every change, not just the cases
+      a fix targets.
+
+      **4 cases unsupported, and they fail loudly.** Leniency 2/3 (`STRICT_GROUPING`,
+      `EXACT_GROUPING`) exist in libphonenumber-js's `Leniency.js` but its
+      `PhoneNumberMatcher` constructor rejects them. Silently downgrading to `VALID` would
+      over-detect with nothing to indicate why, so the port throws; the gate reports them
+      under `UNSUPPORTED` rather than counting them as agreement. Detail in
+      upstream-findings.
+
+      The gate also had to stop skipping NLP-bearing cases for these recognizers —
+      Presidio threads `nlp_artifacts` through `PhoneRecognizer.analyze` without ever
+      reading it, so skipping them discarded 26 cases of real evidence for no reason.
 - [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
 - [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
       it is currently the only pattern falling back to ASCII-only character classes.
@@ -345,23 +379,23 @@ For each stage, in order:
 ## Coverage gaps — recognizers with zero conformance evidence
 
 These override `analyze()` in Python, so the generic `PatternRecognizer` path is not what
-Presidio runs for them — they are **unported, not merely unverified**, and until ported the
-port produces nothing for their entity types. `IbanRecognizer` is now done; 180 cases
-remain, of which 138 are real gaps.
+Presidio runs for them. All the ones with real corpus evidence are now ported. The 42 cases
+that remain belong to recognizers this port replaces by design rather than ports.
 
 | Recognizer | Cases | Why it overrides | Circle back? |
 | --- | --- | --- | --- |
 | ~~`IbanRecognizer`~~ | ~~329~~ | Custom `__analyze_patterns` with false-positive trimming | **Done** — `src/recognizers/iban-recognizer.ts`, 329 / 329 |
-| `PhoneRecognizer` | 110 | Delegates to the `phonenumbers` library | **Yes** — needs `libphonenumber-js`, already identified as the one external dep in the pattern layer |
-| `ZaTelephoneNumberRecognizer` | 14 | Inherits `ZaPhoneNumberRecognizer` | Yes, falls out of PhoneRecognizer |
-| `ZaMobileNumberRecognizer` | 14 | Inherits `ZaPhoneNumberRecognizer` | Yes, falls out of PhoneRecognizer |
+| ~~`PhoneRecognizer`~~ | ~~110~~ | Delegates to the `phonenumbers` library | **Done** — `libphonenumber-js`, 106 / 110 (4 unsupported leniency levels) |
+| ~~`ZaTelephoneNumberRecognizer`~~ | ~~14~~ | Inherits `ZaPhoneNumberRecognizer` | **Done** — 14 / 14 |
+| ~~`ZaMobileNumberRecognizer`~~ | ~~14~~ | Inherits `ZaPhoneNumberRecognizer` | **Done** — 14 / 14 |
 | `SpacyRecognizer` | 17 | NLP engine recognizer | No — replaced by GLiNER/ONNX |
 | `HuggingFaceNerRecognizer` | 15 | NLP engine recognizer | No — replaced |
 | `MedicalNERRecognizer` | 7 | NLP engine recognizer | No — replaced |
 | `ConcreteLMRecognizer` | 3 | LLM recognizer | No — becomes the provider interface |
 
-So 138 of the remaining 180 are real gaps (the phone recognizers); 42 are recognizers this
-port replaces by design. Every other recognizer with patterns is fully verified.
+Nothing with corpus evidence is outstanding. The remaining 42 cases sit behind the three
+NLP-engine recognizers GLiNER replaces and the one LLM recognizer that becomes a provider
+interface. Every recognizer with patterns is fully verified.
 
 ## Corpus
 
