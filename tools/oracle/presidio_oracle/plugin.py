@@ -333,6 +333,30 @@ def _wrap_enhancer(cls: type) -> None:
     original = cls.__dict__["enhance_using_context"]
 
     def enhance_using_context(self, text, raw_results, nlp_artifacts, recognizers, *args, **kwargs):
+        # Capture before the call: enhance_using_context deep-copies its input, but the
+        # recognizer lookup it performs is not reconstructible from the output alone.
+        by_id = {r.id: r for r in (recognizers or [])}
+        result_contexts = []
+        for r in raw_results or []:
+            metadata = getattr(r, "recognition_metadata", None) or {}
+            recognizer = by_id.get(metadata.get("recognizer_identifier"))
+            result_contexts.append(
+                {
+                    "recognizer": metadata.get("recognizer_name"),
+                    # None means "no recognizer matched" -- the enhancer skips those,
+                    # which is different from a recognizer with an empty context list.
+                    #
+                    # NOT sorted: _find_supportive_word_in_context returns the *first*
+                    # match in declared order, so the order is semantically load-bearing.
+                    # Sorting it makes CreditCardRecognizer report "card" where Presidio
+                    # reports "credit" -- same score, different explanation.
+                    "context": list(getattr(recognizer, "context", None) or [])
+                    if recognizer is not None
+                    else None,
+                    "already_boosted": bool(metadata.get("is_score_enhanced_by_context")),
+                }
+            )
+
         results = original(self, text, raw_results, nlp_artifacts, recognizers, *args, **kwargs)
         if isinstance(text, str):
             _emit(
@@ -340,7 +364,14 @@ def _wrap_enhancer(cls: type) -> None:
                     "kind": "context",
                     "enhancer": type(self).__name__,
                     "text": text,
+                    "config": {
+                        k: v
+                        for k, v in vars(self).items()
+                        if not k.startswith("_") and _json_safe(v)
+                    },
+                    "result_contexts": result_contexts,
                     "tokens": list(getattr(nlp_artifacts, "tokens", []) or []),
+                    "tokens_indices": list(getattr(nlp_artifacts, "tokens_indices", []) or []),
                     "lemmas": list(getattr(nlp_artifacts, "lemmas", []) or []),
                     "keywords": sorted(getattr(nlp_artifacts, "keywords", []) or []),
                     "additional_context": sorted(kwargs.get("context") or args[0] or [])

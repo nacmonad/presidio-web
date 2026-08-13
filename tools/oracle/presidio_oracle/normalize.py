@@ -160,7 +160,10 @@ def normalize(raw_path: Path, out_dir: Path, presidio_sha: str) -> dict:
                 {
                     "enhancer": rec["enhancer"],
                     "text": rec["text"],
+                    "config": rec.get("config") or {},
+                    "result_contexts": rec.get("result_contexts") or [],
                     "tokens": rec.get("tokens") or [],
+                    "tokens_indices": rec.get("tokens_indices") or [],
                     "lemmas": rec.get("lemmas") or [],
                     "keywords": rec.get("keywords") or [],
                     "additional_context": rec.get("additional_context") or [],

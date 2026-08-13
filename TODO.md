@@ -116,8 +116,14 @@ constrains what the surrounding product can do, so record it here rather than re
       Only `EmailRecognizer` outstanding, pending the PSL decision above.
 - [x] Stage 3: `PatternRecognizer` wiring stages 1–3 together, 1,163 cases, zero
       mismatches. Registry still to come with stage 5.
-- [ ] Stage 4: browser lemmatizer + `LemmaContextAwareEnhancer`. Main technical risk;
-      target data is in `fixtures/context.json`.
+- [x] Stage 4a: `LemmaContextAwareEnhancer` algorithm, 133 cases, zero mismatches.
+      Takes NLP artifacts as input, so it is proven independently of the lemmatizer.
+- [ ] Stage 4b: **browser lemmatizer** producing `tokens` / `tokens_indices` / `lemmas` /
+      `keywords` to match spaCy. The remaining technical risk, now isolated: with 4a
+      green, any divergence is attributable to the lemmatizer alone. Target data is the
+      recorded spaCy artifacts in `fixtures/context.json`. Candidates: `wink-nlp`
+      (~200 KB, has lemmas and offsets) or `compromise`. Measure per-token lemma
+      agreement before wiring it in.
 - [ ] Stage 5: `AnalyzerEngine`, thresholds, allow-lists, overlap resolution.
 - [ ] Decide `u`-flag policy for `UsLicenseRecognizer` once the upstream bug is resolved —
       it is currently the only pattern falling back to ASCII-only character classes.

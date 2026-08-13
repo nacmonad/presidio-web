@@ -731,23 +731,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -763,6 +746,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -775,23 +775,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -807,6 +790,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -819,23 +819,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -851,6 +834,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -863,23 +863,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -895,6 +878,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -1182,23 +1182,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 61,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0.7,
-            "supportive_context_word": "credit",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 42
-        },
-        {
           "end": 87,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -1231,6 +1214,23 @@
           },
           "score": 0.85,
           "start": 11
+        },
+        {
+          "end": 61,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0.7,
+            "supportive_context_word": "credit",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 42
         }
       ],
       "stage": "context",

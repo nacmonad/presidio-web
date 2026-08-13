@@ -5,11 +5,20 @@
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -51,6 +60,13 @@
           "start": 14
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         " ",
@@ -74,6 +90,25 @@
         "-",
         "4932"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc ",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "recognizer": "CreditCardRecognizer"
+        }
+      ],
       "text": " Credit card: 4095-2609-9393-4932",
       "tokens": [
         " ",
@@ -87,6 +122,19 @@
         "9393",
         "-",
         "4932"
+      ],
+      "tokens_indices": [
+        0,
+        1,
+        8,
+        12,
+        14,
+        18,
+        19,
+        23,
+        24,
+        28,
+        29
       ]
     },
     {
@@ -129,32 +177,42 @@
           "start": 14
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "recognizer": "CreditCardRecognizer"
+        }
+      ],
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [
-        {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0.7,
-            "supportive_context_word": "credit",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
         {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
@@ -171,9 +229,7 @@
           },
           "score": 0.75,
           "start": 48
-        }
-      ],
-      "before": [
+        },
         {
           "end": 33,
           "entity_type": "CREDIT_CARD",
@@ -183,14 +239,16 @@
             "pattern_name": "All Credit Cards (weak)",
             "recognizer": "CreditCardRecognizer",
             "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
+            "score_context_improvement": 0.7,
+            "supportive_context_word": "credit",
             "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
             "validation_result": true
           },
           "score": 1.0,
           "start": 14
-        },
+        }
+      ],
+      "before": [
         {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
@@ -207,8 +265,32 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         " ",
@@ -243,6 +325,38 @@
         "425",
         "8829090"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "recognizer": "CreditCardRecognizer"
+        }
+      ],
       "text": " Credit card: 4095-2609-9393-4932,  my phone is 425 8829090",
       "tokens": [
         " ",
@@ -263,17 +377,46 @@
         "is",
         "425",
         "8829090"
+      ],
+      "tokens_indices": [
+        0,
+        1,
+        8,
+        12,
+        14,
+        18,
+        19,
+        23,
+        24,
+        28,
+        29,
+        33,
+        35,
+        36,
+        39,
+        45,
+        48,
+        52
       ]
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "1",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -317,21 +460,47 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "zip"
+          ],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "10023",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "2",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -375,11 +544,34 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "202-555-1234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -421,21 +613,53 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "2121551234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "3",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -443,11 +667,20 @@
       ],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "3",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -455,11 +688,20 @@
       ],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "4",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -501,11 +743,38 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "recognizer": "CreditCardRecognizer"
+        }
+      ],
       "text": "4111111111111111",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -513,11 +782,20 @@
       ],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "A",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -553,6 +831,13 @@
           "start": 50
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "abc"
@@ -560,9 +845,24 @@
       "lemmas": [
         "ABC"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "MockRecognizer1"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "MockRecognizer2"
+        }
+      ],
       "text": "ABC",
       "tokens": [
         "ABC"
+      ],
+      "tokens_indices": [
+        0
       ]
     },
     {
@@ -599,6 +899,13 @@
           "start": 50
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "abc"
@@ -606,9 +913,24 @@
       "lemmas": [
         "ABC"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": true,
+          "context": [],
+          "recognizer": "MockRecognizer"
+        },
+        {
+          "already_boosted": true,
+          "context": [],
+          "recognizer": "MockRecognizer"
+        }
+      ],
       "text": "ABC",
       "tokens": [
         "ABC"
+      ],
+      "tokens_indices": [
+        0
       ]
     },
     {
@@ -653,11 +975,34 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "Call me at 212-124-1244",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -699,11 +1044,34 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "Call me at 2121551234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -745,11 +1113,34 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "Call me at 2352351232",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -793,21 +1184,53 @@
           "start": 14
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "Fax number is 5125125125",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "Hi",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -883,6 +1306,13 @@
           "start": 31
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "cool",
@@ -902,6 +1332,22 @@
         "missile",
         "."
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "cool"
+          ],
+          "recognizer": "PatternRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "fast"
+          ],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "I have a cool rocket and a fast missile.",
       "tokens": [
         "I",
@@ -914,17 +1360,38 @@
         "fast",
         "missile",
         "."
+      ],
+      "tokens_indices": [
+        0,
+        2,
+        7,
+        9,
+        14,
+        21,
+        25,
+        27,
+        32,
+        39
       ]
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "I was born at 1/5/1922",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -966,6 +1433,13 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "ac432223",
@@ -982,6 +1456,13 @@
         "be",
         "ac432223"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "SpacyRecognizer"
+        }
+      ],
       "text": "John Smith drivers license is AC432223",
       "tokens": [
         "John",
@@ -990,6 +1471,14 @@
         "license",
         "is",
         "AC432223"
+      ],
+      "tokens_indices": [
+        0,
+        5,
+        11,
+        19,
+        27,
+        30
       ]
     },
     {
@@ -1032,11 +1521,36 @@
           "start": 30
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "John Smith drivers license is AC432223",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1112,11 +1626,41 @@
           "start": 59
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "John Smith drivers license is AC432223 and his zip code is 10023",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1192,6 +1736,13 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "jones",
@@ -1205,6 +1756,18 @@
         "a",
         "rocket"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "Rocket recognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "SpacyRecognizer"
+        }
+      ],
       "text": "Michael Jones has a rocket",
       "tokens": [
         "Michael",
@@ -1212,6 +1775,13 @@
         "has",
         "a",
         "rocket"
+      ],
+      "tokens_indices": [
+        0,
+        8,
+        14,
+        18,
+        20
       ]
     },
     {
@@ -1288,11 +1858,41 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "Mr. John Smith's drivers license is AC432223",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1334,11 +1934,36 @@
           "start": 36
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "Mr. John Smith's drivers license is AC432223",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1380,21 +2005,45 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "Mr. John Smith's zip code is 10002",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "Mr. John Smith's zip code is 10002",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1436,11 +2085,29 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "zip",
+            "code"
+          ],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "Mr. John Smith's zip code is 10023",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1516,11 +2183,31 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "PatternRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "Mr. John Smith's zip code is 10023 or 999",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1562,6 +2249,13 @@
           "start": 25
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "4917300800000000",
@@ -1577,6 +2271,25 @@
         "be",
         "4917300800000000"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc ",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "recognizer": "CreditCardRecognizer"
+        }
+      ],
       "text": "My Credit card number is 4917300800000000",
       "tokens": [
         "My",
@@ -1585,6 +2298,14 @@
         "number",
         "is",
         "4917300800000000"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        15,
+        22,
+        25
       ]
     },
     {
@@ -1627,11 +2348,38 @@
           "start": 18
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "recognizer": "CreditCardRecognizer"
+        }
+      ],
       "text": "My credit card is 4111111111111111",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -1673,26 +2421,69 @@
           "start": 25
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "credit",
+            "card",
+            "visa",
+            "mastercard",
+            "cc",
+            "amex",
+            "discover",
+            "jcb",
+            "diners",
+            "maestro",
+            "instapayment"
+          ],
+          "recognizer": "CreditCardRecognizer"
+        }
+      ],
       "text": "My credit card number is 4916994465041084",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "My name is David",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "david"
@@ -1703,12 +2494,19 @@
         "be",
         "David"
       ],
+      "result_contexts": [],
       "text": "My name is David",
       "tokens": [
         "My",
         "name",
         "is",
         "David"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        8,
+        11
       ]
     },
     {
@@ -1785,6 +2583,13 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "1234567",
@@ -1799,6 +2604,28 @@
         "1234567",
         "Doe"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "SpacyRecognizer"
+        }
+      ],
       "text": "My name is John 1234567 Doe",
       "tokens": [
         "My",
@@ -1807,6 +2634,14 @@
         "John",
         "1234567",
         "Doe"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        8,
+        11,
+        16,
+        24
       ]
     },
     {
@@ -1951,6 +2786,13 @@
           "start": 32
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "domain",
@@ -1974,6 +2816,36 @@
         ":",
         "microsoft.com"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "SpacyRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "SpacyRecognizer"
+        }
+      ],
       "text": "My name is Sharon and I live in Seattle.Domain: microsoft.com ",
       "tokens": [
         "My",
@@ -1989,6 +2861,21 @@
         "Domain",
         ":",
         "microsoft.com"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        8,
+        11,
+        18,
+        22,
+        24,
+        29,
+        32,
+        39,
+        40,
+        46,
+        48
       ]
     },
     {
@@ -2033,11 +2920,34 @@
           "start": 12
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "My phone is 054-3332111",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -2081,11 +2991,34 @@
           "start": 12
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "My phone is 054-3332111",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -2129,11 +3062,34 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "My phone number is 212-121-1424",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -2175,6 +3131,13 @@
           "start": 15
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "12345",
@@ -2188,6 +3151,16 @@
         "be",
         "12345"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "zip",
+            "code"
+          ],
+          "recognizer": "Zip code Recognizer"
+        }
+      ],
       "text": "My zip code is 12345",
       "tokens": [
         "My",
@@ -2195,17 +3168,33 @@
         "code",
         "is",
         "12345"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        12,
+        15
       ]
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "None",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -2249,11 +3238,34 @@
           "start": 7
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "Phone: 5124421234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -2295,11 +3307,31 @@
           "start": 26
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "fin",
+            "fin#",
+            "nric",
+            "nric#"
+          ],
+          "recognizer": "SgFinRecognizer"
+        }
+      ],
       "text": "Special NRIC numbers e.g. S0000001I that are numerically significant have been issued to notable people Yusof bin Ishak, first President of Singapore",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -2341,6 +3373,13 @@
           "start": 26
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "bin",
@@ -2384,6 +3423,18 @@
         "of",
         "Singapore"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "fin",
+            "fin#",
+            "nric",
+            "nric#"
+          ],
+          "recognizer": "SgFinRecognizer"
+        }
+      ],
       "text": "Special NRIC numbers e.g. S0000001I that are numerically significant have been issued to notable people Yusof bin Ishak, first President of Singapore",
       "tokens": [
         "Special",
@@ -2409,6 +3460,31 @@
         "President",
         "of",
         "Singapore"
+      ],
+      "tokens_indices": [
+        0,
+        8,
+        13,
+        21,
+        26,
+        36,
+        41,
+        45,
+        57,
+        69,
+        74,
+        79,
+        86,
+        89,
+        97,
+        104,
+        110,
+        114,
+        119,
+        121,
+        127,
+        137,
+        140
       ]
     },
     {
@@ -2473,23 +3549,46 @@
           "start": 14
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        }
+      ],
       "text": "Threshold config",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [
         {
-          "end": 26,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.75,
-          "start": 20
-        },
-        {
           "end": 4,
           "entity_type": "PERSON",
           "explanation": null,
@@ -2516,17 +3615,17 @@
           "explanation": null,
           "score": 0.9,
           "start": 14
+        },
+        {
+          "end": 26,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": null,
+          "score": 0.75,
+          "start": 20
         }
       ],
       "before": [
         {
-          "end": 26,
-          "entity_type": "PHONE_NUMBER",
-          "explanation": null,
-          "score": 0.75,
-          "start": 20
-        },
-        {
           "end": 4,
           "entity_type": "PERSON",
           "explanation": null,
@@ -2553,28 +3652,86 @@
           "explanation": null,
           "score": 0.9,
           "start": 14
+        },
+        {
+          "end": 26,
+          "entity_type": "PHONE_NUMBER",
+          "explanation": null,
+          "score": 0.75,
+          "start": 20
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "ThresholdRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "FallbackRecognizer"
+        }
+      ],
       "text": "Threshold config",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "Typical tax filing identifier is known as PAN in India also known as permanent account number",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "account",
@@ -2607,6 +3764,7 @@
         "account",
         "number"
       ],
+      "result_contexts": [],
       "text": "Typical tax filing identifier is known as PAN in India also known as permanent account number",
       "tokens": [
         "Typical",
@@ -2625,6 +3783,24 @@
         "permanent",
         "account",
         "number"
+      ],
+      "tokens_indices": [
+        0,
+        8,
+        12,
+        19,
+        30,
+        33,
+        39,
+        42,
+        46,
+        49,
+        55,
+        60,
+        66,
+        69,
+        79,
+        87
       ]
     },
     {
@@ -2633,11 +3809,20 @@
       ],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "XXX",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -2679,11 +3864,30 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "bing.com is his favorite website",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -2759,11 +3963,39 @@
           "start": 34
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "bing.com is his favorite website, microsoft.com is his second favorite",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -2873,11 +4105,48 @@
           "start": 72
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "bing.com is his favorite website, microsoft.com is his second favorite, azure.com is his third favorite",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -2921,21 +4190,49 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "bob.com",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "c",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -2979,11 +4276,30 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "https://microsoft.com",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -3027,11 +4343,30 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "jane.com",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -3075,11 +4410,30 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "microsoft.com",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [
@@ -3157,11 +4511,43 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "microsoft.com or (202)-555-1234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3203,11 +4589,36 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my DRIVER LICENSE is: 7774567901234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3249,6 +4660,13 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "7774567901234",
@@ -3263,6 +4681,23 @@
         ":",
         "7774567901234"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my DRIVER LICENSE is: 7774567901234",
       "tokens": [
         "my",
@@ -3271,6 +4706,14 @@
         "is",
         ":",
         "7774567901234"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        18,
+        20,
+        22
       ]
     },
     {
@@ -3313,11 +4756,36 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my DrIvEr LiCeNsE is: 7774567901234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3359,6 +4827,13 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "7774567901234",
@@ -3373,6 +4848,23 @@
         ":",
         "7774567901234"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my DrIvEr LiCeNsE is: 7774567901234",
       "tokens": [
         "my",
@@ -3381,6 +4873,14 @@
         "is",
         ":",
         "7774567901234"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        18,
+        20,
+        22
       ]
     },
     {
@@ -3423,11 +4923,29 @@
           "start": 17
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "permanent account number",
+            "pan"
+          ],
+          "recognizer": "InPanRecognizer"
+        }
+      ],
       "text": "my PAN number is DJPMS1234Z",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3469,6 +4987,13 @@
           "start": 17
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "djpms1234z",
@@ -3482,6 +5007,16 @@
         "be",
         "DJPMS1234Z"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "permanent account number",
+            "pan"
+          ],
+          "recognizer": "InPanRecognizer"
+        }
+      ],
       "text": "my PAN number is DJPMS1234Z",
       "tokens": [
         "my",
@@ -3489,6 +5024,13 @@
         "number",
         "is",
         "DJPMS1234Z"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        14,
+        17
       ]
     },
     {
@@ -3531,11 +5073,34 @@
           "start": 26
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "recognizer": "UsBankRecognizer"
+        }
+      ],
       "text": "my bank account number is 912803456",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3577,6 +5142,13 @@
           "start": 26
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "912803456",
@@ -3592,6 +5164,21 @@
         "be",
         "912803456"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "recognizer": "UsBankRecognizer"
+        }
+      ],
       "text": "my bank account number is 912803456",
       "tokens": [
         "my",
@@ -3600,6 +5187,14 @@
         "number",
         "is",
         "912803456"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        8,
+        16,
+        23,
+        26
       ]
     },
     {
@@ -3642,11 +5237,34 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "recognizer": "UsBankRecognizer"
+        }
+      ],
       "text": "my banking account number is 912803456",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3688,6 +5306,13 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "912803456",
@@ -3703,6 +5328,21 @@
         "be",
         "912803456"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "check",
+            "account",
+            "account#",
+            "acct",
+            "bank",
+            "save",
+            "debit"
+          ],
+          "recognizer": "UsBankRecognizer"
+        }
+      ],
       "text": "my banking account number is 912803456",
       "tokens": [
         "my",
@@ -3711,6 +5351,14 @@
         "number",
         "is",
         "912803456"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        11,
+        19,
+        26,
+        29
       ]
     },
     {
@@ -3753,11 +5401,34 @@
           "start": 41
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "tin",
+            "taxpayer identification number",
+            "bir",
+            "taxpayer id",
+            "tax id",
+            "rdo",
+            "revenue district office"
+          ],
+          "recognizer": "PhTinRecognizer"
+        }
+      ],
       "text": "my bir taxpayer identification number is 000123456",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3799,6 +5470,13 @@
           "start": 41
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "000123456",
@@ -3816,6 +5494,21 @@
         "be",
         "000123456"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "tin",
+            "taxpayer identification number",
+            "bir",
+            "taxpayer id",
+            "tax id",
+            "rdo",
+            "revenue district office"
+          ],
+          "recognizer": "PhTinRecognizer"
+        }
+      ],
       "text": "my bir taxpayer identification number is 000123456",
       "tokens": [
         "my",
@@ -3825,6 +5518,15 @@
         "number",
         "is",
         "000123456"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        16,
+        31,
+        38,
+        41
       ]
     },
     {
@@ -3867,11 +5569,36 @@
           "start": 21
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my driver license is H12234567",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -3913,6 +5640,13 @@
           "start": 21
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "driver",
@@ -3926,6 +5660,23 @@
         "be",
         "h12234567"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my driver license is H12234567",
       "tokens": [
         "my",
@@ -3933,6 +5684,13 @@
         "license",
         "is",
         "H12234567"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        18,
+        21
       ]
     },
     {
@@ -3975,11 +5733,36 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my driver license is: 1234567901234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4021,6 +5804,13 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "1234567901234",
@@ -4035,6 +5825,23 @@
         ":",
         "1234567901234"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "driver",
+            "license",
+            "permit",
+            "lic",
+            "identification",
+            "dls",
+            "cdls",
+            "lic#",
+            "driving"
+          ],
+          "recognizer": "UsLicenseRecognizer"
+        }
+      ],
       "text": "my driver license is: 1234567901234",
       "tokens": [
         "my",
@@ -4043,22 +5850,46 @@
         "is",
         ":",
         "1234567901234"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        18,
+        20,
+        22
       ]
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "my driver license number: AA1B2**9ABA7",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "aa1b2**9aba7",
@@ -4074,6 +5905,7 @@
         ":",
         "AA1B2**9ABA7"
       ],
+      "result_contexts": [],
       "text": "my driver license number: AA1B2**9ABA7",
       "tokens": [
         "my",
@@ -4082,6 +5914,14 @@
         "number",
         ":",
         "AA1B2**9ABA7"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        18,
+        24,
+        26
       ]
     },
     {
@@ -4124,11 +5964,31 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "fin",
+            "fin#",
+            "nric",
+            "nric#"
+          ],
+          "recognizer": "SgFinRecognizer"
+        }
+      ],
       "text": "my fin is g3300299L",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4170,6 +6030,13 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "fin",
@@ -4181,12 +6048,30 @@
         "be",
         "g3300299l"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "fin",
+            "fin#",
+            "nric",
+            "nric#"
+          ],
+          "recognizer": "SgFinRecognizer"
+        }
+      ],
       "text": "my fin is g3300299L",
       "tokens": [
         "my",
         "fin",
         "is",
         "g3300299L"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        10
       ]
     },
     {
@@ -4229,11 +6114,30 @@
           "start": 7
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "recognizer": "IpRecognizer"
+        }
+      ],
       "text": "my ip: 192.168.0.1",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4275,6 +6179,13 @@
           "start": 7
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "192.168.0.1",
@@ -4286,12 +6197,29 @@
         ":",
         "192.168.0.1"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "ip",
+            "ipv4",
+            "ipv6"
+          ],
+          "recognizer": "IpRecognizer"
+        }
+      ],
       "text": "my ip: 192.168.0.1",
       "tokens": [
         "my",
         "ip",
         ":",
         "192.168.0.1"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        5,
+        7
       ]
     },
     {
@@ -4334,11 +6262,34 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        }
+      ],
       "text": "my itin is 911-70-1234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4380,6 +6331,13 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "1234",
@@ -4397,6 +6355,21 @@
         "-",
         "1234"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        }
+      ],
       "text": "my itin is 911-70-1234",
       "tokens": [
         "my",
@@ -4407,6 +6380,16 @@
         "70",
         "-",
         "1234"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        8,
+        11,
+        14,
+        15,
+        17,
+        18
       ]
     },
     {
@@ -4449,11 +6432,34 @@
           "start": 9
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        }
+      ],
       "text": "my itin: 911701234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4495,6 +6501,13 @@
           "start": 9
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "911701234",
@@ -4506,12 +6519,33 @@
         ":",
         "911701234"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        }
+      ],
       "text": "my itin: 911701234",
       "tokens": [
         "my",
         "itin",
         ":",
         "911701234"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        9
       ]
     },
     {
@@ -4554,11 +6588,29 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "permanent account number",
+            "pan"
+          ],
+          "recognizer": "InPanRecognizer"
+        }
+      ],
       "text": "my pan is DJPMS1234Z amongst so many other things",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4600,6 +6652,13 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "djpms1234z",
@@ -4617,6 +6676,16 @@
         "other",
         "thing"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "permanent account number",
+            "pan"
+          ],
+          "recognizer": "InPanRecognizer"
+        }
+      ],
       "text": "my pan is DJPMS1234Z amongst so many other things",
       "tokens": [
         "my",
@@ -4628,6 +6697,17 @@
         "many",
         "other",
         "things"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        10,
+        21,
+        29,
+        32,
+        37,
+        43
       ]
     },
     {
@@ -4670,11 +6750,34 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
+      ],
       "text": "my passport number is 912803456",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4716,6 +6819,13 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "912803456",
@@ -4729,6 +6839,21 @@
         "be",
         "912803456"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
+      ],
       "text": "my passport number is 912803456",
       "tokens": [
         "my",
@@ -4736,6 +6861,13 @@
         "number",
         "is",
         "912803456"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        12,
+        19,
+        22
       ]
     },
     {
@@ -4778,11 +6910,34 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
+      ],
       "text": "my passport number is 912803456 and now there are a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot of other words",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -4824,6 +6979,13 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "912803456",
@@ -4895,6 +7057,21 @@
         "of",
         "other",
         "word"
+      ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
       ],
       "text": "my passport number is 912803456 and now there are a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot a lot of other words",
       "tokens": [
@@ -4944,6 +7121,54 @@
         "of",
         "other",
         "words"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        12,
+        19,
+        22,
+        32,
+        36,
+        40,
+        46,
+        50,
+        52,
+        56,
+        58,
+        62,
+        64,
+        68,
+        70,
+        74,
+        76,
+        80,
+        82,
+        86,
+        88,
+        92,
+        94,
+        98,
+        100,
+        104,
+        106,
+        110,
+        112,
+        116,
+        118,
+        122,
+        124,
+        128,
+        130,
+        134,
+        136,
+        140,
+        142,
+        146,
+        148,
+        152,
+        155,
+        161
       ]
     },
     {
@@ -4986,11 +7211,30 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "passport",
+            "indian passport",
+            "passport number"
+          ],
+          "recognizer": "InPassportRecognizer"
+        }
+      ],
       "text": "my passport number is T1234567. Indian Passport number is of 8 characters long, always starting with a capital letter.",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5032,6 +7276,13 @@
           "start": 22
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "8",
@@ -5071,6 +7322,17 @@
         "letter",
         "."
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "passport",
+            "indian passport",
+            "passport number"
+          ],
+          "recognizer": "InPassportRecognizer"
+        }
+      ],
       "text": "my passport number is T1234567. Indian Passport number is of 8 characters long, always starting with a capital letter.",
       "tokens": [
         "my",
@@ -5095,6 +7357,30 @@
         "capital",
         "letter",
         "."
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        12,
+        19,
+        22,
+        30,
+        32,
+        39,
+        48,
+        55,
+        58,
+        61,
+        63,
+        74,
+        78,
+        80,
+        87,
+        96,
+        101,
+        103,
+        111,
+        117
       ]
     },
     {
@@ -5137,11 +7423,34 @@
           "start": 35
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
+      ],
       "text": "my passport number is hi bye hello 912803456",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5183,6 +7492,13 @@
           "start": 35
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "912803456",
@@ -5202,6 +7518,21 @@
         "hello",
         "912803456"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
+      ],
       "text": "my passport number is hi bye hello 912803456",
       "tokens": [
         "my",
@@ -5212,6 +7543,16 @@
         "bye",
         "hello",
         "912803456"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        12,
+        19,
+        22,
+        25,
+        29,
+        35
       ]
     },
     {
@@ -5254,11 +7595,34 @@
           "start": 21
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
+      ],
       "text": "my passportnumber is 912803456",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5300,6 +7664,13 @@
           "start": 21
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "912803456",
@@ -5311,12 +7682,33 @@
         "be",
         "912803456"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "us",
+            "united",
+            "states",
+            "passport",
+            "passport#",
+            "travel",
+            "document"
+          ],
+          "recognizer": "UsPassportRecognizer"
+        }
+      ],
       "text": "my passportnumber is 912803456",
       "tokens": [
         "my",
         "passportnumber",
         "is",
         "912803456"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        18,
+        21
       ]
     },
     {
@@ -5359,11 +7751,34 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is (425) 882-9090",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5405,6 +7820,13 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "425",
@@ -5425,6 +7847,21 @@
         "-",
         "9090"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is (425) 882-9090",
       "tokens": [
         "my",
@@ -5437,6 +7874,18 @@
         "882",
         "-",
         "9090"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        9,
+        16,
+        19,
+        20,
+        23,
+        25,
+        28,
+        29
       ]
     },
     {
@@ -5479,11 +7928,34 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is 425 8829090",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5525,6 +7997,13 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "425",
@@ -5540,6 +8019,21 @@
         "425",
         "8829090"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is 425 8829090",
       "tokens": [
         "my",
@@ -5548,6 +8042,14 @@
         "is",
         "425",
         "8829090"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        9,
+        16,
+        19,
+        23
       ]
     },
     {
@@ -5590,11 +8092,34 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is 4258829090",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5636,6 +8161,13 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "4258829090",
@@ -5649,6 +8181,21 @@
         "be",
         "4258829090"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is 4258829090",
       "tokens": [
         "my",
@@ -5656,6 +8203,13 @@
         "number",
         "is",
         "4258829090"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        9,
+        16,
+        19
       ]
     },
     {
@@ -5698,11 +8252,34 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is:(425) 882-9090",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5744,6 +8321,13 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "(425",
@@ -5763,6 +8347,21 @@
         "-",
         "9090"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "my phone number is:(425) 882-9090",
       "tokens": [
         "my",
@@ -5773,6 +8372,16 @@
         "882",
         "-",
         "9090"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        9,
+        16,
+        23,
+        25,
+        28,
+        29
       ]
     },
     {
@@ -5815,11 +8424,32 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my social security number is 078-05-1121",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -5861,6 +8491,13 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "05",
@@ -5882,6 +8519,19 @@
         "-",
         "1121"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my social security number is 078-05-1121",
       "tokens": [
         "my",
@@ -5894,22 +8544,50 @@
         "05",
         "-",
         "1121"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        19,
+        26,
+        29,
+        32,
+        33,
+        35,
+        36
       ]
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "my social security number is 078051120",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "078051120",
@@ -5925,6 +8603,7 @@
         "be",
         "078051120"
       ],
+      "result_contexts": [],
       "text": "my social security number is 078051120",
       "tokens": [
         "my",
@@ -5933,6 +8612,14 @@
         "number",
         "is",
         "078051120"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        19,
+        26,
+        29
       ]
     },
     {
@@ -5975,11 +8662,32 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my social security number is 078051121",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -6021,6 +8729,13 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "078051121",
@@ -6036,6 +8751,19 @@
         "be",
         "078051121"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my social security number is 078051121",
       "tokens": [
         "my",
@@ -6044,6 +8772,14 @@
         "number",
         "is",
         "078051121"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        10,
+        19,
+        26,
+        29
       ]
     },
     {
@@ -6086,11 +8822,32 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my ssid is 078-05-1121",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -6132,6 +8889,13 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "05",
@@ -6149,6 +8913,19 @@
         "-",
         "1121"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my ssid is 078-05-1121",
       "tokens": [
         "my",
@@ -6159,6 +8936,16 @@
         "05",
         "-",
         "1121"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        8,
+        11,
+        14,
+        15,
+        17,
+        18
       ]
     },
     {
@@ -6201,11 +8988,32 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my ssn is 078-051121",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -6247,6 +9055,13 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "051121",
@@ -6261,6 +9076,19 @@
         "-",
         "051121"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my ssn is 078-051121",
       "tokens": [
         "my",
@@ -6269,6 +9097,14 @@
         "078",
         "-",
         "051121"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        14
       ]
     },
     {
@@ -6311,11 +9147,32 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my ssns is 078-05-1121",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -6357,6 +9214,13 @@
           "start": 11
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "05",
@@ -6374,6 +9238,19 @@
         "-",
         "1121"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "social",
+            "security",
+            "ssn",
+            "ssns",
+            "ssid"
+          ],
+          "recognizer": "UsSsnRecognizer"
+        }
+      ],
       "text": "my ssns is 078-05-1121",
       "tokens": [
         "my",
@@ -6384,6 +9261,16 @@
         "05",
         "-",
         "1121"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        8,
+        11,
+        14,
+        15,
+        17,
+        18
       ]
     },
     {
@@ -6460,11 +9347,47 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        }
+      ],
       "text": "my taxpayer id is 911-701234 91170-1234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -6540,6 +9463,13 @@
           "start": 29
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "1234",
@@ -6562,6 +9492,34 @@
         "-",
         "1234"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        },
+        {
+          "already_boosted": false,
+          "context": [
+            "individual",
+            "taxpayer",
+            "itin",
+            "tax",
+            "payer",
+            "taxid",
+            "tin"
+          ],
+          "recognizer": "UsItinRecognizer"
+        }
+      ],
       "text": "my taxpayer id is 911-701234 91170-1234",
       "tokens": [
         "my",
@@ -6575,6 +9533,19 @@
         "91170",
         "-",
         "1234"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        12,
+        13,
+        15,
+        18,
+        21,
+        22,
+        29,
+        34,
+        35
       ]
     },
     {
@@ -6617,11 +9588,34 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "tin",
+            "taxpayer identification number",
+            "bir",
+            "taxpayer id",
+            "tax id",
+            "rdo",
+            "revenue district office"
+          ],
+          "recognizer": "PhTinRecognizer"
+        }
+      ],
       "text": "my tin is 000-123-456-000",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -6663,6 +9657,13 @@
           "start": 10
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "000",
@@ -6683,6 +9684,21 @@
         "-",
         "000"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "tin",
+            "taxpayer identification number",
+            "bir",
+            "taxpayer id",
+            "tax id",
+            "rdo",
+            "revenue district office"
+          ],
+          "recognizer": "PhTinRecognizer"
+        }
+      ],
       "text": "my tin is 000-123-456-000",
       "tokens": [
         "my",
@@ -6695,6 +9711,18 @@
         "456",
         "-",
         "000"
+      ],
+      "tokens_indices": [
+        0,
+        3,
+        7,
+        10,
+        13,
+        14,
+        17,
+        18,
+        21,
+        22
       ]
     },
     {
@@ -6737,26 +9765,59 @@
           "start": 15
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "zip"
+          ],
+          "recognizer": "PatternRecognizer"
+        }
+      ],
       "text": "my zip code is 10023",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [],
       "text": "mypassportnumberis912803456",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
       "after": [],
       "before": [],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "mypassportnumberis912803456"
@@ -6764,9 +9825,13 @@
       "lemmas": [
         "mypassportnumberis912803456"
       ],
+      "result_contexts": [],
       "text": "mypassportnumberis912803456",
       "tokens": [
         "mypassportnumberis912803456"
+      ],
+      "tokens_indices": [
+        0
       ]
     },
     {
@@ -6809,16 +9874,33 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "rocket"
       ],
       "lemmas": [
         "rocket"
+      ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [],
+          "recognizer": "RocketRecognizer"
+        }
       ],
       "text": "rocket",
       "tokens": [
         "rocket"
+      ],
+      "tokens_indices": [
+        0
       ]
     },
     {
@@ -6861,11 +9943,32 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "aba",
+            "routing",
+            "abarouting",
+            "association",
+            "bankrouting"
+          ],
+          "recognizer": "AbaRoutingRecognizer"
+        }
+      ],
       "text": "routing number is: 101205681",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -6907,6 +10010,13 @@
           "start": 19
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "101205681",
@@ -6920,6 +10030,19 @@
         ":",
         "101205681"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "aba",
+            "routing",
+            "abarouting",
+            "association",
+            "bankrouting"
+          ],
+          "recognizer": "AbaRoutingRecognizer"
+        }
+      ],
       "text": "routing number is: 101205681",
       "tokens": [
         "routing",
@@ -6927,6 +10050,13 @@
         "is",
         ":",
         "101205681"
+      ],
+      "tokens_indices": [
+        0,
+        8,
+        15,
+        17,
+        19
       ]
     },
     {
@@ -6969,11 +10099,34 @@
           "start": 36
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "try one of these phones 052 5552606 074-7111234",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     },
     {
       "additional_context": [],
@@ -7015,6 +10168,13 @@
           "start": 36
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [
         "052",
@@ -7036,6 +10196,21 @@
         "-",
         "7111234"
       ],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "phone",
+            "number",
+            "telephone",
+            "cell",
+            "cellphone",
+            "mobile",
+            "call"
+          ],
+          "recognizer": "PhoneRecognizer"
+        }
+      ],
       "text": "try one of these phones 052 5552606 074-7111234",
       "tokens": [
         "try",
@@ -7048,6 +10223,18 @@
         "074",
         "-",
         "7111234"
+      ],
+      "tokens_indices": [
+        0,
+        4,
+        8,
+        11,
+        17,
+        24,
+        28,
+        36,
+        39,
+        40
       ]
     },
     {
@@ -7092,11 +10279,30 @@
           "start": 0
         }
       ],
+      "config": {
+        "context_matching_mode": "substring",
+        "context_prefix_count": 5,
+        "context_similarity_factor": 0.35,
+        "context_suffix_count": 0,
+        "min_score_with_context_similarity": 0.4
+      },
       "enhancer": "LemmaContextAwareEnhancer",
       "keywords": [],
       "lemmas": [],
+      "result_contexts": [
+        {
+          "already_boosted": false,
+          "context": [
+            "url",
+            "website",
+            "link"
+          ],
+          "recognizer": "UrlRecognizer"
+        }
+      ],
       "text": "www.abc.com",
-      "tokens": []
+      "tokens": [],
+      "tokens_indices": []
     }
   ],
   "description": "stage 4 -- enhance_using_context in isolation, with the spaCy tokens/lemmas that drove it. The browser lemmatizer replacing spaCy is the main port risk; these are its target."
