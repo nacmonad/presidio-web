@@ -1,185 +1,152 @@
 # presidio-wasm
 
-A TypeScript/WASM port of [Microsoft Presidio](https://github.com/microsoft/presidio)'s
-analyzer, so PII detection can run **in the browser** — the document never leaves the machine.
+**PII detection that runs on the client, so the document never leaves the machine.**
 
-Status: **stages 1–5 ported and verified against Presidio — the pipeline runs end to end.** Regex matching, checksum
-validation, and scored recognizer results — including the custom `analyze()` overrides for
-IBANs and phone numbers — reproduce upstream behaviour case for case. Context
-enhancement does too, including the browser lemmatizer that replaces spaCy: it keeps 338 of the
-340 context words that are matchable at all upstream. The analyzer engine (stage 5) is next.
+A TypeScript port of [Microsoft Presidio](https://github.com/microsoft/presidio)'s analyzer —
+the recognizer registry, pattern and checksum validators, context-aware score enhancement and
+analysis explanations — rebuilt to run in a browser, verified case-for-case against the Python
+original.
 
-## Why
+> **On the name:** nothing here is compiled to WebAssembly. The port is plain TypeScript. The
+> only WASM involved belongs to ONNX Runtime Web, a third-party backend the *consumer* supplies
+> to run the optional ML detector. The name predates that understanding and is likely to change.
 
-Presidio is the de-facto open-source PII framework, and it is Python. That rules it out for
-client-side detection, which is the only architecture where a service can honestly claim it
-never sees your plaintext. This project ports the analyzer's *architecture* — recognizer
-registry, pattern + checksum validators, context-aware score enhancement, analysis explanations
-— to run natively in a browser.
+## Why this exists
 
-Scope: **88% of Presidio's 83 predefined recognizers (73) are pattern + checksum** and port
-mechanically. The Python NLP engines (spaCy/stanza/transformers) are replaced rather than
-ported; ML detection is handled by GLiNER via ONNX Runtime Web, and Presidio's LLM-backed
-recognizers (`LMRecognizer`, `LangExtractRecognizer`) become a provider interface.
+Every hosted redaction service asks you to upload the document you are trying to protect. That
+is not a policy problem, it is an architecture problem: a service that receives your plaintext
+can always see your plaintext, whatever its privacy page says.
 
-## The oracle (why this repo starts with fixtures, not code)
+Presidio is the de-facto open-source PII framework and it is Python, which rules out the one
+architecture where "we never see your data" is a structural fact rather than a promise. This
+port moves the analyzer to where the document already is.
 
-A port is only as good as its evidence of equivalence. Rather than hand-translating Presidio's
-test suite into TypeScript — producing two suites that drift — this repo **extracts a shared
-corpus from Presidio's own tests** and runs both implementations against it.
+That matters most for the people with the least room for error — clinicians handling patient
+records, lawyers with privileged material, journalists protecting sources, support teams
+scrubbing tickets before they reach a vendor. For them the useful property is not accuracy
+alone; it is being able to *demonstrate* that nothing was transmitted. Disconnect the network
+and redact a document anyway.
 
-The extractor intercepts recognizer calls at runtime instead of parsing
-`@pytest.mark.parametrize` tables, for two reasons:
+## Fidelity
 
-1. **There are 20+ distinct parametrize signatures** across the recognizer tests. Static
-   extraction needs a bespoke handler per shape and breaks on every upstream addition.
-2. **Most rows never assert scores.** `test_credit_card_recognizer.py` passes
-   `expected_scores=()` on 18 of 19 cases. Extracting *assertions* would yield a corpus with
-   almost no score data — exactly what the port needs most, since confidence thresholds and
-   context boosts are the subtle part.
+The port is held to Presidio's own behaviour by a corpus extracted from Presidio's test suite —
+**4,204 cases** captured at commit `760d6c8`, recorded per pipeline stage so a failure is
+attributable rather than merely detectable.
 
-Recording actual `RecognizerResult`s captures what Presidio *does*, not what its authors
-happened to assert, across every input they thought worth testing.
-
-### Corpus
-
-Generated from Presidio at commit `760d6c8`. Captured **per pipeline stage**, not just
-end-to-end, so a future mismatch is attributable rather than merely detectable:
-
-| Stage | What it isolates | Cases |
+| stage | what it checks | result |
 | --- | --- | --- |
-| 1. regex match | character offsets, before any score exists | 3,549 pattern × text pairs |
-| 2. validation | `validate_result` / `invalidate_result`, 88 recognizers | 2,163 |
-| 3. recognizer | `analyze()` — stages 1–3 fused | 1,834 |
-| 4. context | `enhance_using_context`, with the spaCy lemmas that drove it | 133 |
-| 4b. context words | every context word the recognizers declare, in a carrier sentence | 541 |
-| 5. engine | `AnalyzerEngine.analyze()` — the full pipeline | 71 |
-| | **Total** | **4,201** + 541 |
-| | Quarantined | 87 (2%) — 71 from mocked tests, 16 irreproducible |
+| 1 · regex translation | Python `regex` → JS `RegExp`, span for span | **3550 / 3550** |
+| 2 · validators | checksums and structural rules, 48 of 49 recognizers | **1007**, 0 mismatch |
+| 3 · recognizers | `analyze()` — matching, validation and scoring fused | **1626**, 0 mismatch |
+| 4a · context enhancement | score boosts from surrounding lemmas | **133**, 0 mismatch |
+| 4b · browser lemmatizer | replaces spaCy; measured across every declared context word | **338 / 340** (99.4%) |
+| 5 · analyzer engine | registry, thresholds, allow lists, deduplication | **30**, 0 mismatch |
+| GLiNER | vs the reference Python implementation, same model | **14 / 14** spans, score delta −0.000 |
 
-Each recognizer case records the input text, requested entities, per-call arguments, and the
-full result set including `start`/`end`/`score` and the `AnalysisExplanation` — pattern name,
-source regex, `original_score`, `validation_result`, and `score_context_improvement`.
+Plus 57 unit tests covering the branches the corpus provably cannot reach.
 
-**Why stage isolation matters.** A score is not the regex's output; it is transformed at four
-subsequent points. A credit card scores 0.3 from its pattern, then jumps to 1.0 because Luhn
-passes. A ZIP scores 0.3, then reaches 0.65 because the lemma `"zip"` sits nearby. If the port
-only checked the finished result, a wrong score would have five candidate causes. Stage 2's
-capture is tri-state (`True` → 1.0, `False` → 0.0, `None` → leave alone), a distinction that is
-invisible end-to-end, and stage 4's capture includes spaCy's actual lemmas — the direct target
-for the browser lemmatizer that replaces it.
-
-The stage-4b fixture is generated separately (`make gen-context-words`) rather than captured
-from the test suite, because the suite exercises only about a dozen distinct context words —
-too few to judge a lemmatizer swap on.
-
-### Two things the corpus gets right that are easy to get wrong
-
-**Recognizer class name is not identity.** Presidio's tests construct the same class several
-ways — `DeVatIdRecognizer()` vs `DeVatIdRecognizer(strict_checksum=True)`, `PatternRecognizer`
-with 14 different pattern sets — and these return different results for identical input. Cases
-are keyed on a config fingerprint plus call arguments, so `DE123456789` correctly records
-*matched at 0.5* under the default and *no match* under strict checksum. Keying on class name
-alone silently discards whichever variant ran second.
-
-**Some upstream tests monkeypatch internals.** `test_when_finditer_times_out_then_returns_empty_results`
-patches `re.finditer` to raise, then asserts `[]` — recording "IbanRecognizer finds nothing in a
-valid IBAN," which is false in normal operation. Any case whose result is not reproducible from
-(recognizer, config, call args, entities, text) is written to `fixtures/quarantine.json` with
-its originating test id and excluded from the corpus.
-
-## Layout
-
-```
-fixtures/                     the corpus — committed, deterministic, byte-stable
-  manifest.json               counts, pinned presidio commit, quarantine summary
-  recognizers/<Name>.json     stage 3 -- per recognizer, split by config variant
-  validation.json             stage 2 -- checksum validation in isolation
-  context.json                stage 4a -- context enhancement + the lemmas behind it
-  context-words.json          stage 4b -- every declared context word + spaCy's artifacts
-  engine.json                 stage 5 -- full-pipeline AnalyzerEngine cases
-  quarantine.json             excluded cases + why
-reference/presidio/           submodule, pinned
-tools/oracle/                 the extractor (pytest plugin + normalizer)
-```
-
-## Regenerating
-
-Requires Python 3.12 and [uv](https://github.com/astral-sh/uv).
+Reproduce any of it:
 
 ```bash
-make oracle
+make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff engine-diff type-drift
 ```
 
-This installs Presidio **from the pinned submodule** (never PyPI, so the oracle and the
-reference source cannot drift), runs its full suite under the capture plugin, and normalizes
-the result. Output is deterministic — a clean run produces a byte-identical corpus, so any real
-behavioural change appears as a reviewable diff.
+**What these numbers do not say.** Green gates measure agreement with Presidio, not detection
+quality in absolute terms — inheriting a faithful port means inheriting its false negatives too.
+Several gates are also narrower than their case counts suggest, and where that is true it is
+written down rather than glossed: the 329-case IBAN gate still passes at 327 with the mechanism
+it exists to test removed, and the 30 engine cases exercise no allow list, threshold or entity
+filter at all. Those paths are covered by hand-written tests instead, with expectations taken
+from running Presidio directly.
 
-Expect `39 failed, 3166 passed, 18 errors` from the upstream suite. The failures are confined to
-Azure, langextract, and `nlp_engine_provider` tests — components this port replaces rather than
-ports — and to spaCy models that are not installed.
+## What had to change to run in a browser
 
-## Roadmap
+Presidio leans on four Python-only dependencies. Each needed a replacement, and each replacement
+is measured rather than assumed:
 
-| | | Status |
+| Python | browser | evidence |
 | --- | --- | --- |
-| 0 | Repo, pinned reference, fixture extractor | done |
-| 1 | Conformance corpus + baseline | done |
-| 2 | Regex translation layer (stage 1) | done — 3549 / 3549 |
-| 3 | Checksum + structural validators (stage 2), 48 of 49 recognizers | done — 1006, 0 mismatch |
-| 4 | `PatternRecognizer`: regex + validation + scoring (stage 3) | done — 1163, 0 mismatch |
-| 4b | `IbanRecognizer.analyze`: the first `analyze()` override | done — 329, 0 mismatch |
-| 4c | `PhoneRecognizer` + ZA subclasses via `libphonenumber-js` | done — 134 / 138, 4 unsupported |
-| 5 | `LemmaContextAwareEnhancer` (stage 4a) | done — 133, 0 mismatch |
-| 6 | Browser lemmatizer replacing spaCy (stage 4b) | done — 44 / 44 cases, 338 / 340 context words |
-| 7 | `AnalyzerEngine`: registry, thresholds, overlap resolution (stage 5) | done — 30 / 74 reachable, 0 mismatch |
-| 8 | GLiNER via ONNX Runtime Web; LLM-recognizer provider interface | next |
+| `regex` module | a translation layer to JS `RegExp` | 3550 / 3550 spans; `regex` accepts patterns JS rejects, so this cannot be a pass-through |
+| spaCy — tokens, lemmas, stopwords | [wink-nlp](https://winkjs.org/wink-nlp/) | 99.4% of declared context words still match; ~1 MB gzipped |
+| `phonenumbers` | [libphonenumber-js](https://github.com/catamphetamine/libphonenumber-js) | with `isNationalPrefixPresentIfRequired` ported in, which the JS library skips |
+| spaCy NER | [GLiNER](https://github.com/urchade/GLiNER) via ONNX | 14 / 14 exact spans against the reference |
 
-Verify the ported stages with:
+Three findings from that work are worth stating plainly, because they were surprises:
 
-```bash
-make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff engine-diff
+- **wink does not tokenize remotely like spaCy** — and still reproduces context enhancement
+  almost exactly, because only the *score boost* reaches downstream, not the tokens. Benchmarking
+  token agreement would have rejected every candidate and taught us nothing.
+- **wink stems harder than spaCy** ("routing" → "rout"), which silently loses recognizer context
+  words. Carrying the surface form alongside the lemma recovers them.
+- **GLiNER's `words_splitter_type: "whitespace"` is a misnomer.** It is
+  `\w+(?:[-_]\w+)*|\S`, which splits punctuation into its own tokens. Taking the name at face
+  value produced spans like `"078-05-1120."` and confidence around 0.6 where the reference
+  reports 0.94.
+
+Arithmetic needed care too: IBAN's mod-97 checksum reaches 46 digits, far past
+`Number.MAX_SAFE_INTEGER`. A running remainder agrees with Python on all 420 corpus IBANs where
+naive `Number()` agrees on 17.
+
+## Two tiers
+
+Pattern and checksum detection — credit cards, IBANs, phone numbers, 70+ recognizers — is about
+1 MB and effectively instant. ML detection for names, addresses and free-text entities is a
+173 MB model. They are deliberately separable, and the package makes that a packaging fact
+rather than a promise: a pattern-only consumer installs no ML dependency at all.
+
+```ts
+import { AnalyzerEngine, RecognizerRegistry, IbanRecognizer } from 'presidio-wasm';
+
+const engine = new AnalyzerEngine({ registry: new RecognizerRegistry([...]) });
+engine.analyze('IBAN DE89370400440532013000', 'en');
+// [{ entityType: 'IBAN_CODE', start: 5, end: 27, score: 1.0, ... }]
 ```
 
-The one outstanding stage-2 recognizer is `EmailRecognizer`, which delegates to the Public
-Suffix List; see [TODO.md](TODO.md) for that decision.
+Adding GLiNER keeps the engine synchronous: inference happens once while NLP artifacts are
+produced, mirroring how Presidio runs spaCy before any recognizer executes. The ONNX session and
+tokenizer are injected, so the library never imports a backend and the same code runs under
+`onnxruntime-web` in a browser or `onnxruntime-node` in tests.
 
-### Stage 4 carried the main technical risk — and it is now measured
+```
+1.000  CREDIT_CARD    "4095-2609-9393-4932"
+1.000  IBAN_CODE      "DE89370400440532013000"
+0.963  name           "Sarah Connor"
+0.958  date of birth  "1984-05-12"
+0.933  address        "1600 Pennsylvania Avenue Northwest"
+```
 
-`LemmaContextAwareEnhancer` uses spaCy lemmas to raise a pattern match's score when context
-words appear nearby ("card number:" next to a Luhn hit). Without an equivalent, every pattern
-recognizer loses its context boost and all tuned thresholds shift. spaCy does not run in a
-browser, and no JavaScript library tokenizes the way it does.
+## How the evidence works
 
-It was split in two so the risk could be attributed. **Stage 4a** is the enhancement algorithm,
-fed the lemmas spaCy actually produced (recorded in `fixtures/context.json`) — 133 cases, exact.
-**Stage 4b** swaps in [wink-nlp](https://winkjs.org/wink-nlp/) and re-runs the same algorithm, so
-any divergence belongs to the lemmatizer alone.
+Rather than hand-translating Presidio's tests into TypeScript — producing two suites that drift —
+this repo **extracts a shared corpus by running Presidio's own suite** under a capture plugin,
+then holds both implementations to it.
 
-The benchmark is deliberately **outcome** agreement, not token agreement: wink keeps
-`4095-2609-9393-4932` as one token where spaCy emits seven, so comparing tokens fails for every
-candidate and distinguishes none of them. What downstream actually reads is the score boost.
+Interception happens at runtime rather than by parsing `@pytest.mark.parametrize`, for two
+reasons: there are 20+ distinct parametrize shapes, and most rows never assert scores at all
+(`test_credit_card_recognizer.py` passes `expected_scores=()` on 18 of 19 cases). Recording what
+Presidio *does* captures the confidence data the port needs most, rather than what its authors
+happened to assert.
 
-| gate | measures | result |
-| --- | --- | --- |
-| `make lemma-diff` | the 44 corpus cases with a real NLP engine behind them | 44 / 44 |
-| `make context-word-diff` | all 541 context words the shipped recognizers declare | 338 / 340 |
+Details, including the two things the corpus gets right that are easy to get wrong, are in
+[docs/](docs/) and [TODO.md](TODO.md).
 
-The denominator is 340, not 541: keywords are single tokens, so the 201 declared context words
-containing a space or hyphen cannot be matched by *any* engine, spaCy included — see
-[docs/upstream-findings.md](docs/upstream-findings.md) §4. The two remaining losses are a Turkish
-and a German word that an English tokenizer splits apart.
+## Findings reported upstream
 
-Two deliberate divergences from Presidio make that number possible, both measured rather than
-assumed and both pinned in `src/nlp/wink.test.ts`: `NlpArtifacts.surfaces` carries each token's
-surface form alongside its lemma (wink stems "routing" to "rout"), and spaCy's own stopword list
-replaces wink's per-token flag (wink lemmatizes "plz" to "please", then discards it as a
-stopword). Artifacts without `surfaces` behave exactly as Presidio does, which is how stage 4a
-keeps verifying.
+Porting something carefully tends to surface things. Six defects in Presidio, plus three in
+dependencies, are written up with reproductions in
+[docs/upstream-findings.md](docs/upstream-findings.md) — among them a regex missing a `[` that
+silently kills a US driver-licence branch, a `remove_duplicates` that returns tied results in
+nondeterministic order, and 201 of 541 declared context words that can never match under any
+tokenizer.
 
-**Browser cost:** ~0.98 MB gzipped for the wink model plus ~39 KB for the library, ~50 ms to
-initialize. Lazy-load it — it should not sit in an initial bundle.
+Each is reproduced faithfully in the port rather than quietly fixed, so the corpus stays honest.
+
+## Status
+
+Stages 1–5 are ported and verified; the pipeline runs end to end. Nothing has yet run in an
+actual browser — fp32 and quantized models load under ONNX Runtime Web's wasm backend, which is
+encouraging but not the same claim. The browser demo is designed but unbuilt; see
+[TODO.md](TODO.md).
 
 ## License
 
@@ -187,6 +154,6 @@ initialize. Lazy-load it — it should not sit in an initial bundle.
 
 This is a derivative work of [Microsoft Presidio](https://github.com/microsoft/presidio)
 (Copyright (c) Presidio Contributors, MIT). Both the ported source and the `fixtures/` corpus —
-which is generated by executing Presidio's own test suite — incorporate upstream work, and the
-attribution section of [LICENSE](LICENSE) applies to them. `reference/presidio` is a pinned
-submodule; only its commit reference is recorded here, not its contents.
+generated by executing Presidio's own test suite — incorporate upstream work, and the attribution
+section of [LICENSE](LICENSE) applies. `reference/presidio` is a pinned submodule; only its commit
+reference is recorded here, not its contents. Not affiliated with or endorsed by Microsoft.
