@@ -8,6 +8,7 @@ deterministic. Everything below is reproducible from the repo — no context nee
 ```bash
 make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff engine-diff type-drift
 pnpm --filter presidio-wasm test
+make gliner-models && make gliner-diff   # needs ~220 MB of weights, gitignored
 ```
 
 | gate | result |
@@ -19,6 +20,7 @@ pnpm --filter presidio-wasm test
 | stage 4b — browser lemmatizer, corpus | 44 / 44 cases, 34 / 34 boost cases |
 | stage 4b — browser lemmatizer, breadth | 338 / 340 context words kept (99.4%) |
 | stage 5 — `AnalyzerEngine` | 30 agreed, 0 mismatch (44 skipped, see below) |
+| GLiNER vs reference `gliner` 0.2.28 | 14 / 14 spans, 0 spurious, score delta -0.000 |
 | type-drift | no drift |
 | unit tests | 52 pass |
 
@@ -34,10 +36,17 @@ overrides are NLP-engine recognizers (`SpacyRecognizer`, `HuggingFaceNerRecogniz
 `MedicalNERRecognizer`, 39 cases) that GLiNER replaces, plus `ConcreteLMRecognizer` (3),
 which becomes the LLM provider interface.
 
-**Next task — GLiNER via ONNX Runtime Web**, evaluating `@lmoe/gliner-onnx`. It is the
-one remaining detection capability, and it unblocks 31 of the 44 skipped engine cases,
-whose registries hold `SpacyRecognizer`. Checklist and maturity caveats under *Product
-direction* below.
+**GLiNER is ported and exact** (`src/nlp/gliner.ts`, `make gliner-diff`). `@lmoe/gliner-onnx`
+was evaluated and rejected — it cannot run in a browser — so the runtime is a port with an
+injected session and tokenizer. Decision taken: ship fp32; size is fine once cached.
+
+**Next task — wire GLiNER into the registry behind a `Detector` interface.** It fills the
+`SpacyRecognizer` slot and unblocks 31 of the 44 skipped engine cases, which is the last
+structural gap in the pipeline.
+
+**Then, and it is overdue: run something in a browser.** wink, libphonenumber-js and
+GLiNER are all verified only under Node. "Browser-native" is still an untested claim, and
+it is the largest unvalidated premise in the project.
 
 Follow the working method below — types → capture → harness → implement.
 And check the corpus actually *discriminates* before trusting a green run: the IBAN
