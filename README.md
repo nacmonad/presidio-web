@@ -15,7 +15,7 @@ can always see your plaintext, whatever its privacy page says.
 
 Presidio is the de-facto open-source PII framework and it is Python, which rules out the one
 architecture where "we never see your data" is a structural fact rather than a promise. This
-port moves the analyzer to where the document already is.
+port moves the analyzer to where the document already is -- your computer.
 
 That matters most for the people with the least room for error — clinicians handling patient
 records, lawyers with privileged material, journalists protecting sources, support teams
