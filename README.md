@@ -7,10 +7,6 @@ the recognizer registry, pattern and checksum validators, context-aware score en
 analysis explanations — rebuilt to run in a browser, verified case-for-case against the Python
 original.
 
-> **On the name:** nothing here is compiled to WebAssembly. The port is plain TypeScript. The
-> only WASM involved belongs to ONNX Runtime Web, a third-party backend the *consumer* supplies
-> to run the optional ML detector. The name predates that understanding and is likely to change.
-
 ## Why this exists
 
 Every hosted redaction service asks you to upload the document you are trying to protect. That
