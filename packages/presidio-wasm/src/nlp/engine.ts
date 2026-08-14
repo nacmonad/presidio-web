@@ -12,10 +12,9 @@
  */
 
 import type { NerEntity, NlpArtifacts } from '../context-enhancer.js';
+import type { Lemmatizer } from './lemmatizer.js';
 
-export interface Lemmatizer {
-  process(text: string): NlpArtifacts;
-}
+export type { Lemmatizer };
 
 /**
  * Anything that can name entities in text. GLiNER is one implementation; a remote TEE

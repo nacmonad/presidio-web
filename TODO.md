@@ -175,24 +175,24 @@ much they actually matter:
    toolchain. None of that belongs near a package whose credibility rests on being a
    small, dependency-light, conformance-tested port.
 
-**Prerequisite, and it is currently broken:** `package.json` declares
-`main: "./dist/index.js"` and there is **no `src/index.ts`**, so the package cannot be
-imported at all today. Before any consumer exists:
+**Prerequisite — done.** The package previously declared `main: "./dist/index.js"` with no
+`src/index.ts`, so it could not be imported at all.
 
-- [ ] Write `src/index.ts` with a deliberate public surface — `AnalyzerEngine`,
-      `RecognizerRegistry`, `NlpEngine`, the recognizers, `Gliner`, and the `Detector` /
-      `Lemmatizer` / `RegisteredRecognizer` interfaces. Decide what stays internal.
-- [ ] **Reconsider `@huggingface/transformers` as a hard dependency.** `gliner.ts` imports
-      nothing from it — session, tokenizer and tensor factory are all injected. It is only
-      needed to *build* a tokenizer, which is the consumer's choice. It should be a peer or
-      optional dependency, especially as it drags in `sharp`. Same question for
-      `onnxruntime-web`, currently a devDependency and correctly so.
-- [ ] Ship subpath exports so a pattern-only consumer never pulls the ML path:
-      `presidio-wasm` (engine + recognizers), `presidio-wasm/nlp` (wink),
-      `presidio-wasm/gliner`. Tree-shaking alone will not save a consumer from a 3.8 MB
-      wink model they never asked for.
-- [ ] During development link locally (`pnpm link` or `file:`) rather than publishing, so
-      iteration stays fast without a release cycle.
+- [x] `src/index.ts` is a curated public surface, not a barrel: engine, registry,
+      recognizers, `NlpEngine`, `Gliner`, and the `Detector` / `Lemmatizer` /
+      `RegisteredRecognizer` seams. Conformance harnesses and generated tables stay
+      internal so they can change without a breaking release.
+- [x] `@huggingface/transformers` moved from dependency to **optional peer**. `gliner.ts`
+      imports nothing from it — session, tokenizer and tensor factory are all injected — so
+      the consumer decides whether to pay for it, and for `sharp` behind it.
+- [x] Subpath exports: `presidio-wasm` carries the whole pipeline including `Gliner` (the
+      module is tiny, since the backend is injected), while `presidio-wasm/wink` isolates
+      the only heavy static import, a 3.8 MB model.
+- [x] Verified as an external consumer would: installed via `file:` into a scratch package
+      and imported **by package name**, not a `dist/` path. Pattern-only detection returns
+      CREDIT_CARD and IBAN_CODE with no ML dependency installed at all.
+- [ ] During development, link locally (`pnpm link` or `file:`) rather than publishing.
+- [ ] Decide the package name and whether to publish before or after the demo exists.
 
 ### Runtime architecture
 
