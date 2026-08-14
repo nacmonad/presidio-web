@@ -1,12 +1,12 @@
 /**
- * Public surface of presidio-wasm.
+ * Public surface of presidio-web.
  *
  * Deliberately curated rather than a barrel of everything: conformance harnesses,
  * generated tables and internal helpers stay internal, so they can change without a
  * breaking release.
  *
  * The heavy pieces are *not* here. `WinkLemmatizer` pulls a 3.8 MB model and lives at
- * `presidio-wasm/wink`; a consumer doing pattern detection only should never pay for it.
+ * `presidio-web/wink`; a consumer doing pattern detection only should never pay for it.
  * `Gliner` is in this entry point because the module itself is tiny — its ONNX session,
  * tokenizer and tensor factory are all injected, so importing it costs nothing until a
  * caller supplies a backend.

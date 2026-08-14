@@ -16,7 +16,7 @@ import { GlinerRecognizer } from '../dist/recognizers/gliner-recognizer.js';
 import { IbanRecognizer } from '../dist/recognizers/iban-recognizer.js';
 import { RecognizerRegistry } from '../dist/registry.js';
 
-const DIR = '/Users/pointcoexpedro/Dev/presidio-wasm/models/gliner-pii-edge-v1.0';
+const DIR = '/Users/pointcoexpedro/Dev/presidio-web/models/gliner-pii-edge-v1.0';
 const tok = await AutoTokenizer.from_pretrained(DIR, { local_files_only: true });
 const gliner = new Gliner(await ort.InferenceSession.create(`${DIR}/onnx/model.onnx`),
   (t) => tok.encode(t, { add_special_tokens: false }), (ty, d, dm) => new ort.Tensor(ty, d, dm));

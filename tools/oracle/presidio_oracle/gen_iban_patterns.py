@@ -36,7 +36,7 @@ export const regexPerCountry: Record<string, string> = {table};
 
 
 def main() -> None:
-    out = ROOT / "packages/presidio-wasm/src/recognizers/iban-patterns.ts"
+    out = ROOT / "packages/presidio-web/src/recognizers/iban-patterns.ts"
     out.parent.mkdir(parents=True, exist_ok=True)
     table = json.dumps(dict(sorted(regex_per_country.items())), indent=2, ensure_ascii=False)
     out.write_text(

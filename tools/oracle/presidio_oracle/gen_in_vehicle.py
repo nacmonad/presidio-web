@@ -25,7 +25,7 @@ export const diplomaticCodes: string[] = {diplo};
 
 def main() -> None:
     r = InVehicleRegistrationRecognizer()
-    out = ROOT / "packages/presidio-wasm/src/validators/in-vehicle-data.ts"
+    out = ROOT / "packages/presidio-web/src/validators/in-vehicle-data.ts"
     dmap = {k: sorted(v) for k, v in sorted(r.state_rto_district_map.items())}
     out.write_text(HEADER.format(
         dmap=json.dumps(dmap, indent=2, ensure_ascii=False),

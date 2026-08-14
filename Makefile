@@ -4,7 +4,34 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff lemma-diff context-word-diff gen-context-words gen-stopwords engine-diff gliner-models gliner-bench gliner-diff type-drift
+.PHONY: oracle upstream-check venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff lemma-diff context-word-diff gen-context-words gen-stopwords engine-diff gliner-models gliner-bench gliner-diff type-drift
+
+## What has changed in Presidio's analyzer since the pinned commit?
+## Read-only: fetches, reports, and touches nothing. Bumping the submodule and running
+## `make oracle` turns any of it into a reviewable fixtures/ diff.
+upstream-check:
+	@cd $(ROOT)/reference/presidio && git fetch --quiet origin 2>/dev/null || true; \
+		PINNED=$$(git rev-parse --short HEAD); \
+		LATEST=$$(git rev-parse --short origin/main 2>/dev/null || git rev-parse --short FETCH_HEAD); \
+		echo "pinned   $$PINNED"; \
+		echo "upstream $$LATEST"; \
+		if [ "$$PINNED" = "$$LATEST" ]; then echo; echo "up to date."; exit 0; fi; \
+		N=$$(git rev-list --count HEAD..$$LATEST -- presidio-analyzer/presidio_analyzer 2>/dev/null || echo 0); \
+		echo; echo "$$N analyzer commit(s) behind"; echo; \
+		echo "recognizers touched:"; \
+		git diff --name-only HEAD..$$LATEST -- presidio-analyzer/presidio_analyzer/predefined_recognizers 2>/dev/null \
+			| sed 's|.*/||' | sort -u | sed 's/^/  /' | head -30; \
+		echo; echo "engine / core touched:"; \
+		git diff --name-only HEAD..$$LATEST -- \
+			presidio-analyzer/presidio_analyzer/analyzer_engine.py \
+			presidio-analyzer/presidio_analyzer/pattern_recognizer.py \
+			presidio-analyzer/presidio_analyzer/entity_recognizer.py \
+			presidio-analyzer/presidio_analyzer/context_aware_enhancers \
+			presidio-analyzer/presidio_analyzer/recognizer_registry 2>/dev/null \
+			| sed 's|.*/||' | sort -u | sed 's/^/  /' | head -20; \
+		echo; \
+		echo "next: bump the submodule, then \`make oracle\` -- the fixtures/ diff is the"; \
+		echo "      behavioural change, and the gates say whether the port still matches."
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -35,13 +62,13 @@ regex-spans:
 
 ## Validate the JS regex translation against Python, pattern by pattern.
 regex-diff: regex-spans
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/dist/conformance/regex-diff.js
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/dist/conformance/regex-diff.js
 
 ## Stage 2 conformance: ported validators vs Presidio.
 validation-diff:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/dist/conformance/validation-diff.js
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/dist/conformance/validation-diff.js
 
 ## Regenerate the IBAN country pattern table from the pinned submodule.
 gen-iban:
@@ -53,18 +80,18 @@ gen-in-vehicle:
 
 ## Stage 3 conformance: PatternRecognizer.analyze vs Presidio.
 recognizer-diff:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/dist/conformance/recognizer-diff.js
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/dist/conformance/recognizer-diff.js
 
 ## Stage 4a conformance: context enhancer vs Presidio, with spaCy artifacts supplied.
 context-diff:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/dist/conformance/context-diff.js
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/dist/conformance/context-diff.js
 
 ## Stage 4b conformance: browser lemmatizer vs the spaCy artifacts it replaces.
 lemma-diff:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/dist/conformance/lemma-diff.js
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/dist/conformance/lemma-diff.js
 
 ## Regenerate the context-word breadth fixture (needs spaCy, so it runs from the venv).
 gen-context-words:
@@ -76,13 +103,13 @@ gen-stopwords:
 
 ## Stage 4b breadth: how many of the 541 declared context words survive the lemmatizer.
 context-word-diff:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/dist/conformance/context-word-diff.js
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/dist/conformance/context-word-diff.js
 
 ## Stage 5 conformance: AnalyzerEngine full pipeline vs Presidio.
 engine-diff:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/dist/conformance/engine-diff.js
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/dist/conformance/engine-diff.js
 
 ## Download GLiNER weights (~220 MB, gitignored). Apache-2.0.
 gliner-models:
@@ -97,13 +124,13 @@ gliner-models:
 
 ## Differential test: our GLiNER decode vs the reference Python implementation.
 gliner-diff:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/bench/gliner-diff.mjs
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/bench/gliner-diff.mjs
 
 ## Measure quantized vs full-precision GLiNER recall.
 gliner-bench:
-	@pnpm --filter presidio-wasm build >/dev/null
-	@node packages/presidio-wasm/bench/gliner.mjs
+	@pnpm --filter presidio-web build >/dev/null
+	@node packages/presidio-web/bench/gliner.mjs
 
 ## Fail if a Python struct has a field our TS types lack.
 type-drift:

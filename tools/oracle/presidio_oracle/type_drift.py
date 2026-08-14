@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "reference/presidio/presidio-analyzer"))
 # python struct -> (TS file, TS interface, {python field: why it is excluded})
 MAPPING = {
     "presidio_analyzer.nlp_engine.nlp_artifacts.NlpArtifacts": (
-        "packages/presidio-wasm/src/context-enhancer.ts",
+        "packages/presidio-web/src/context-enhancer.ts",
         "NlpArtifacts",
         {
             "nlp_engine": "python-only handle; the port has no engine object",
@@ -32,7 +32,7 @@ MAPPING = {
         },
     ),
     "presidio_analyzer.pattern.Pattern": (
-        "packages/presidio-wasm/src/types.ts",
+        "packages/presidio-web/src/types.ts",
         "Pattern",
         {
             "compiled_regex": "python compile cache; the port caches in the recognizer",
@@ -40,7 +40,7 @@ MAPPING = {
         },
     ),
     "presidio_analyzer.analysis_explanation.AnalysisExplanation": (
-        "packages/presidio-wasm/src/types.ts",
+        "packages/presidio-web/src/types.ts",
         "AnalysisExplanation",
         {"regex_flags": "flags live on the recognizer in the port"},
     ),

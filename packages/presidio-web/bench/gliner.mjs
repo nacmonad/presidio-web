@@ -12,7 +12,7 @@
 import { AutoTokenizer } from '@huggingface/transformers';
 import * as ort from 'onnxruntime-node';
 import { Gliner } from '../dist/nlp/gliner.js';
-const DIR = '/Users/pointcoexpedro/Dev/presidio-wasm/models/gliner-pii-edge-v1.0';
+const DIR = '/Users/pointcoexpedro/Dev/presidio-web/models/gliner-pii-edge-v1.0';
 const tok = await AutoTokenizer.from_pretrained(DIR, { local_files_only: true });
 const mk = async (f) => new Gliner(await ort.InferenceSession.create(`${DIR}/onnx/${f}`),
   (t) => tok.encode(t, { add_special_tokens: false }), (ty, d, dm) => new ort.Tensor(ty, d, dm));

@@ -1,4 +1,4 @@
-# presidio-wasm
+# presidio-web
 
 **PII detection that runs on the client, so the document never leaves the machine.**
 
@@ -95,7 +95,7 @@ Pattern and checksum detection — credit cards, IBANs, phone numbers, 70+ recog
 rather than a promise: a pattern-only consumer installs no ML dependency at all.
 
 ```ts
-import { AnalyzerEngine, RecognizerRegistry, IbanRecognizer } from 'presidio-wasm';
+import { AnalyzerEngine, RecognizerRegistry, IbanRecognizer } from 'presidio-web';
 
 const engine = new AnalyzerEngine({ registry: new RecognizerRegistry([...]) });
 engine.analyze('IBAN DE89370400440532013000', 'en');
@@ -147,6 +147,14 @@ Stages 1–5 are ported and verified; the pipeline runs end to end. Nothing has 
 actual browser — fp32 and quantized models load under ONNX Runtime Web's wasm backend, which is
 encouraging but not the same claim. The browser demo is designed but unbuilt; see
 [TODO.md](TODO.md).
+
+## Contributing
+
+The unusual thing about this project is that its correctness claims are mechanical: almost
+nothing is verified by reading code and agreeing it looks right, but by running Presidio and
+diffing. [CONTRIBUTING.md](CONTRIBUTING.md) covers the working method, how to keep a gate
+honest, what happens when Presidio changes (`make upstream-check`), and the rules for
+deliberately diverging from the reference.
 
 ## License
 

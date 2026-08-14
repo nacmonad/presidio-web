@@ -1,7 +1,7 @@
 {
-  "name": "presidio-wasm",
+  "name": "presidio-web",
   "version": "0.0.0",
-  "description": "Browser-native PII detection: a TypeScript port of Microsoft Presidio's analyzer",
+  "description": "Browser-native PII detection: a verified TypeScript port of Microsoft Presidio's analyzer",
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.js",

@@ -7,7 +7,7 @@ deterministic. Everything below is reproducible from the repo — no context nee
 
 ```bash
 make regex-diff validation-diff recognizer-diff context-diff lemma-diff context-word-diff engine-diff type-drift
-pnpm --filter presidio-wasm test
+pnpm --filter presidio-web test
 make gliner-models && make gliner-diff   # needs ~220 MB of weights, gitignored
 ```
 
@@ -109,7 +109,7 @@ Found while porting; each is independently useful to upstream regardless of this
       failing, and collapsing it to `False` would delete valid IBANs rather than
       mis-score them.*
       *Fix: add parametrized cases for lowercase and mixed-case checksum-valid IBANs.
-      Ours are in `packages/presidio-wasm/src/recognizers/iban.test.ts`.*
+      Ours are in `packages/presidio-web/src/recognizers/iban.test.ts`.*
 
 - [ ] **`MedicalLicenseRecognizer.__luhn_checksum` is not Luhn.**
       `medical_license_recognizer.py:65` implements the DEA registration-number check —
@@ -185,8 +185,8 @@ much they actually matter:
 - [x] `@huggingface/transformers` moved from dependency to **optional peer**. `gliner.ts`
       imports nothing from it — session, tokenizer and tensor factory are all injected — so
       the consumer decides whether to pay for it, and for `sharp` behind it.
-- [x] Subpath exports: `presidio-wasm` carries the whole pipeline including `Gliner` (the
-      module is tiny, since the backend is injected), while `presidio-wasm/wink` isolates
+- [x] Subpath exports: `presidio-web` carries the whole pipeline including `Gliner` (the
+      module is tiny, since the backend is injected), while `presidio-web/wink` isolates
       the only heavy static import, a 3.8 MB model.
 - [x] Verified as an external consumer would: installed via `file:` into a scratch package
       and imported **by package name**, not a `dist/` path. Pattern-only detection returns

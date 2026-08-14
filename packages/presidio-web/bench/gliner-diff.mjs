@@ -12,7 +12,7 @@ import { AutoTokenizer } from '@huggingface/transformers';
 import * as ort from 'onnxruntime-node';
 import { Gliner } from '../dist/nlp/gliner.js';
 
-const DIR = '/Users/pointcoexpedro/Dev/presidio-wasm/models/gliner-pii-edge-v1.0';
+const DIR = '/Users/pointcoexpedro/Dev/presidio-web/models/gliner-pii-edge-v1.0';
 const oracle = JSON.parse(readFileSync(new URL('../../../fixtures/gliner-oracle.json', import.meta.url), 'utf8'));
 const LABELS = ['name','phone number','email address','address','social security number','credit card number','date of birth'];
 

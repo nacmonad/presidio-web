@@ -153,7 +153,7 @@ is unchanged today). And `remove_duplicates` is not applied, which is fine only 
 `break` after the first accepted group already prevents overlapping spans.
 
 **Port decision:** reproduce all three. The stale explanation score is pinned by a test in
-`packages/presidio-wasm/src/recognizers/iban-recognizer.test.ts` so that a later upstream
+`packages/presidio-web/src/recognizers/iban-recognizer.test.ts` so that a later upstream
 fix surfaces as a visible failure rather than silent drift.
 
 ### Coverage note: the corpus barely tests the group fallback

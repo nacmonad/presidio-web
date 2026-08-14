@@ -9,7 +9,7 @@ over: the judgement belongs to the string being added (a surface form and its le
 different strings and can differ in stopword-ness) and the list should be spaCy's, since
 spaCy's keywords are what the port is reproducing.
 
-Output: packages/presidio-wasm/src/nlp/stopwords.ts
+Output: packages/presidio-web/src/nlp/stopwords.ts
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "reference/presidio/presidio-analyzer"))
 
-OUT = ROOT / "packages/presidio-wasm/src/nlp/stopwords.ts"
+OUT = ROOT / "packages/presidio-web/src/nlp/stopwords.ts"
 
 HEADER = """/**
  * spaCy's English stopword list. GENERATED -- run `make gen-stopwords`.
