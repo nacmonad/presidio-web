@@ -40,6 +40,7 @@ export interface PhoneRecognizerOptions {
   context?: string[];
   supportedRegions?: string[];
   leniency?: number;
+  supportedLanguage?: string;
 }
 
 interface Candidate {
@@ -138,6 +139,12 @@ export class PhoneRecognizer {
   readonly context: string[];
   readonly supportedRegions: string[];
   readonly leniency: number;
+  readonly supportedLanguage: string;
+
+  /** See `PatternRecognizer.supportedEntities`; upstream stores the plural. */
+  get supportedEntities(): string[] {
+    return [this.supportedEntity];
+  }
 
   private meta = new Metadata(metadata);
 
@@ -147,6 +154,7 @@ export class PhoneRecognizer {
     this.context = options.context ?? PHONE_CONTEXT;
     this.supportedRegions = options.supportedRegions ?? DEFAULT_SUPPORTED_REGIONS;
     this.leniency = options.leniency ?? 1;
+    this.supportedLanguage = options.supportedLanguage ?? 'en';
   }
 
   /** Every candidate the matcher accepts, across all configured regions. */

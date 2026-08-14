@@ -1,9 +1,38 @@
 {
   "name": "presidio-web",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Browser-native PII detection: a verified TypeScript port of Microsoft Presidio's analyzer",
+  "keywords": [
+    "pii",
+    "redaction",
+    "anonymization",
+    "presidio",
+    "privacy",
+    "gdpr",
+    "hipaa",
+    "ner",
+    "gliner",
+    "onnx",
+    "browser",
+    "client-side",
+    "typescript"
+  ],
+  "homepage": "https://github.com/nacmonad/presidio-web#readme",
+  "bugs": {
+    "url": "https://github.com/nacmonad/presidio-web/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nacmonad/presidio-web.git",
+    "directory": "packages/presidio-web"
+  },
+  "author": "nacmonad",
   "license": "MIT",
   "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
@@ -14,34 +43,50 @@
     "./wink": {
       "types": "./dist/nlp/wink.d.ts",
       "import": "./dist/nlp/wink.js"
-    }
+    },
+    "./package.json": "./package.json"
   },
   "files": [
-    "dist"
+    "dist",
+    "!dist/**/*.test.*",
+    "!dist/conformance"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "build:dist": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
+    "prepack": "npm run build:dist",
     "test": "node --test 'dist/**/*.test.js'",
     "conformance": "node dist/conformance/run.js"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.13.10"
+  },
+  "peerDependencies": {
+    "@huggingface/transformers": ">=3",
+    "wink-eng-lite-web-model": ">=1.8",
+    "wink-nlp": ">=2"
+  },
+  "peerDependenciesMeta": {
+    "@huggingface/transformers": {
+      "optional": true
+    },
+    "wink-eng-lite-web-model": {
+      "optional": true
+    },
+    "wink-nlp": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@huggingface/transformers": "^4.2.0",
     "@types/node": "^22.10.0",
     "onnxruntime-node": "^1.27.0",
     "onnxruntime-web": "^1.27.0",
-    "typescript": "^5.7.0"
-  },
-  "dependencies": {
-    "libphonenumber-js": "^1.13.10",
+    "typescript": "^5.7.0",
     "wink-eng-lite-web-model": "^1.8.1",
     "wink-nlp": "^2.4.0"
-  },
-  "peerDependencies": {
-    "@huggingface/transformers": ">=3"
-  },
-  "peerDependenciesMeta": {
-    "@huggingface/transformers": {
-      "optional": true
-    }
   }
 }

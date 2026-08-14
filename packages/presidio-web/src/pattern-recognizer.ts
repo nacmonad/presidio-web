@@ -74,6 +74,16 @@ export class PatternRecognizer {
   readonly globalRegexFlags: number;
   readonly config: Record<string, unknown>;
 
+  /**
+   * Upstream keeps the plural on `EntityRecognizer` (`entity_recognizer.py:60`);
+   * `PatternRecognizer` takes the singular and passes `supported_entities=[supported_entity]`
+   * up to it (`pattern_recognizer.py:73`). Mirrored so a recognizer satisfies
+   * `RegisteredRecognizer` and can be handed to a `RecognizerRegistry` directly.
+   */
+  get supportedEntities(): string[] {
+    return [this.supportedEntity];
+  }
+
   private compiled = new Map<string, RegExp>();
 
   constructor(options: PatternRecognizerOptions) {

@@ -13,12 +13,6 @@ importers:
       libphonenumber-js:
         specifier: ^1.13.10
         version: 1.13.10
-      wink-eng-lite-web-model:
-        specifier: ^1.8.1
-        version: 1.8.1
-      wink-nlp:
-        specifier: ^2.4.0
-        version: 2.4.0
     devDependencies:
       '@huggingface/transformers':
         specifier: ^4.2.0
@@ -35,6 +29,12 @@ importers:
       typescript:
         specifier: ^5.7.0
         version: 5.9.3
+      wink-eng-lite-web-model:
+        specifier: ^1.8.1
+        version: 1.8.1
+      wink-nlp:
+        specifier: ^2.4.0
+        version: 2.4.0
 
 packages:
 
