@@ -155,6 +155,94 @@ Not upstream-worthy, recorded for context: Presidio imports `regex` rather than 
 `re` (`pattern.py:4`, `pattern_recognizer.py:6`). Deliberate — it needs
 `finditer(timeout=)` — but undocumented and consequential for anyone reimplementing.
 
+## Browser demo — design, to argue before any code
+
+### Should the demo be a separate project?
+
+**Yes — a separate repo consuming this one as a package.** Three reasons, in order of how
+much they actually matter:
+
+1. **The commercial surface must not sit inside the MIT library.** The product direction
+   below involves a merchant-of-record payment path, x402 inference passthrough and a paid
+   TEE tier. This library is the open-source artifact whose whole pitch is auditability;
+   the site is a business. Entangling them makes the licence story worse and the
+   contribution story harder.
+2. **It is the same integration path SoulVault will use.** SoulVault consumes this as a
+   dependency. If the demo does too, the demo *is* the integration test for the public API.
+   A demo living in this repo can reach into `dist/` and never exercise the entry point
+   anyone else has.
+3. **Dependency hygiene.** A demo brings a bundler, a UI framework, a service worker
+   toolchain. None of that belongs near a package whose credibility rests on being a
+   small, dependency-light, conformance-tested port.
+
+**Prerequisite, and it is currently broken:** `package.json` declares
+`main: "./dist/index.js"` and there is **no `src/index.ts`**, so the package cannot be
+imported at all today. Before any consumer exists:
+
+- [ ] Write `src/index.ts` with a deliberate public surface — `AnalyzerEngine`,
+      `RecognizerRegistry`, `NlpEngine`, the recognizers, `Gliner`, and the `Detector` /
+      `Lemmatizer` / `RegisteredRecognizer` interfaces. Decide what stays internal.
+- [ ] **Reconsider `@huggingface/transformers` as a hard dependency.** `gliner.ts` imports
+      nothing from it — session, tokenizer and tensor factory are all injected. It is only
+      needed to *build* a tokenizer, which is the consumer's choice. It should be a peer or
+      optional dependency, especially as it drags in `sharp`. Same question for
+      `onnxruntime-web`, currently a devDependency and correctly so.
+- [ ] Ship subpath exports so a pattern-only consumer never pulls the ML path:
+      `presidio-wasm` (engine + recognizers), `presidio-wasm/nlp` (wink),
+      `presidio-wasm/gliner`. Tree-shaking alone will not save a consumer from a 3.8 MB
+      wink model they never asked for.
+- [ ] During development link locally (`pnpm link` or `file:`) rather than publishing, so
+      iteration stays fast without a release cycle.
+
+### Runtime architecture
+
+**Two tiers, not one load.** Patterns plus wink are ~1 MB and effectively instant;
+GLiNER is 173 MB and needs a download. Blocking the first behind the second wastes the
+best property this design has — that regex, checksum and context detection are *already*
+useful with no model at all. Tier 1 should return results immediately and tier 2 should
+merge in when the model is ready, with the UI making that visible rather than hiding it
+behind one long spinner.
+
+**Worker, not main thread.** ORT Web compiles wasm and runs ~20 ms/doc inference (Node
+timing; browser will be slower). Both block. The `AnalyzerEngine` staying *synchronous*,
+which fell out of the `NlpArtifacts` design, makes the split clean: the worker owns
+`NlpEngine.processText` (the async, expensive half) and can own the engine too, with only
+text in and results out. Structured-clone cost is negligible against inference.
+
+**Execution provider: wasm baseline, WebGPU opportunistic.** wasm is the only one proven
+here — fp32 and quint8 both load under `onnxruntime-web`. WebGPU is faster but coverage is
+uneven and the ModernBERT encoder may lack kernels for some ops. Measure before committing;
+do not make WebGPU a requirement.
+
+- [ ] Measure wasm vs WebGPU on the same documents, in a real browser, and record it the
+      way every other number in this project is recorded.
+- [ ] Check SIMD and multi-threading (needs COOP/COEP headers, which constrains hosting).
+
+**Caching: OPFS, not Cache Storage.** 173 MB in Cache Storage invites quota pressure and
+silent eviction, especially on Safari. OPFS gives durable storage, resumable chunked
+writes, and a progress signal worth showing. This decision shapes the loading UI, so make
+it before designing that UI.
+
+- [ ] Confirm actual quota behaviour per browser rather than trusting documentation.
+- [ ] Decide the eviction story: what happens when the model disappears mid-session.
+
+**PWA: yes, and for a real reason.** The offline story *is* the privacy story. A page that
+works with the network disconnected is a demonstrable claim rather than a marketing one —
+open devtools, go offline, redact a document. That is worth more than any privacy-policy
+copy, and it is the single most persuasive demo this project can give.
+
+### Open questions
+
+- [ ] Where does the manual review UI live — demo only, or a component the library ships?
+      It leans product, but it is also the thing that makes the tool trustworthy.
+- [ ] Which GLiNER labels are the default schema? Zero-shot means the label list is a
+      product decision, not a model property, and it directly sets recall.
+- [ ] Chunking for long documents. GLiNER has `max_len: 2048` and the encoder is quadratic
+      in attention; a real document needs a windowing strategy with overlap, and spans that
+      straddle a boundary need merging.
+- [ ] Worker warm-up policy: eager on page load, or on first use? Eager burns bandwidth for
+      visitors who never redact anything.
+
 ## Contribution queue
 
 Everything found while porting, ranked by how ready it is to become a PR. Each is
