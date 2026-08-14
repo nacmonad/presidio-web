@@ -238,9 +238,36 @@ constrains what the surrounding product can do, so record it here rather than re
             agreement on a small sample, and the sample is now the limit on what it proves.
       - [ ] Wire it in behind the `Detector` interface and into `RecognizerRegistry`, so it
             fills the `SpacyRecognizer` slot and unblocks the 31 skipped engine cases.
-      - [ ] **Nothing has ever run in a browser.** wink and GLiNER are both verified only
-            under Node. This is the largest unvalidated premise in the project.
-      - [ ] fp16 (86.6 MB) is now an optimisation, not a gate. Measure if load time matters.
+      - [ ] **First browser-runtime evidence, and it is only partial.** fp32 and quint8
+            both load under `onnxruntime-web`'s wasm backend, which is what a browser uses.
+            Still nothing has run in an actual browser — no page, no worker, no cache — and
+            wink and libphonenumber-js remain Node-only verified.
+      **fp16 is dead — it does not load under any backend.** Measured, not assumed:
+
+      | model | onnxruntime-node (CPU) | onnxruntime-web (wasm) |
+      | --- | --- | --- |
+      | `model_fp16.onnx` | fails | fails |
+      | `model_quint8.onnx` | loads | loads |
+      | `model.onnx` (fp32) | loads | loads |
+
+      ```
+      Type (tensor(float16)) of output arg
+        (/core/token_rep_layer/bert_layer/model/layers.0/attn/rotary_emb/Cast_1_output_0)
+        does not match expected type (tensor(float))
+      ```
+
+      A declared-type mismatch inside the graph, so it is a malformed export rather than a
+      missing CPU kernel — no execution provider will rescue it. The 86.6 MB middle option
+      does not exist in practice, which makes the fp32 decision the only one available and
+      settles the question rather than deferring it.
+      - [ ] Worth reporting to knowledgator: their `onnx/model_fp16.onnx` cannot be loaded.
+
+      **quint8 measured properly** — `make gliner-bench` and
+      `node bench/gliner-diff.mjs model_quint8.onnx`: 11/13 label recall against fp32's
+      13/13, and 13/14 exact spans against the reference with a mean score delta of
+      **-0.213**. So quantization mostly costs confidence rather than position: the spans it
+      does find are the right spans, scored about 0.2 lower, which matters if thresholds are
+      tuned on fp32 numbers.
       - [ ] WASM vs WebGPU throughput in an actual browser; timings above are Node.
 
 - [ ] **TEE/LLM inference stays optional.** It is the only component with marginal cost and

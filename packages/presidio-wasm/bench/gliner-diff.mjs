@@ -17,7 +17,8 @@ const oracle = JSON.parse(readFileSync(new URL('../../../fixtures/gliner-oracle.
 const LABELS = ['name','phone number','email address','address','social security number','credit card number','date of birth'];
 
 const tok = await AutoTokenizer.from_pretrained(DIR, { local_files_only: true });
-const g = new Gliner(await ort.InferenceSession.create(`${DIR}/onnx/model.onnx`),
+const MODEL = process.argv[2] ?? 'model.onnx';
+const g = new Gliner(await ort.InferenceSession.create(`${DIR}/onnx/${MODEL}`),
   (t) => tok.encode(t, { add_special_tokens: false }), (ty, d, dm) => new ort.Tensor(ty, d, dm));
 
 const key = (e) => `${e.label}|${e.start}|${e.end}`;
@@ -36,7 +37,7 @@ for (const c of oracle) {
 }
 const total = exact + missing;
 const avgGap = scoreGap.reduce((a,b)=>a+b,0) / (scoreGap.length || 1);
-console.log(`\ngliner-diff -- vs reference GLiNER 0.2.28, fp32, threshold 0.3\n`);
+console.log(`\ngliner-diff -- ${MODEL} vs reference GLiNER 0.2.28 (fp32), threshold 0.3\n`);
 console.log(`  exact span+label matches  ${exact} / ${total}`);
 console.log(`  missing                   ${missing}`);
 console.log(`  spurious                  ${spurious}`);

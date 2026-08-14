@@ -29,6 +29,11 @@ const CASES = [
   ['Contact: alice@corp.co.uk, phone 020 7946 0018.', ['email address','phone number']],
 ];
 
+// fp16 is deliberately absent: its exported graph does not load under *any* backend --
+// onnxruntime-node CPU and onnxruntime-web wasm both reject it with
+//   Type (tensor(float16)) of output arg (.../rotary_emb/Cast_1_output_0) does not match
+//   expected type (tensor(float))
+// which is a malformed export, not a missing kernel. See TODO.md.
 const models = { quint8: await mk('model_quint8.onnx'), fp32: await mk('model.onnx') };
 const stats = {};
 for (const [name, g] of Object.entries(models)) {
