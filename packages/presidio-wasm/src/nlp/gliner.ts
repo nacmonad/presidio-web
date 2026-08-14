@@ -43,8 +43,12 @@ export interface GlinerOptions {
   /** Minimum span score. The model card suggests 0.3; the library default is 0.5. */
   threshold?: number;
   /**
-   * Drop a span that overlaps a higher-scoring one of *any* label. GLiNER calls this flat
-   * NER. Off by default, matching the reference, so "Jane" can be a name inside an address.
+   * Drop a span that overlaps a higher-scoring one of *any* label — GLiNER calls this flat
+   * NER, and `predict_entities` defaults it to `True`, so this does too.
+   *
+   * Not cosmetic: with it off, "415-555-1234" comes back as both a phone number (0.925)
+   * and a social security number (0.347). Set `flat: false` to allow nested entities, such
+   * as a name inside an address, and accept those cross-label duplicates.
    */
   flat?: boolean;
 }
@@ -67,14 +71,28 @@ export const DEFAULT_SPECIAL_TOKENS: GlinerSpecialTokens = {
 const sigmoid = (x: number): number => (x >= 0 ? 1 / (1 + Math.exp(-x)) : Math.exp(x) / (1 + Math.exp(x)));
 
 /**
- * Split on whitespace, keeping each word's character offsets.
+ * Split text into the tokens GLiNER counts as words, keeping character offsets.
  *
- * `words_splitter_type` is `whitespace` in the model config, and offsets must survive the
- * round trip because the model reasons about *words* while callers need character spans.
+ * The model config says `words_splitter_type: "whitespace"`, which is a misnomer worth
+ * not trusting: `WhitespaceTokenSplitter` is
+ *
+ *   re.compile(r"\w+(?:[-_]\w+)*|\S")
+ *
+ * — a word of letters/digits/underscores (optionally hyphen- or underscore-joined), *or*
+ * any single non-space character. Punctuation is therefore its own token, which is what
+ * lets a span end cleanly at "Connor" in "Sarah Connor, DOB" instead of swallowing the
+ * comma and the next word.
+ *
+ * Splitting on plain whitespace instead cost both precision and confidence: spans came
+ * back as `"078-05-1120."` and `"Sarah Connor, DOB"`, and scores were ~0.6 where the
+ * reference reports ~0.94, because the word grid the model scores against was wrong.
+ *
+ * `\w` is Unicode-aware in Python but ASCII-only in JavaScript, so it is spelled out as
+ * `[\p{L}\p{N}_]` under the `u` flag rather than reusing `\w`.
  */
 export function splitWords(text: string): { word: string; start: number; end: number }[] {
   const words: { word: string; start: number; end: number }[] = [];
-  const re = /\S+/g;
+  const re = /[\p{L}\p{N}_]+(?:[-_][\p{L}\p{N}_]+)*|\S/gu;
   let match: RegExpExecArray | null;
   while ((match = re.exec(text)) !== null) {
     words.push({ word: match[0], start: match.index, end: match.index + match[0].length });
@@ -153,7 +171,7 @@ export class Gliner {
 
     const logits = output.logits;
     if (!logits) throw new Error('GLiNER model produced no `logits` output');
-    return this.decode(text, words, labels, logits, threshold, options.flat ?? false);
+    return this.decode(text, words, labels, logits, threshold, options.flat ?? true);
   }
 
   /**
@@ -211,8 +229,9 @@ export class Gliner {
 /**
  * Keep the highest-scoring span of each overlapping group.
  *
- * Default is per-label, matching GLiNER's non-flat mode: a name nested inside an address
- * is a real answer, and a PII tool wants both. `flat` collapses across labels too.
+ * `flat` (the default) resolves across labels, so one span of text gets one answer.
+ * Without it, resolution is per-label and genuinely nested entities survive — a name
+ * inside an address — at the cost of the same digits being two different PII types.
  */
 export function resolveOverlaps(entities: GlinerEntity[], flat: boolean): GlinerEntity[] {
   const sorted = [...entities].sort((a, b) => b.score - a.score || a.start - b.start);

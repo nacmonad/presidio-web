@@ -4,7 +4,7 @@ PY       := $(VENV)/bin/python
 ANALYZER := $(ROOT)/reference/presidio/presidio-analyzer
 RAW      := $(ROOT)/tools/oracle/.raw/capture.jsonl
 
-.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff lemma-diff context-word-diff gen-context-words gen-stopwords engine-diff gliner-models gliner-bench type-drift
+.PHONY: oracle venv capture normalize clean regex-spans regex-diff validation-diff gen-iban gen-in-vehicle recognizer-diff context-diff lemma-diff context-word-diff gen-context-words gen-stopwords engine-diff gliner-models gliner-bench gliner-diff type-drift
 
 ## Regenerate the differential-testing corpus from scratch.
 oracle: venv capture normalize
@@ -94,6 +94,11 @@ gliner-models:
 		test -s onnx/model_quint8.onnx || curl -sL -o onnx/model_quint8.onnx "$$B/onnx/model_quint8.onnx" && \
 		test -s onnx/model.onnx || curl -sL -o onnx/model.onnx "$$B/onnx/model.onnx"
 	@du -h models/gliner-pii-edge-v1.0/onnx/*.onnx
+
+## Differential test: our GLiNER decode vs the reference Python implementation.
+gliner-diff:
+	@pnpm --filter presidio-wasm build >/dev/null
+	@node packages/presidio-wasm/bench/gliner-diff.mjs
 
 ## Measure quantized vs full-precision GLiNER recall.
 gliner-bench:

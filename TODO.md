@@ -192,27 +192,46 @@ constrains what the surrounding product can do, so record it here rather than re
       all five words (~0.95). A span therefore scores as its weakest link,
       `min(start[i], end[j], inside[i..j])`.
 
-      **Quantization is expensive here — `make gliner-bench`:**
+      **Verified against the reference implementation — `make gliner-diff`:**
+      14 / 14 exact span+label matches, 0 missing, 0 spurious, mean score delta -0.000,
+      against `gliner` 0.2.28 running the same model. `fixtures/gliner-oracle.json` records
+      the reference output, the same way Presidio's behaviour is recorded.
+
+      Getting there fixed two real bugs, neither of which eyeballing would have caught:
+
+      1. **The word splitter.** The config says `words_splitter_type: "whitespace"`, which
+         is a misnomer — `WhitespaceTokenSplitter` is `re.compile(r"\w+(?:[-_]\w+)*|\S")`,
+         so punctuation is its own token. Splitting on actual whitespace gave spans like
+         `"078-05-1120."` and `"Sarah Connor, DOB"` and scores around 0.6 where the
+         reference reports 0.94 — the word grid the model scores against was simply wrong.
+      2. **`flat` defaulted to false.** `predict_entities` has `flat_ner: bool = True`, so
+         overlap resolution runs across labels. With it off, "415-555-1234" came back as
+         both a phone number (0.925) and a social security number (0.347).
+
+      **Correction to an earlier note in this file:** quantization is not nearly as costly
+      as first measured. That figure was mostly the splitter bug. Re-measured with the
+      decode correct — `make gliner-bench`:
 
       | precision | download | label recall | avg |
       | --- | --- | --- | --- |
-      | quint8 | 43.7 MB | **6 / 13** | 10 ms/doc |
-      | fp32 | 172.7 MB | **10 / 13** | 18 ms/doc |
+      | quint8 | 43.7 MB | 11 / 13 | 13 ms/doc |
+      | fp32 | 172.7 MB | **13 / 13** | 26 ms/doc |
 
-      quint8 loses names, credit cards, and international phone numbers that fp32 finds —
-      about 31 points of recall for a 4x smaller download. **Do not ship quint8 on this
-      evidence.** Caveat: 8 sentences and 13 labels, scored on whether the label was found
-      at all, not on span boundaries. Enough to reject a precision, not to accept one.
+      So ~15 points, not ~31. fp32 is still the one to ship — the decision is that download
+      size is acceptable once cached, and accuracy wins — but quint8 is a legitimate
+      fallback for constrained clients rather than the disaster the first number implied.
+      Caveat stands: 8 sentences, 13 labels, scored on label presence, not span boundaries.
 
-      - [ ] **Measure fp16 (86.6 MB)** — the untested middle, and now the most valuable
-            single measurement. Not yet downloaded.
-      - [ ] Build a real PII benchmark before trusting any of these numbers.
-      - [ ] **Span boundaries are loose**: whitespace splitting keeps punctuation attached,
-            so spans come back as `"078-05-1120."` and
-            `"1600 Pennsylvania Avenue Northwest, and"`. Faithful to GLiNER's own splitter,
-            but wrong for redaction — needs boundary trimming before it reaches a UI.
+      **Decision taken: ship fp32.** Download size is acceptable once cached; the UI
+      carries the expectation with a visible one-time progress affordance.
+
+      - [ ] Widen `fixtures/gliner-oracle.json` beyond 7 texts. 14 matches is exact
+            agreement on a small sample, and the sample is now the limit on what it proves.
       - [ ] Wire it in behind the `Detector` interface and into `RecognizerRegistry`, so it
             fills the `SpacyRecognizer` slot and unblocks the 31 skipped engine cases.
+      - [ ] **Nothing has ever run in a browser.** wink and GLiNER are both verified only
+            under Node. This is the largest unvalidated premise in the project.
+      - [ ] fp16 (86.6 MB) is now an optimisation, not a gate. Measure if load time matters.
       - [ ] WASM vs WebGPU throughput in an actual browser; timings above are Node.
 
 - [ ] **TEE/LLM inference stays optional.** It is the only component with marginal cost and

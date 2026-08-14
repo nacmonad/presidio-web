@@ -1,0 +1,135 @@
+[
+ {
+  "text": "John Smith called from 415-555-1234 about his account.",
+  "entities": [
+   {
+    "text": "John Smith",
+    "label": "name",
+    "start": 0,
+    "end": 10,
+    "score": 0.9304
+   },
+   {
+    "text": "415-555-1234",
+    "label": "phone number",
+    "start": 23,
+    "end": 35,
+    "score": 0.9253
+   }
+  ]
+ },
+ {
+  "text": "Please email maria.garcia@example.org before Friday.",
+  "entities": [
+   {
+    "text": "maria.garcia@example.org",
+    "label": "email address",
+    "start": 13,
+    "end": 37,
+    "score": 0.5776
+   }
+  ]
+ },
+ {
+  "text": "Patient Sarah Connor, DOB 1984-05-12, SSN 078-05-1120.",
+  "entities": [
+   {
+    "text": "Sarah Connor",
+    "label": "name",
+    "start": 8,
+    "end": 20,
+    "score": 0.948
+   },
+   {
+    "text": "1984-05-12",
+    "label": "date of birth",
+    "start": 26,
+    "end": 36,
+    "score": 0.9264
+   },
+   {
+    "text": "078-05-1120",
+    "label": "social security number",
+    "start": 42,
+    "end": 53,
+    "score": 0.9409
+   }
+  ]
+ },
+ {
+  "text": "He lives at 1600 Pennsylvania Avenue Northwest, and his SSN is 078-05-1120.",
+  "entities": [
+   {
+    "text": "1600 Pennsylvania Avenue Northwest",
+    "label": "address",
+    "start": 12,
+    "end": 46,
+    "score": 0.8538
+   },
+   {
+    "text": "078-05-1120",
+    "label": "social security number",
+    "start": 63,
+    "end": 74,
+    "score": 0.9511
+   }
+  ]
+ },
+ {
+  "text": "Contact: alice@corp.co.uk, phone 020 7946 0018.",
+  "entities": [
+   {
+    "text": "alice@corp.co.uk",
+    "label": "email address",
+    "start": 9,
+    "end": 25,
+    "score": 0.5761
+   },
+   {
+    "text": "020 7946 0018",
+    "label": "phone number",
+    "start": 33,
+    "end": 46,
+    "score": 0.943
+   }
+  ]
+ },
+ {
+  "text": "Dr. Emily Watson (cardiology) can be reached at +44 20 7946 0958.",
+  "entities": [
+   {
+    "text": "Dr. Emily Watson",
+    "label": "name",
+    "start": 0,
+    "end": 16,
+    "score": 0.9591
+   },
+   {
+    "text": "+44 20 7946 0958",
+    "label": "phone number",
+    "start": 48,
+    "end": 64,
+    "score": 0.9548
+   }
+  ]
+ },
+ {
+  "text": "Send the invoice to \"Robert Chen\", 42 Elm St., Boston.",
+  "entities": [
+   {
+    "text": "Robert Chen",
+    "label": "name",
+    "start": 21,
+    "end": 32,
+    "score": 0.8624
+   },
+   {
+    "text": "42 Elm St., Boston",
+    "label": "address",
+    "start": 35,
+    "end": 53,
+    "score": 0.9008
+   }
+  ]
+ }
+]
