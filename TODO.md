@@ -134,6 +134,55 @@ Not upstream-worthy, recorded for context: Presidio imports `regex` rather than 
 `re` (`pattern.py:4`, `pattern_recognizer.py:6`). Deliberate — it needs
 `finditer(timeout=)` — but undocumented and consequential for anyone reimplementing.
 
+## Contribution queue
+
+Everything found while porting, ranked by how ready it is to become a PR. Each is
+independently useful to its project regardless of this one.
+
+**Ready now — real bugs, one-line fixes, evidence already written up:**
+
+1. **presidio — `UsDriverLicenseRecognizer` missing `[`** (findings §2). One character.
+   The branch is dead code today and silently reduces recall. Ship with a test asserting
+   `AB12345` matches. *Best first PR: unarguable, tiny, clearly a bug.*
+2. **presidio — `remove_duplicates` returns tied results in nondeterministic order**
+   (findings §6). Fix is adding `entity_type` to the sort key. Comes with a reproducible
+   demonstration across eight `PYTHONHASHSEED` values, and the write-up already separates
+   what breaks (order) from what does not (membership).
+3. **presidio — `IbanRecognizer` drops the explanation-score update** (findings §5). One
+   line, copy-paste drift from `PatternRecognizer`. The corpus shows a result scored 1.0
+   whose own explanation still reads 0.5.
+4. **presidio — IBAN tri-state `None` branch has no test coverage.** Pure test PR, nothing
+   to argue about, and ours are already written in `iban.test.ts` to crib from.
+
+**Needs discussion before code:**
+
+5. **presidio — 201 of 541 declared context words can never match** (findings §4). Highest
+   real impact, but the fix is a design choice (match phrases against raw text, or split
+   on whitespace at registration), so open an issue before a PR.
+
+**Against other dependencies:**
+
+6. **libphonenumber-js — `VALID` leniency skips `isNationalPrefixPresentIfRequired`.**
+   The function already exists in `Leniency.js` and is called by the stricter levels; the
+   `VALID` call site is commented out with "Skipped for simplicity". Strong report: the fix
+   is uncommenting plus populating `nationalPrefix`, which currently never gets set.
+7. **libphonenumber-js — `PhoneNumberMatcher` rejects two leniency levels it implements.**
+   `STRICT_GROUPING` and `EXACT_GROUPING` exist in `Leniency.js` but the constructor's
+   validation only accepts `POSSIBLE` and `VALID`.
+8. **wink-nlp — `its.lemma` cannot be passed to `.out()` under its own types.** Typed
+   against `RawDocumentData` where `.out()` needs a `TokenItsFunction`, so the documented
+   call does not type-check.
+9. **knowledgator/gliner-pii-edge-v1.0 — `onnx/model_fp16.onnx` cannot be loaded** by any
+   execution provider; malformed export. Model-repo issue rather than a code PR.
+
+**Smallest:**
+
+10. **GLiNER — `WordsSplitter` docstring calls `whitespace` "Simple whitespace-based
+    splitting".** It is `re.compile(r"\w+(?:[-_]\w+)*|\S")`, which also splits punctuation
+    into its own tokens. The `WhitespaceTokenSplitter` docstring itself is accurate; only
+    the factory's option list and the `words_splitter_type` config value mislead. One-line
+    doc fix — but it cost real debugging here, so it is worth fixing.
+
 ## Product direction
 
 The point of this port is that **as much as possible runs in the client's browser**. That
