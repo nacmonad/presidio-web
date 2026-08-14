@@ -29,8 +29,6 @@ MAPPING = {
         {
             "nlp_engine": "python-only handle; the port has no engine object",
             "language": "carried on the recognizer, not the artifacts",
-            "entities": "spaCy NER output, replaced by GLiNER",
-            "scores": "accompanies entities, replaced with them",
         },
     ),
     "presidio_analyzer.pattern.Pattern": (

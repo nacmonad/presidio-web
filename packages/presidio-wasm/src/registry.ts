@@ -14,6 +14,7 @@
  * nothing about order, so matching it exactly is neither possible nor meaningful.
  */
 
+import type { NlpArtifacts } from './context-enhancer.js';
 import type { RecognizerResult } from './types.js';
 
 export interface RegisteredRecognizer {
@@ -26,7 +27,16 @@ export interface RegisteredRecognizer {
    * Empty when the recognizer sets none.
    */
   readonly scoreThresholds?: Record<string, number>;
-  analyze(text: string, entities?: string[], regexFlags?: number): RecognizerResult[];
+  /**
+   * @param nlpArtifacts Passed to every recognizer, as Presidio does. Pattern recognizers
+   *   ignore it; NLP-backed ones (GLiNER) read their entire result out of it.
+   */
+  analyze(
+    text: string,
+    entities?: string[],
+    regexFlags?: number,
+    nlpArtifacts?: NlpArtifacts | null,
+  ): RecognizerResult[];
 }
 
 export class RecognizerRegistry {

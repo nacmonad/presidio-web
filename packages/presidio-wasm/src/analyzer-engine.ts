@@ -98,7 +98,7 @@ export class AnalyzerEngine {
 
     const tagged: Tagged[] = [];
     for (const recognizer of recognizers) {
-      for (const result of recognizer.analyze(text, entities)) {
+      for (const result of recognizer.analyze(text, entities, undefined, artifacts)) {
         tagged.push({ result, recognizer });
       }
     }

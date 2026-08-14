@@ -16,6 +16,7 @@ import type { RecognizerResult } from '../types.js';
 import { IbanRecognizer } from './iban-recognizer.js';
 import { PhoneRecognizer, ZaPhoneNumberRecognizer } from './phone-recognizer.js';
 
+export { GlinerRecognizer } from './gliner-recognizer.js';
 export { IbanRecognizer } from './iban-recognizer.js';
 export { PhoneRecognizer, ZaPhoneNumberRecognizer } from './phone-recognizer.js';
 

@@ -22,7 +22,7 @@ make gliner-models && make gliner-diff   # needs ~220 MB of weights, gitignored
 | stage 5 — `AnalyzerEngine` | 30 agreed, 0 mismatch (44 skipped, see below) |
 | GLiNER vs reference `gliner` 0.2.28 | 14 / 14 spans, 0 spurious, score delta -0.000 |
 | type-drift | no drift |
-| unit tests | 52 pass |
+| unit tests | 57 pass |
 
 **The browser-detection premise now has a number behind it: a browser lemmatizer
 reproduces Presidio's context enhancement on 99.4% of the context words that work at
@@ -40,13 +40,34 @@ which becomes the LLM provider interface.
 was evaluated and rejected — it cannot run in a browser — so the runtime is a port with an
 injected session and tokenizer. Decision taken: ship fp32; size is fine once cached.
 
-**Next task — wire GLiNER into the registry behind a `Detector` interface.** It fills the
-`SpacyRecognizer` slot and unblocks 31 of the 44 skipped engine cases, which is the last
-structural gap in the pipeline.
+**GLiNER is wired in.** `NlpEngine.processText` (async) runs the lemmatizer and the
+detector once per document; `GlinerRecognizer` is a synchronous filter over
+`artifacts.entities`, exactly as Presidio's `SpacyRecognizer` reads spaCy's NER back out.
+So `AnalyzerEngine.analyze` stays synchronous and every existing gate is untouched.
+`bench/pipeline.mjs` shows patterns and GLiNER in one result list:
 
-**Then, and it is overdue: run something in a browser.** wink, libphonenumber-js and
-GLiNER are all verified only under Node. "Browser-native" is still an untested claim, and
-it is the largest unvalidated premise in the project.
+```
+1.000  CREDIT_CARD    "4095-2609-9393-4932"                CreditCardRecognizer
+1.000  IBAN_CODE      "DE89370400440532013000"             IbanRecognizer
+0.963  name           "Sarah Connor"                       GlinerRecognizer
+0.958  date of birth  "1984-05-12"                         GlinerRecognizer
+0.933  address        "1600 Pennsylvania Avenue Northwest"  GlinerRecognizer
+```
+
+Adding `entities`/`scores` to `NlpArtifacts` also removed the last two `type-drift`
+exemptions — those fields now exist rather than being declared out of scope.
+
+**Next: the browser, and it needs a design discussion before code.** wink,
+libphonenumber-js and GLiNER are verified only under Node; the only browser-runtime
+evidence so far is that fp32 and quint8 load under `onnxruntime-web`'s wasm backend.
+Open questions to settle first — worker vs main thread, WebGPU vs wasm, Cache Storage vs
+OPFS for a 173 MB model, whether this becomes a PWA, and what the UI shows during a
+one-time multi-minute download.
+
+The 31 engine cases whose registries hold `SpacyRecognizer` remain skipped: their expected
+results come from spaCy's NER, which GLiNER does not reproduce label-for-label. Reaching
+them would mean re-recording those cases against a GLiNER-backed engine, which makes them
+a new corpus rather than a conformance target.
 
 Follow the working method below — types → capture → harness → implement.
 And check the corpus actually *discriminates* before trusting a green run: the IBAN

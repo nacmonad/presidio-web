@@ -33,6 +33,25 @@ export interface NlpArtifacts {
    * which is how the stage 4a corpus keeps verifying.
    */
   surfaces?: string[];
+  /**
+   * Named entities found by the NLP engine, in character offsets.
+   *
+   * Presidio's `SpacyRecognizer` exists only to read these back out —
+   * "since the spaCy pipeline is ran by the AnalyzerEngine/SpacyNlpEngine, this recognizer
+   * only extracts the entities from the NlpArtifacts and returns them". GLiNER takes that
+   * slot here, which is what lets an async model sit behind a synchronous recognizer: the
+   * inference happens once, while artifacts are being produced.
+   */
+  entities?: NerEntity[];
+  /** Parallel to `entities`; spaCy has no per-entity confidence and uses a flat default. */
+  scores?: number[];
+}
+
+/** One NER span. Mirrors a spaCy `Span`: `label_`, `start_char`, `end_char`. */
+export interface NerEntity {
+  label: string;
+  start: number;
+  end: number;
 }
 
 export interface ContextEnhancerOptions {
