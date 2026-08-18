@@ -1,43 +1,61 @@
+<img src="https://raw.githubusercontent.com/nacmonad/presidio-web/main/.github/assets/presidio-web-mark.png" alt="" width="80" height="80">
+
 # presidio-web
 
-**PII detection that runs on the client, so the document never leaves the machine.**
+**Presidio, right in your browser.** PII detection that runs on the client, so the document never
+leaves the machine.
 
-A TypeScript port of [Microsoft Presidio](https://github.com/microsoft/presidio)'s analyzer —
-the recognizer registry, pattern and checksum validators, context-aware score enhancement and
-analysis explanations — rebuilt to run in a browser and verified case-for-case against the
-Python original.
+**[Try it in your browser →](https://nacmonad.github.io/presidio-web-demo/)** — no install, no upload.
+
+[![npm](https://img.shields.io/npm/v/presidio-web?style=flat-square&color=4B83E6&labelColor=050B11&logo=npm&logoColor=white)](https://www.npmjs.com/package/presidio-web)
+[![CI](https://img.shields.io/github/actions/workflow/status/nacmonad/presidio-web/ci.yml?branch=main&style=flat-square&label=CI&color=36C6AD&labelColor=050B11)](https://github.com/nacmonad/presidio-web/actions/workflows/ci.yml)
+[![conformance](https://img.shields.io/badge/conformance-4%2C204%20cases%20%C2%B7%200%20mismatches-36C6AD?style=flat-square&labelColor=050B11)](https://github.com/nacmonad/presidio-web#verified-against-presidio-not-asserted)
+[![license](https://img.shields.io/badge/license-MIT-4B83E6?style=flat-square&labelColor=050B11)](https://github.com/nacmonad/presidio-web/blob/main/LICENSE)
+
+A TypeScript port of [Microsoft Presidio](https://github.com/microsoft/presidio)'s analyzer — the
+recognizer registry, pattern and checksum validators, context-aware score enhancement and analysis
+explanations — rebuilt to run in a browser and verified case-for-case against the Python original.
 
 ```bash
 npm install presidio-web
 ```
 
-## Why
-
-Every hosted redaction service asks you to upload the document you are trying to protect. That
-is not a policy problem, it is an architecture problem: a service that receives your plaintext
-can always see your plaintext, whatever its privacy page says.
-
-Presidio is the de-facto open-source PII framework and it is Python, which rules out the one
-architecture where "we never see your data" is a structural fact rather than a promise. This
-port moves the analyzer to where the document already is.
-
-## Two tiers, and you only pay for what you use
-
-Pattern and checksum detection — credit cards, IBANs, phone numbers, 70+ recognizers — is about
-1 MB and effectively instant. ML detection for names, addresses and free-text entities is a
-173 MB model. The split is a packaging fact, not a promise: **a pattern-only consumer installs
-no ML dependency and no NLP model at all.**
-
 ```ts
 import { AnalyzerEngine, RecognizerRegistry, IbanRecognizer } from 'presidio-web';
 
 const engine = new AnalyzerEngine({ registry: new RecognizerRegistry([new IbanRecognizer()]) });
+
 engine.analyze('IBAN DE89370400440532013000', 'en');
 // [{ entityType: 'IBAN_CODE', start: 5, end: 27, score: 1.0, ... }]
 ```
 
-Context-aware scoring needs a lemmatizer, which lives behind its own subpath so the 3.8 MB model
-never enters a bundle that does not ask for it:
+No service, no Python, no build step. ESM, typed, side-effect free.
+
+## Why
+
+Every hosted redaction service asks you to upload the document you are trying to protect. That is
+not a policy problem, it is an architecture problem: a service that receives your plaintext can
+always see your plaintext, whatever its privacy page says.
+
+Presidio is the de-facto open-source PII framework and it is Python, which rules out the one
+architecture where "we never see your data" is a structural fact rather than a promise. This port
+moves the analyzer to where the document already is.
+
+## Three tiers, and you only download what you use
+
+All three are MIT-licensed and free. The only thing that differs is what each one weighs.
+
+| you want | you install | what it weighs |
+| --- | --- | --- |
+| patterns and checksums — cards, IBANs, phones, 70+ recognizers | `presidio-web` | ~1 MB, effectively instant |
+| context-aware scoring | `+ wink-nlp` `wink-eng-lite-web-model` | 3.8 MB model |
+| names, addresses, free-text entities | `+` a GLiNER ONNX session you supply | 173 MB model |
+
+The split is a packaging fact, not a promise: **a pattern-only consumer installs no ML dependency
+and no NLP model at all.**
+
+Context-aware scoring needs a lemmatizer, which lives behind its own subpath so its model never
+enters a bundle that does not ask for it:
 
 ```bash
 npm install wink-nlp wink-eng-lite-web-model
@@ -47,11 +65,10 @@ npm install wink-nlp wink-eng-lite-web-model
 import { WinkLemmatizer } from 'presidio-web/wink';
 ```
 
-Adding GLiNER for names and free-text entities keeps the engine synchronous: inference happens
-once while NLP artifacts are produced, mirroring how Presidio runs spaCy before any recognizer
-executes. The ONNX session, tokenizer and tensor factory are **injected**, so this library never
-imports a backend — the same code runs under `onnxruntime-web` in a browser or
-`onnxruntime-node` in tests.
+Adding GLiNER for names and free-text entities keeps the engine synchronous: inference happens once
+while NLP artifacts are produced, mirroring how Presidio runs spaCy before any recognizer executes.
+The ONNX session, tokenizer and tensor factory are **injected**, so this library never imports a
+backend — the same code runs under `onnxruntime-web` in a browser or `onnxruntime-node` in tests.
 
 ```
 1.000  CREDIT_CARD    "4095-2609-9393-4932"
@@ -61,11 +78,15 @@ imports a backend — the same code runs under `onnxruntime-web` in a browser or
 0.933  address        "1600 Pennsylvania Avenue Northwest"
 ```
 
+A complete browser integration — module worker, injected ONNX session, OPFS model storage, WebGPU
+with a WASM fallback, result merging — is in presidio-web-demo:
+[try it](https://nacmonad.github.io/presidio-web-demo/), or read [the source](https://github.com/nacmonad/presidio-web-demo).
+
 ## Fidelity
 
-Held to Presidio's own behaviour by a corpus extracted from Presidio's test suite — **4,204
-cases** captured at commit `760d6c8`, recorded per pipeline stage so a failure is attributable
-rather than merely detectable.
+Held to Presidio's own behaviour by a corpus extracted from Presidio's test suite — **4,204 cases**
+captured at commit `760d6c8`, recorded per pipeline stage so a failure is attributable rather than
+merely detectable.
 
 | stage | what it checks | result |
 | --- | --- | --- |
@@ -77,13 +98,14 @@ rather than merely detectable.
 | 5 · analyzer engine | registry, thresholds, allow lists, deduplication | **30**, 0 mismatch |
 | GLiNER | vs the reference Python implementation, same model | **14 / 14** spans, score delta −0.000 |
 
-Plus 57 unit tests covering the branches the corpus provably cannot reach.
+Plus 57 unit tests covering the branches the corpus provably cannot reach. Every gate but stage 1
+runs from the committed corpus with no Python installed, on every push.
 
 **What these numbers do not say.** Green gates measure agreement with Presidio, not detection
-quality in absolute terms — a faithful port inherits its false negatives too. Several gates are
-also narrower than their case counts suggest, and that is written down rather than glossed: the
-329-case IBAN gate still passes at 327 with the mechanism it exists to test removed, and the 30
-engine cases exercise no allow list, threshold or entity filter at all.
+quality in absolute terms — a faithful port inherits its false negatives too. Several gates are also
+narrower than their case counts suggest, and that is written down rather than glossed: the 329-case
+IBAN gate still passes at 327 with the mechanism it exists to test removed, and the 30 engine cases
+exercise no allow list, threshold or entity filter at all.
 
 ## What had to change to leave Python
 
@@ -95,31 +117,44 @@ engine cases exercise no allow list, threshold or entity filter at all.
 | spaCy NER | [GLiNER](https://github.com/urchade/GLiNER) via ONNX | 14 / 14 exact spans against the reference |
 
 Arithmetic needed care too: IBAN's mod-97 checksum reaches 46 digits, far past
-`Number.MAX_SAFE_INTEGER`. A running remainder agrees with Python on all 420 corpus IBANs,
-where naive `Number()` agrees on 17.
+`Number.MAX_SAFE_INTEGER`. A running remainder agrees with Python on all 420 corpus IBANs, where
+naive `Number()` agrees on 17.
 
 Nothing here is compiled to WebAssembly. The name refers to where it runs, not how it was built.
 
+## Privacy boundary
+
+Analysis happens in the calling process — your tab, your worker, your Node process. The library
+opens no network connections, writes no storage and emits no telemetry.
+
+Two qualifications, because the point of this project is that claims are checkable: enabling GLiNER
+fetches model artifacts from wherever you host them (model file names, not document content), and
+detecting PII locally says nothing about what the rest of your system does with the text
+afterwards. This is a building block for a privacy boundary, not a compliance program.
+
 ## Status
 
-`0.1.0`. Stages 1–5 are ported and verified and the pipeline runs end to end, but the API will
-move before 1.0 and nothing has yet run in a real browser — models load under ONNX Runtime Web's
-wasm backend, which is encouraging but not the same claim.
+`0.1.0`. Stages 1–5 are ported and verified and the pipeline runs end to end, but the API will move
+before 1.0, and browser evidence is still thinner than the conformance numbers: models load under
+ONNX Runtime Web's wasm backend and the demo drives this package from a Web Worker, but there is no
+automated in-browser gate yet.
 
 Two known refusals rather than silent wrong answers: phone-number leniency levels 2 and 3
 (`STRICT_GROUPING`, `EXACT_GROUPING`) are unsupported, because libphonenumber-js implements only
-`POSSIBLE` and `VALID`.
+`POSSIBLE` and `VALID`. `EmailRecognizer` is not ported yet.
 
 ## More
 
 Method, per-stage corpus design, the divergence policy and nine defects reported upstream are in
-the [repository](https://github.com/nacmonad/presidio-web).
+the [repository](https://github.com/nacmonad/presidio-web) — start with
+[ABOUT](https://github.com/nacmonad/presidio-web/blob/main/ABOUT.md) or
+[CONTRIBUTING](https://github.com/nacmonad/presidio-web/blob/main/CONTRIBUTING.md).
 
 ## License
 
-[MIT](LICENSE), matching upstream Presidio.
+[MIT](https://github.com/nacmonad/presidio-web/blob/main/LICENSE), matching upstream Presidio.
 
 This is a derivative work of [Microsoft Presidio](https://github.com/microsoft/presidio)
 (Copyright (c) Presidio Contributors, MIT). Both the ported source and the corpus — generated by
-executing Presidio's own test suite — incorporate upstream work; the attribution section of
-[LICENSE](LICENSE) applies. **Not affiliated with or endorsed by Microsoft.**
+executing Presidio's own test suite — incorporate upstream work; the attribution section of LICENSE
+applies. **Not affiliated with or endorsed by Microsoft.**

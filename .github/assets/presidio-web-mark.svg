@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="pw-mark-title pw-mark-desc">
+  <title id="pw-mark-title">Presidio Web</title>
+  <desc id="pw-mark-desc">A capital P and separated teal processing bars forming a W in the open baseline of a rounded browser window.</desc>
+  <g fill="none" stroke="#4B83E6" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M168.56118 436H132c-31 0-56-25-56-56V132c0-31 25-56 56-56h248c31 0 56 25 56 56v248c0 31-25 56-56 56h-2"/>
+    <path d="M76 160H436"/>
+  </g>
+  <g fill="#4B83E6">
+    <circle cx="126" cy="118" r="12"/>
+    <circle cx="164" cy="118" r="12"/>
+    <circle cx="202" cy="118" r="12"/>
+    <path d="M142 362V214h72c55 0 89 27 89 73 0 47-34 75-89 75h-28v90.53542h-44zm44-38h28c29 0 44-12 44-37 0-23-15-35-44-35h-28z"/>
+  </g>
+  <g fill="#36C6AD" transform="translate(-44.38455 21.757132)">
+    <rect x="286" y="362" width="16" height="68" rx="8"/>
+    <rect x="310" y="386" width="16" height="44" rx="8"/>
+    <rect x="334" y="362" width="16" height="68" rx="8"/>
+    <rect x="358" y="386" width="16" height="44" rx="8"/>
+    <rect x="382" y="362" width="16" height="68" rx="8"/>
+  </g>
+</svg>
