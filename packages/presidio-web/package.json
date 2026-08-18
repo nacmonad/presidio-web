@@ -17,7 +17,7 @@
     "client-side",
     "typescript"
   ],
-  "homepage": "https://github.com/nacmonad/presidio-web#readme",
+  "homepage": "https://nacmonad.github.io/presidio-web-demo/",
   "bugs": {
     "url": "https://github.com/nacmonad/presidio-web/issues"
   },
@@ -59,7 +59,7 @@
     "build:dist": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsc -p tsconfig.build.json",
     "prepack": "npm run build:dist",
     "test": "node --test 'dist/**/*.test.js'",
-    "conformance": "node dist/conformance/run.js"
+    "conformance": "node dist/conformance/validation-diff.js && node dist/conformance/recognizer-diff.js && node dist/conformance/context-diff.js && node dist/conformance/lemma-diff.js && node dist/conformance/context-word-diff.js && node dist/conformance/engine-diff.js"
   },
   "dependencies": {
     "libphonenumber-js": "^1.13.10"

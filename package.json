@@ -2,8 +2,11 @@
   "name": "presidio-web-monorepo",
   "private": true,
   "license": "MIT",
+  "packageManager": "pnpm@10.30.3",
   "scripts": {
     "build": "pnpm -r build",
-    "conformance": "pnpm --filter presidio-web conformance"
+    "test": "pnpm --filter presidio-web test",
+    "conformance": "pnpm --filter presidio-web conformance",
+    "verify": "pnpm -r build && pnpm --filter presidio-web test && pnpm --filter presidio-web conformance"
   }
 }

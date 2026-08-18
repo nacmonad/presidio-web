@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: build · test · conformance
+    runs-on: ubuntu-latest
+    steps:
+      # The Presidio submodule is not needed here: every gate below runs from the
+      # committed corpus. Regenerating that corpus (`make oracle`) is what needs it.
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm --filter presidio-web build
+
+      - name: Unit tests
+        run: pnpm --filter presidio-web test
+
+      # Differential gates against the corpus extracted from Presidio's own suite.
+      # `regex-diff` is absent by design: it needs Python to dump reference spans first
+      # (`make regex-spans`), and its input is a gitignored intermediate.
+      - name: Conformance gates
+        run: pnpm --filter presidio-web conformance
