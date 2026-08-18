@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browser demo
+    url: https://github.com/nacmonad/presidio-web-demo
+    about: Issues with the demo application (worker, model install, UI) belong there.
+  - name: Microsoft Presidio
+    url: https://github.com/microsoft/presidio
+    about: This is a port. Detection behaviour inherited from Presidio is usually an upstream matter — see docs/upstream-findings.md first.

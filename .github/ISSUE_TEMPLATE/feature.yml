@@ -1,0 +1,33 @@
+name: Proposal
+description: A recognizer, an API change, or behaviour that goes beyond Presidio
+labels: [proposal]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Going beyond the reference is welcome, but it changes what the gates *mean* — once
+        behaviour is intentionally better than Presidio, "0 mismatches" stops being the goal for
+        that path and it needs its own evidence. See CONTRIBUTING.md → "Diverging from Presidio
+        deliberately".
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Port something Presidio has that this does not
+        - Change the public API
+        - Deliberately diverge from Presidio
+        - Tooling, docs or CI
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What and why
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How it would be measured
+      description: Which gate covers it, or what new evidence it would need.

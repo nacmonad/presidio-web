@@ -1,0 +1,54 @@
+name: Bug report
+description: Something in the package misbehaves — API, types, packaging, runtime
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Smallest snippet that shows it. Please redact any real PII from the sample text.
+      render: ts
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: Where it runs
+      multiple: true
+      options:
+        - Browser — main thread
+        - Browser — Web Worker
+        - Node
+        - Bundler (Vite, webpack, Next.js, …)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: presidio-web version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime / browser version
+  - type: checkboxes
+    id: tier
+    attributes:
+      label: Optional tiers in use
+      options:
+        - label: wink-nlp lemmatizer (`presidio-web/wink`)
+        - label: GLiNER via an injected ONNX session
