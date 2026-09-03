@@ -243,6 +243,109 @@ copy, and it is the single most persuasive demo this project can give.
 - [ ] Worker warm-up policy: eager on page load, or on first use? Eager burns bandwidth for
       visitors who never redact anything.
 
+## PDF layer — design, to argue before any code
+
+The demo proving the whole redaction flow forces the packaging question: what does this
+repo absorb, and what stays product? The split that falls out of the same reasoning that
+kept the demo out:
+
+**The core package stays text-in, spans-out.** Its credibility is mechanical — every stage
+diffs against Presidio. PDF handling has no Presidio counterpart to diff against, so
+anything PDF-shaped inside `presidio-web` would be the one unverified surface sitting under
+the conformance badge. Import-path legibility is worth something here: if PDF work lives at
+`presidio-web/pdf`, a reader of the README table can see it carries a different kind of
+guarantee before they build on it.
+
+**The repo absorbs the layer developers get wrong, not the plumbing.** Opening a PDF and
+painting boxes is product. The part that is genuinely hard — and easy to get *dangerously*
+wrong — is mapping analyzer spans onto PDF text runs, and the redaction discipline around
+burning them. That layer is small, pure, and testable with no PDF backend installed.
+
+### The seam
+
+Same pattern as `Gliner`'s injected ONNX session: the library never imports a PDF backend.
+The consumer injects one — pdf.js in a browser, `pdfjs-dist`'s legacy build or `unpdf`
+under Node.
+
+```ts
+// presidio-web/pdf — no static PDF dependency anywhere in the package
+export interface PdfTextItem {
+  page: number;                 // 0-based
+  text: string;                 // decoded text of the run
+  x: number; y: number;         // PDF user space — geometry is required, because
+  width: number; height: number; // redaction and hit-testing both need it
+}
+
+export interface PdfTextExtractor {
+  /** One flattened, decoded run at a time. */
+  extractItems(source: PdfSource): Promise<PdfTextItem[]>;
+}
+
+type PdfSource = Uint8Array | ArrayBuffer; // never a path, never a URL: I/O is the caller's
+```
+
+### The two functions that are the actual product
+
+Both pure, both testable against hand-built item fixtures with no PDF anywhere:
+
+```ts
+/** items → page text, plus the item↔offset index everything downstream needs. */
+export function buildPageText(items: PdfTextItem[]): PdfPageText;
+
+/** `RecognizerResult` spans → which items (or which parts of items) must burn. */
+export function mapSpans(pageText: PdfPageText, results: RecognizerResult[]): MappedSpan[];
+```
+
+`buildPageText` is where naive implementations fail, so it owns the decisions:
+
+- **Synthetic spaces.** PDF runs often arrive with none; gap inference scaled by font size
+  is required or "ACME Corp" extracts as "ACMECorp" and a detected span no longer points at
+  the real text. This is a heuristic and it will be wrong sometimes — the mismatch is
+  visible in `mapSpans`, so surface it rather than hide it.
+- **Hyphenation.** A span straddling a line-break hyphen maps to *both* fragments.
+- **UTF-16.** JS offsets are UTF-16 code units; Presidio's are Python character offsets.
+  The difference is invisible until an astral char appears — state it in the type docs.
+
+`mapSpans` owns partial overlap: a result covering part of an item's text cannot be
+redacted by dropping the item — the run must be split, which is content-stream surgery
+and the reason this layer exists at all.
+
+### Redaction discipline — enforce the safe path, verify the result
+
+Wrong redaction leaks; it does not fail. The module makes the safe path the default:
+
+- glyphs removed from the content stream (run rewritten), never an opaque box drawn over
+  them — boxes leave the text extractable, the classic failure;
+- **invisible text is the worst case:** OCR underlays on scanned pages and render-mode-3
+  text are present but unseen, so box-drawing tools redact nothing while looking like they
+  did;
+- strip XMP + Info metadata, annotations and their appearance streams, attachments,
+  thumbnails, and outline entries quoting removed text;
+- flatten AcroForm fields — field values are a PII channel outside the content stream;
+- **verify, don't assume:** re-extract after redaction and assert no redacted span
+  substring survives. `redact → re-extract → diff` is this surface's conformance gate —
+  its own oracle, same shape as everything else in the repo, just not Presidio's.
+
+### Decisions needed
+
+- [ ] Subpath (`presidio-web/pdf`) vs separate package (`presidio-pdf`). Subpath ships with
+      the core version but the import path still marks the different guarantee; a separate
+      package makes the boundary structural. Lean subpath until it grows a *writer*
+      (`pdf-lib`-style surgery) — at that point it must split, because writing PDFs is
+      heavy and a different risk class from reading them.
+- [ ] Fixtures before implementation, per the working method. Real PDFs exercising TJ
+      kerning arrays, subset fonts with custom encodings, ligatures, hyphenation,
+      fake-bold double-painted text (redacting one copy leaves the other), a scanned page
+      with an OCR underlay, and AcroForm fields. Hand-built item fixtures cover
+      `buildPageText` / `mapSpans`; the PDF-level fixtures cover the extractor seam.
+- [ ] Pure functions first (`buildPageText`, `mapSpans`), extractor-backed composition
+      second, the redaction verification gate third — so the first redaction is measured,
+      not eyeballed.
+- [ ] The demo adopts the module and keeps everything visual — rendering, hit-testing, the
+      review UI. The module stays headless.
+- [ ] README: the PDF surface must not sit under the conformance badge without a
+      qualifier. It gets its own row with its own gate, or it stays out of the table.
+
 ## Contribution queue
 
 Everything found while porting, ranked by how ready it is to become a PR. Each is
