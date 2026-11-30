@@ -21,6 +21,8 @@ export const stateRtoDistrictMap: Record<string, string[]> = {dmap};
 export const twoFactorRegistrationPrefix: string[] = {prefix};
 
 export const diplomaticCodes: string[] = {diplo};
+
+export const foreignMissionCodes: number[] = {missions};
 '''
 
 def main() -> None:
@@ -31,6 +33,7 @@ def main() -> None:
         dmap=json.dumps(dmap, indent=2, ensure_ascii=False),
         prefix=json.dumps(sorted(r.two_factor_registration_prefix)),
         diplo=json.dumps(sorted(r.in_vehicle_diplomatic_codes)),
+        missions=json.dumps(sorted(r.in_vehicle_foreign_mission_codes)),
     ), encoding="utf-8")
     print(f"wrote {len(dmap)} states / {sum(len(v) for v in dmap.values())} districts")
 

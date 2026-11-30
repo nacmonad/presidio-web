@@ -116,21 +116,21 @@ attributable rather than merely detectable.
 | stage | what it checks | result |
 | --- | --- | --- |
 | 1 · regex translation | Python `regex` → JS `RegExp`, span for span | **3550 / 3550** |
-| 2 · validators | checksums and structural rules, 48 of 49 recognizers | **1007**, 0 mismatch |
-| 3 · recognizers | `analyze()` — matching, validation and scoring fused | **1626**, 0 mismatch |
+| 2 · validators | checksums and structural rules, 55 of 56 recognizers | **1069**, 0 mismatch |
+| 3 · recognizers | `analyze()` — matching, validation and scoring fused | **1740**, 0 mismatch |
 | 4a · context enhancement | score boosts from surrounding lemmas | **133**, 0 mismatch |
 | 4b · browser lemmatizer | replaces spaCy; measured across every declared context word | **338 / 340** (99.4%) |
 | 5 · analyzer engine | registry, thresholds, allow lists, deduplication | **30**, 0 mismatch |
 | GLiNER | vs the reference Python implementation, same model | **14 / 14** spans, score delta −0.000 |
 
-Plus 57 unit tests covering the branches the corpus provably cannot reach.
+Plus 69 unit tests covering the branches the corpus provably cannot reach.
 
 Reproduce any of it. Every gate but `regex-diff` runs from the committed corpus with no Python
 installed:
 
 ```bash
 pnpm install
-pnpm verify        # build · 57 unit tests · six conformance gates
+pnpm verify        # build · 69 unit tests · six conformance gates
 ```
 
 The seventh gate, `regex-diff`, needs Python once to dump reference spans, and `type-drift`
@@ -194,7 +194,7 @@ Details, including the two things the corpus gets right that are easy to get wro
 
 ## Findings reported upstream
 
-Porting something carefully tends to surface things. Six defects in Presidio, plus three in
+Porting something carefully tends to surface things. Seven findings in Presidio, plus three in
 dependencies, are written up with reproductions in
 [docs/upstream-findings.md](docs/upstream-findings.md) — among them a regex missing a `[` that
 silently kills a US driver-licence branch, a `remove_duplicates` that returns tied results in
@@ -214,6 +214,11 @@ Known and deliberate:
   (`STRICT_GROUPING`, `EXACT_GROUPING`) are unsupported, because libphonenumber-js implements only
   `POSSIBLE` and `VALID`.
 - **`EmailRecognizer` is not ported yet** — 4 corpus cases, tracked in [TODO.md](TODO.md).
+- **`IpRecognizer`'s validator transcribes CPython's `ipaddress.ip_interface` directly**,
+  because upstream's tests never exercise most of that grammar (leading zeros, `::`
+  compression bounds, dotted-quad netmasks, zone suffixes, length limits). Those branches
+  are verified against CPython and pinned by unit tests in `src/validators/ip.test.ts`;
+  the rules the corpus cannot reach are listed in [TODO.md](TODO.md).
 - **Browser runtime evidence is still thin.** Models load under ONNX Runtime Web's wasm backend and
   the [demo](https://nacmonad.github.io/presidio-web-demo/) drives the published package from a Web Worker, but
   there is no automated in-browser gate yet — so nothing here should be read as a measured browser

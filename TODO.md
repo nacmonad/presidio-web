@@ -14,15 +14,15 @@ make gliner-models && make gliner-diff   # needs ~220 MB of weights, gitignored
 | gate | result |
 | --- | --- |
 | stage 1 — regex translation | 3550 / 3550 |
-| stage 2 — validators (48 of 49 recognizers) | 1007 agreed, 0 mismatch |
-| stage 3 — `PatternRecognizer` + IBAN + phones | 1626 agreed, 0 mismatch, 4 unsupported |
+| stage 2 — validators (55 of 56 recognizers) | 1069 agreed, 0 mismatch |
+| stage 3 — `PatternRecognizer` + IBAN + phones | 1740 agreed, 0 mismatch, 4 unsupported |
 | stage 4a — context enhancer | 133 agreed, 0 mismatch |
 | stage 4b — browser lemmatizer, corpus | 44 / 44 cases, 34 / 34 boost cases |
 | stage 4b — browser lemmatizer, breadth | 338 / 340 context words kept (99.4%) |
 | stage 5 — `AnalyzerEngine` | 30 agreed, 0 mismatch (44 skipped, see below) |
 | GLiNER vs reference `gliner` 0.2.28 | 14 / 14 spans, 0 spurious, score delta -0.000 |
 | type-drift | no drift |
-| unit tests | 57 pass |
+| unit tests | 69 pass |
 
 **The browser-detection premise now has a number behind it: a browser lemmatizer
 reproduces Presidio's context enhancement on 99.4% of the context words that work at
@@ -56,6 +56,13 @@ So `AnalyzerEngine.analyze` stays synchronous and every existing gate is untouch
 
 Adding `entities`/`scores` to `NlpArtifacts` also removed the last two `type-drift`
 exemptions — those fields now exist rather than being declared out of scope.
+
+**Issue #2 closed the `IpRecognizer` and `InVehicleRegistrationRecognizer` validator gaps**
+(`IpRecognizer.invalidate_result` now transcribes CPython's `ipaddress.ip_interface`, and
+`InVehicleRegistrationRecognizer` mirrors upstream's nested diplomatic branch verbatim;
+only `EmailRecognizer` remains unimplemented in stage 2). Because upstream's tests never
+exercise most of `ipaddress.ip_interface` or the dead diplomatic branch, those rules are
+pinned by unit tests — see the coverage table under Corpus.
 
 **Next: the browser, and it needs a design discussion before code.** wink,
 libphonenumber-js and GLiNER are verified only under Node; the only browser-runtime
@@ -832,3 +839,24 @@ interface. Every recognizer with patterns is fully verified.
       cases that depend on NLP artifact *content*, recorded only as a boolean.
 - [ ] Branch-coverage audit for the rest of stage 2, as done for IBAN: the corpus proves
       agreement only on paths Presidio's own tests exercise.
+
+      Measured for the two recognizers from issue #2, by clobbering each rule and
+      re-diffing all 115 `IpRecognizer` texts against `ipaddress.ip_interface`:
+
+      | rule | corpus catches it? |
+      | --- | --- |
+      | IPv6 hextet check | 28 texts |
+      | dotted-quad tail expansion | 18 texts |
+      | prefix range | 2 texts |
+      | no-`::` endpoint check | 3 texts |
+      | octet leading zeros | **0** |
+      | single `::` | **0** (unless the part-count check is also removed: 2) |
+      | zone present at all / once / non-empty | **0** |
+      | 45-character limit | **0** |
+      | dotted quad validity | **0** (the regex bounds octets) |
+      | `InVehicleRegistrationRecognizer`: every rule | **0** — all nine plates return from the district branch |
+
+      All of these are pinned in `src/validators/ip.test.ts` and `in-vehicle.test.ts`
+      instead, with expectations taken from the reference. Upstream's own tests never
+      hit them either, which is why the capture has nothing to record: extending the
+      corpus here means adding cases to Presidio's suite first.

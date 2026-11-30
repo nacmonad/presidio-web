@@ -22,6 +22,7 @@ import * as za from './za.js';
 import * as asia from './asia.js';
 import { validateCrypto } from './crypto.js';
 import { validateInVehicleRegistration } from './in-vehicle.js';
+import { invalidateIp } from './ip.js';
 import { verhoeff, isPalindrome } from '../checksums.js';
 
 export type Validator = (text: string, config: Record<string, unknown>) => ValidationResult;
@@ -101,6 +102,7 @@ export const validators: Record<string, RecognizerValidators> = {
   SgUenRecognizer: { validate: asia.validateSgUen },
 
   CryptoRecognizer: { validate: (t) => validateCrypto(t) },
+  IpRecognizer: { invalidate: invalidateIp },
   InVehicleRegistrationRecognizer: { validate: validateInVehicleRegistration },
 
   NgNinRecognizer: {
@@ -177,8 +179,8 @@ export const validators: Record<string, RecognizerValidators> = {
 };
 
 /**
- * Look up a recognizer's hooks. Absent entries fall back to Presidio's base-class
- * behaviour (`null`), which is correct for the 33 recognizers that never override.
+ * Look up a recognizer's hooks. Absent entries fall back to Presidio's
+ * base-class behaviour (`null`), which is correct only for recognizers that never override.
  */
 export function validatorsFor(recognizer: string): RecognizerValidators {
   return validators[recognizer] ?? {};

@@ -1,7 +1,7 @@
 # Upstream findings
 
 Issues discovered in Microsoft Presidio while building the port, at commit `760d6c8`.
-Recorded here because each one constrains the port; §2 through §6 are also worth
+Recorded here because each one constrains the port; §2 through §7 are also worth
 reporting upstream. A final section records findings in the libraries this port depends on.
 
 ---
@@ -216,7 +216,55 @@ about it.
 
 ---
 
-## 7. Regex compatibility surface (measured)
+## 7. `InVehicleRegistrationRecognizer` — diplomatic validation loop is unreachable
+
+`predefined_recognizers/country_specific/india/in_vehicle_registration_recognizer.py`
+indents the diplomatic-plate check *inside* the 2-letter state/UT prefix guard:
+
+```python
+if first_two_char in self.two_factor_registration_prefix:
+    ...
+    for diplomatic_vehicle_code in self.in_vehicle_diplomatic_codes:
+        if diplomatic_vehicle_code in sanitized_value:
+            vehicle_prefix = sanitized_value.partition(
+                diplomatic_vehicle_code
+            )[0]
+            if vehicle_prefix.isnumeric() and (
+                1 <= int(vehicle_prefix) <= 80
+                or int(vehicle_prefix)
+                in self.in_vehicle_foreign_mission_codes
+            ):
+                is_valid_registration = True
+```
+
+Every entry in `two_factor_registration_prefix` is a two-letter alphabetic state or
+union-territory code (`"AN"`, `"DL"`, `"KA"`, ...). Inside that `if` block,
+`sanitized_value` always begins with two letters, so `vehicle_prefix` either starts with
+those two letters or is `""` (if the code occurs at index 0) — in both cases
+`vehicle_prefix.isnumeric()` is `False`. Meanwhile genuine diplomatic plates matching
+the medium pattern (`\b\d{1,3}(CD|CC|UN)[1-9]{1}[0-9]{1,3}\b`, e.g. `77CD1234`,
+`99CD1234`, `884UN270`) start with digits and never enter the outer `if` block at all.
+
+The entire diplomatic/foreign-mission loop is therefore dead code:
+
+```python
+>>> r = InVehicleRegistrationRecognizer()
+>>> [r.validate_result(s) for s in ('77CD1234', '99CD1234', 'KA80CD1234', 'DL84CD1234')]
+[None, None, None, None]
+```
+
+*Fix upstream:* dedent the `for diplomatic_vehicle_code` loop out of `if first_two_char
+in self.two_factor_registration_prefix:` (or make it an `elif`) so numeric mission
+prefixes actually reach it.
+
+**Port decision:** mirror the upstream nesting literally in
+`packages/presidio-web/src/validators/in-vehicle.ts` and pin the behaviour in
+`in-vehicle.test.ts`, so diplomatic plates stay at their `0.4` pattern score exactly as
+Presidio returns.
+
+---
+
+## 8. Regex compatibility surface (measured)
 
 Across the 170 unique patterns in the corpus:
 

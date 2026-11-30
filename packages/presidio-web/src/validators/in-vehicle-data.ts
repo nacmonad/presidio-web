@@ -1434,3 +1434,5 @@ export const stateRtoDistrictMap: Record<string, string[]> = {
 export const twoFactorRegistrationPrefix: string[] = ["AN", "AP", "AR", "AS", "BR", "CG", "CH", "CT", "DD", "DH", "DL", "DN", "GA", "GJ", "HP", "HR", "JH", "JK", "KA", "KL", "LA", "LD", "MH", "ML", "MN", "MP", "MZ", "NL", "OD", "OR", "PB", "PY", "RJ", "SK", "TN", "TR", "TS", "UA", "UK", "UL", "UP", "UT", "WB"];
 
 export const diplomaticCodes: string[] = ["CC", "CD", "UN"];
+
+export const foreignMissionCodes: number[] = [84, 85, 89, 93, 94, 95, 97, 98, 99, 102, 104, 105, 106, 109, 111, 112, 113, 117, 119, 120, 121, 122, 123, 125, 126, 128, 133, 134, 135, 137, 141, 145, 147, 149, 152, 153, 155, 156, 157, 159, 160];
