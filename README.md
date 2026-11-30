@@ -205,7 +205,7 @@ Each is reproduced faithfully in the port rather than quietly fixed, so the corp
 
 ## Status
 
-`0.1.0`, [published on npm](https://www.npmjs.com/package/presidio-web). Stages 1–5 are ported and
+`0.1.1`, [published on npm](https://www.npmjs.com/package/presidio-web). Stages 1–5 are ported and
 verified and the pipeline runs end to end, but the API will move before 1.0.
 
 Known and deliberate:

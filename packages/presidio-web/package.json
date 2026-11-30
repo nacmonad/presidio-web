@@ -1,6 +1,6 @@
 {
   "name": "presidio-web",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Browser-native PII detection: a verified TypeScript port of Microsoft Presidio's analyzer",
   "keywords": [
     "pii",

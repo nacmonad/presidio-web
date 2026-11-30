@@ -91,14 +91,14 @@ merely detectable.
 | stage | what it checks | result |
 | --- | --- | --- |
 | 1 · regex translation | Python `regex` → JS `RegExp`, span for span | **3550 / 3550** |
-| 2 · validators | checksums and structural rules, 48 of 49 recognizers | **1007**, 0 mismatch |
-| 3 · recognizers | `analyze()` — matching, validation and scoring fused | **1626**, 0 mismatch |
+| 2 · validators | checksums and structural rules, 55 of 56 recognizers | **1069**, 0 mismatch |
+| 3 · recognizers | `analyze()` — matching, validation and scoring fused | **1740**, 0 mismatch |
 | 4a · context enhancement | score boosts from surrounding lemmas | **133**, 0 mismatch |
 | 4b · browser lemmatizer | replaces spaCy; every declared context word | **338 / 340** (99.4%) |
 | 5 · analyzer engine | registry, thresholds, allow lists, deduplication | **30**, 0 mismatch |
 | GLiNER | vs the reference Python implementation, same model | **14 / 14** spans, score delta −0.000 |
 
-Plus 57 unit tests covering the branches the corpus provably cannot reach. Every gate but stage 1
+Plus 69 unit tests covering the branches the corpus provably cannot reach. Every gate but stage 1
 runs from the committed corpus with no Python installed, on every push.
 
 **What these numbers do not say.** Green gates measure agreement with Presidio, not detection
@@ -134,7 +134,7 @@ afterwards. This is a building block for a privacy boundary, not a compliance pr
 
 ## Status
 
-`0.1.0`. Stages 1–5 are ported and verified and the pipeline runs end to end, but the API will move
+`0.1.1`. Stages 1–5 are ported and verified and the pipeline runs end to end, but the API will move
 before 1.0, and browser evidence is still thinner than the conformance numbers: models load under
 ONNX Runtime Web's wasm backend and the demo drives this package from a Web Worker, but there is no
 automated in-browser gate yet.
