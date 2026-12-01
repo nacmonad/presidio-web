@@ -104,7 +104,7 @@ This project is independent. It is not affiliated with or endorsed by Microsoft.
 
 ## Status
 
-`0.1.1`. Stages 1–5 are ported and verified, the pipeline runs end to end, and the package is on
+`0.1.2`. Stages 1–5 are ported and verified, the pipeline runs end to end, and the package is on
 npm. The API will move before 1.0. Current limitations and the ranked work queue live in
 [TODO.md](TODO.md); the working method and the rules for changing any of this live in
 [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -134,7 +134,7 @@ afterwards. This is a building block for a privacy boundary, not a compliance pr
 
 ## Status
 
-`0.1.1`. Stages 1–5 are ported and verified and the pipeline runs end to end, but the API will move
+`0.1.2`. Stages 1–5 are ported and verified and the pipeline runs end to end, but the API will move
 before 1.0, and browser evidence is still thinner than the conformance numbers: models load under
 ONNX Runtime Web's wasm backend and the demo drives this package from a Web Worker, but there is no
 automated in-browser gate yet.
