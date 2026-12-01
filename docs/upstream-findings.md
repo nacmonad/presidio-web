@@ -209,10 +209,14 @@ their fixtures happen not to tie.
 
 *Fix: add `entity_type` to the sort key, giving a total order.*
 
-**Port decision:** sort before comparing, everywhere. `recognizer-diff` and the stage 5
-engine gate both compare order-insensitively, and no test asserts on the order of tied
-results. The corpus records one arbitrary tie order and must never be read as authoritative
-about it.
+**Fixed upstream in `2.2.366` (`e9895a51`, `#2280`):** `remove_duplicates` was rewritten
+to sort by `(str(x.entity_type), x.start, -(x.end - x.start), -x.score)` before grouping
+by entity type, and then stably sort `filtered_results` by
+`(-x.score, x.start, -(x.end - x.start))` — making tied results deterministically ordered
+alphabetically by `entity_type`.
+
+**Port decision:** `removeDuplicates` now breaks ties by `entityType` to match `2.2.366`,
+while the differential gates continue to compare order-insensitively.
 
 ---
 

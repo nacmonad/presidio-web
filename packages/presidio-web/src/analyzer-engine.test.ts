@@ -22,7 +22,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { AnalyzerEngine, type AnalyzeOptions } from './analyzer-engine.js';
-import { PatternRecognizer } from './pattern-recognizer.js';
+import { PatternRecognizer, removeDuplicates } from './pattern-recognizer.js';
 import { RecognizerRegistry, type RegisteredRecognizer } from './registry.js';
 
 const TEXT = 'My credit card 4095-2609-9393-4932 and zip 10023 and card 5555-5555-5555-4444';
@@ -166,4 +166,16 @@ test('ad-hoc recognizers join the registry for one request only', () => {
   assert.deepEqual(found(engine(), { adHocRecognizers: [adHoc], entities: ['TITLE'] }), [['TITLE', 0, 2, 0.6]]);
   // Not retained: the next request sees the original registry.
   assert.deepEqual(found(engine()), [CC, CC2, ZIP]);
+});
+
+test('removeDuplicates breaks equal (score, start, length) ties alphabetically by entityType (2.2.366 e9895a51)', () => {
+  const out = removeDuplicates([
+    { entityType: 'C_TYPE', start: 0, end: 5, score: 0.5 },
+    { entityType: 'A_TYPE', start: 0, end: 5, score: 0.5 },
+    { entityType: 'B_TYPE', start: 0, end: 5, score: 0.5 },
+  ]);
+  assert.deepEqual(
+    out.map((r) => r.entityType),
+    ['A_TYPE', 'B_TYPE', 'C_TYPE'],
+  );
 });

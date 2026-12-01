@@ -1,5 +1,5 @@
 {
-  "case_count": 2164,
+  "case_count": 2270,
   "cases": [
     {
       "config_hash": "64a58f279b46",
@@ -10138,11 +10138,18 @@
       "text": "123"
     },
     {
-      "config_hash": "0ac913a2852a",
+      "config_hash": "d87a241d0922",
       "method": "invalidate_result",
       "recognizer": "PatternRecognizer",
       "result": null,
       "text": "12345"
+    },
+    {
+      "config_hash": "d0b7ef554512",
+      "method": "invalidate_result",
+      "recognizer": "PatternRecognizer",
+      "result": null,
+      "text": "123456"
     },
     {
       "config_hash": "62eed5e7b5e2",
@@ -10257,7 +10264,7 @@
       "text": "mrs."
     },
     {
-      "config_hash": "02c3f10e65eb",
+      "config_hash": "31b9bb660579",
       "method": "invalidate_result",
       "recognizer": "PatternRecognizer",
       "result": null,
@@ -10327,11 +10334,18 @@
       "text": "123"
     },
     {
-      "config_hash": "0ac913a2852a",
+      "config_hash": "d87a241d0922",
       "method": "validate_result",
       "recognizer": "PatternRecognizer",
       "result": null,
       "text": "12345"
+    },
+    {
+      "config_hash": "d0b7ef554512",
+      "method": "validate_result",
+      "recognizer": "PatternRecognizer",
+      "result": null,
+      "text": "123456"
     },
     {
       "config_hash": "62eed5e7b5e2",
@@ -10446,7 +10460,7 @@
       "text": "mrs."
     },
     {
-      "config_hash": "02c3f10e65eb",
+      "config_hash": "31b9bb660579",
       "method": "validate_result",
       "recognizer": "PatternRecognizer",
       "result": null,
@@ -13225,6 +13239,398 @@
       "text": "945456787654"
     },
     {
+      "config_hash": "4163c6485e44",
+      "method": "invalidate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "1234567890123"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "invalidate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "123456789012345"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "invalidate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM123456"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "invalidate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM123456789012345"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "invalidate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM456789123"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "invalidate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM654321"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "invalidate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "clm123456"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "validate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "1234567890123"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "validate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "123456789012345"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "validate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM123456"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "validate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM123456789012345"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "validate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM456789123"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "validate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "CLM654321"
+    },
+    {
+      "config_hash": "4163c6485e44",
+      "method": "validate_result",
+      "recognizer": "UsClaimNumberRecognizer",
+      "result": null,
+      "text": "clm123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "A12345"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABC-1234567"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABC123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABC123456789"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABCDE-12345678901234"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "AET987654"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "AbC123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "BCBSM1234567"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "CIGNA123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "HPN12345A9"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ICD10CM123"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "K123456789"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "UHC-12345AB"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ZX-987654321"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "abc123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "covid19"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "gpt4turbo"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "iphone15pro"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "rfc2119"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "sha256"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "invalidate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "zx-987654321"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "A12345"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABC-1234567"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABC123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABC123456789"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ABCDE-12345678901234"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "AET987654"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "AbC123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "BCBSM1234567"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "CIGNA123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "HPN12345A9"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ICD10CM123"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "K123456789"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "UHC-12345AB"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "ZX-987654321"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "abc123456"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "covid19"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "gpt4turbo"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "iphone15pro"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "rfc2119"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "sha256"
+    },
+    {
+      "config_hash": "3c4c49507769",
+      "method": "validate_result",
+      "recognizer": "UsHealthInsuranceMemberIdRecognizer",
+      "result": null,
+      "text": "zx-987654321"
+    },
+    {
       "config_hash": "c871d8c988e1",
       "method": "invalidate_result",
       "recognizer": "UsItinRecognizer",
@@ -13671,6 +14077,342 @@
       "recognizer": "UsPassportRecognizer",
       "result": null,
       "text": "Z12803456"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "1234567"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "4455667"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "7654321"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX123456"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX123456789012"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX654321"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX789456123"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "invalidate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "rX123456"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "1234567"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "4455667"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "7654321"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX123456"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX123456789012"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX654321"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "RX789456123"
+    },
+    {
+      "config_hash": "6535c6cbc1ec",
+      "method": "validate_result",
+      "recognizer": "UsPrescriptionNumberRecognizer",
+      "result": null,
+      "text": "rX123456"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "invalidate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "987654321"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "invalidate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-123456"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "invalidate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-123456789012"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "invalidate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-654321"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "invalidate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-987654321"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "invalidate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "pa-123456"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "validate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "987654321"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "validate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-123456"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "validate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-123456789012"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "validate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-654321"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "validate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "PA-987654321"
+    },
+    {
+      "config_hash": "d8918f1762b4",
+      "method": "validate_result",
+      "recognizer": "UsPriorAuthorizationNumberRecognizer",
+      "result": null,
+      "text": "pa-123456"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "invalidate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "12-3456789"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "invalidate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "20-1234567"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "invalidate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "67-1234567"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "invalidate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "99-1234567"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "validate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "12-3456789"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "validate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "20-1234567"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "validate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "67-1234567"
+    },
+    {
+      "config_hash": "4449641ec190",
+      "method": "validate_result",
+      "recognizer": "UsProviderTaxIdRecognizer",
+      "result": null,
+      "text": "99-1234567"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "invalidate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "2025001234"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "invalidate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "INF123456789012"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "invalidate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "INF2025001234"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "invalidate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "INF654321"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "invalidate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "REF123456"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "invalidate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "inf123456"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "validate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "2025001234"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "validate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "INF123456789012"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "validate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "INF2025001234"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "validate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "INF654321"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "validate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "REF123456"
+    },
+    {
+      "config_hash": "56eea21f5680",
+      "method": "validate_result",
+      "recognizer": "UsReferralNumberRecognizer",
+      "result": null,
+      "text": "inf123456"
     },
     {
       "config_hash": "a370ad58a0ab",
@@ -15184,20 +15926,6 @@
       ],
       "version": "0.0.1"
     },
-    "02c3f10e65eb": {
-      "deny_list": [],
-      "deny_list_score": 0.0,
-      "global_regex_flags": 26,
-      "is_loaded": true,
-      "patterns": [
-        {
-          "name": "rocket",
-          "regex": "rocket",
-          "score": 0.5
-        }
-      ],
-      "version": "0.0.1"
-    },
     "04a23541f50d": {
       "deny_list": [],
       "deny_list_score": 1.0,
@@ -15328,20 +16056,6 @@
           "name": "test_pattern",
           "regex": "([0-9]{1,9})",
           "score": 0.5
-        }
-      ],
-      "version": "0.0.1"
-    },
-    "0ac913a2852a": {
-      "deny_list": [],
-      "deny_list_score": 0.0,
-      "global_regex_flags": 26,
-      "is_loaded": true,
-      "patterns": [
-        {
-          "name": "zip code (weak)",
-          "regex": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
-          "score": 0.01
         }
       ],
       "version": "0.0.1"
@@ -15668,6 +16382,20 @@
       ],
       "version": "0.0.1"
     },
+    "31b9bb660579": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "rocket",
+          "regex": "rocket",
+          "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
     "35b9f352fd5a": {
       "deny_list": [],
       "deny_list_score": 1.0,
@@ -15697,6 +16425,20 @@
           "name": "SIN (medium)",
           "regex": "\\b[1-79]\\d{2}([- ])\\d{3}\\1\\d{3}\\b",
           "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "3c4c49507769": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Health insurance member ID (weak)",
+          "regex": "\\b(?=[A-Z0-9-]{6,20}\\b)(?=[A-Z0-9-]*[A-Z])(?=[A-Z0-9-]*\\d)[A-Z]{1,5}-?[A-Z0-9]{5,14}\\b",
+          "score": 0.1
         }
       ],
       "version": "0.0.1"
@@ -15779,6 +16521,25 @@
       ],
       "version": "0.0.1"
     },
+    "4163c6485e44": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Claim number (labelled)",
+          "regex": "(?<=\\b(?:claim|medical\\s+claim|healthcare\\s+claim)(?:\\s*(?:#|no\\.?|number|id)\\s*:?\\s*|\\s*:\\s*|\\s+))(?:CLM-?)?\\d{6,15}\\b",
+          "score": 0.35
+        },
+        {
+          "name": "Claim number (weak prefixed)",
+          "regex": "\\bCLM-?\\d{6,15}\\b",
+          "score": 0.1
+        }
+      ],
+      "version": "0.0.1"
+    },
     "43c66687bc48": {
       "deny_list": [],
       "deny_list_score": 1.0,
@@ -15789,6 +16550,25 @@
           "name": "Lebenslange Arztnummer LANR (9 digits)",
           "regex": "\\b\\d{9}\\b",
           "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "4449641ec190": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Provider tax ID (labelled)",
+          "regex": "(?<=\\b(?:(?:(?:billing|rendering|healthcare)\\s+provider|provider\\s+organization|provider)\\s+(?:tax\\s*(?:id|number|identification\\s+number)|tin|ein)|billing\\s+provider)(?:\\s*(?:#|no\\.?|number|id)\\s*:?\\s*|\\s*:\\s*|\\s+))(?:0[1-6]|1[0-6]|2[0-7]|3[0-9]|4[0-8]|5[0-9]|6[0-8]|7[1-7]|8[0-8]|9[0-5]|9[89])-\\d{7}\\b",
+          "score": 0.35
+        },
+        {
+          "name": "Provider tax ID (weak valid EIN)",
+          "regex": "\\b(?:0[1-6]|1[0-6]|2[0-7]|3[0-9]|4[0-8]|5[0-9]|6[0-8]|7[1-7]|8[0-8]|9[0-5]|9[89])-\\d{7}\\b",
+          "score": 0.1
         }
       ],
       "version": "0.0.1"
@@ -15831,6 +16611,25 @@
           "name": "Nigeria Vehicle Registration",
           "regex": "\\b[A-Z]{3}[- ]?\\d{3}[A-Z]{2}\\b",
           "score": 0.5
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "56eea21f5680": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Referral number (labelled)",
+          "regex": "(?<=\\b(?:referral|infusion\\s+referral)(?:\\s*(?:#|no\\.?|number|id)\\s*:?\\s*|\\s*:\\s*|\\s+))(?:(?:REF|INF)-?)?\\d{6,12}\\b",
+          "score": 0.35
+        },
+        {
+          "name": "Referral number (weak prefixed)",
+          "regex": "\\b(?:REF|INF)-?\\d{6,12}\\b",
+          "score": 0.1
         }
       ],
       "version": "0.0.1"
@@ -15977,6 +16776,30 @@
           "name": "ABA routing number",
           "regex": "\\b[0123678]\\d{3}-\\d{4}-\\d\\b",
           "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "6535c6cbc1ec": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Prescription number (Rx labelled)",
+          "regex": "(?<=\\brx(?:\\s*(?:#|no\\.?|number|id)\\s*:?\\s*|\\s*:\\s*|\\s+))(?:RX-?)?\\d{6,12}\\b",
+          "score": 0.6
+        },
+        {
+          "name": "Prescription number (labelled)",
+          "regex": "(?<=\\bprescription(?:\\s*(?:#|no\\.?|number|id)\\s*:?\\s*|\\s*:\\s*|\\s+))(?:RX-?)?\\d{6,12}\\b",
+          "score": 0.35
+        },
+        {
+          "name": "Prescription number (weak prefixed)",
+          "regex": "\\bRX-?\\d{6,12}\\b",
+          "score": 0.1
         }
       ],
       "version": "0.0.1"
@@ -16601,6 +17424,20 @@
       ],
       "version": "0.0.1"
     },
+    "d0b7ef554512": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "ticket",
+          "regex": "\\b\\d{6}\\b",
+          "score": 0.3
+        }
+      ],
+      "version": "0.0.1"
+    },
     "d3b5759c4cfc": {
       "deny_list": [],
       "deny_list_score": 1.0,
@@ -16670,6 +17507,25 @@
           "name": "zip code (weak)",
           "regex": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
           "score": 0.01
+        }
+      ],
+      "version": "0.0.1"
+    },
+    "d8918f1762b4": {
+      "deny_list": [],
+      "deny_list_score": 1.0,
+      "global_regex_flags": 26,
+      "is_loaded": true,
+      "patterns": [
+        {
+          "name": "Prior authorization number (labelled)",
+          "regex": "(?<=\\b(?:prior\\s+authorization|prior\\s+auth|preauthorization|pre-auth|authorization)(?:\\s*(?:#|no\\.?|number|id)\\s*:?\\s*|\\s*:\\s*|\\s+))(?:PA-?)?\\d{6,12}\\b",
+          "score": 0.35
+        },
+        {
+          "name": "Prior authorization number (weak prefixed)",
+          "regex": "\\bPA-?\\d{6,12}\\b",
+          "score": 0.1
         }
       ],
       "version": "0.0.1"

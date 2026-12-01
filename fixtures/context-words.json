@@ -1,6 +1,6 @@
 {
  "carrier": "the {word} is 12345",
- "case_count": 541,
+ "case_count": 559,
  "cases": [
   {
    "word": "ACRA",
@@ -1388,6 +1388,37 @@
    ]
   },
   {
+   "word": "approval",
+   "recognizers": [
+    "UsPriorAuthorizationNumberRecognizer"
+   ],
+   "text": "the approval is 12345",
+   "entity_start": 16,
+   "entity_end": 21,
+   "tokens": [
+    "the",
+    "approval",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    13,
+    16
+   ],
+   "lemmas": [
+    "the",
+    "approval",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "approval"
+   ]
+  },
+  {
    "word": "ara\u00e7 plakas\u0131",
    "recognizers": [
     "TrLicensePlateRecognizer"
@@ -1834,6 +1865,68 @@
    ]
   },
   {
+   "word": "auth",
+   "recognizers": [
+    "UsPriorAuthorizationNumberRecognizer"
+   ],
+   "text": "the auth is 12345",
+   "entity_start": 12,
+   "entity_end": 17,
+   "tokens": [
+    "the",
+    "auth",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    9,
+    12
+   ],
+   "lemmas": [
+    "the",
+    "auth",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "auth"
+   ]
+  },
+  {
+   "word": "authorization",
+   "recognizers": [
+    "UsPriorAuthorizationNumberRecognizer"
+   ],
+   "text": "the authorization is 12345",
+   "entity_start": 21,
+   "entity_end": 26,
+   "tokens": [
+    "the",
+    "authorization",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    18,
+    21
+   ],
+   "lemmas": [
+    "the",
+    "authorization",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "authorization"
+   ]
+  },
+  {
    "word": "auto",
    "recognizers": [
     "DeKfzRecognizer"
@@ -2153,6 +2246,38 @@
    "keywords": [
     "12345",
     "betriebsst\u00e4ttennummer"
+   ]
+  },
+  {
+   "word": "billing",
+   "recognizers": [
+    "UsClaimNumberRecognizer",
+    "UsProviderTaxIdRecognizer"
+   ],
+   "text": "the billing is 12345",
+   "entity_start": 15,
+   "entity_end": 20,
+   "tokens": [
+    "the",
+    "billing",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    12,
+    15
+   ],
+   "lemmas": [
+    "the",
+    "billing",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "billing"
    ]
   },
   {
@@ -3088,6 +3213,37 @@
    "keywords": [
     "12345",
     "cipc"
+   ]
+  },
+  {
+   "word": "claim",
+   "recognizers": [
+    "UsClaimNumberRecognizer"
+   ],
+   "text": "the claim is 12345",
+   "entity_start": 13,
+   "entity_end": 18,
+   "tokens": [
+    "the",
+    "claim",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    10,
+    13
+   ],
+   "lemmas": [
+    "the",
+    "claim",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "claim"
    ]
   },
   {
@@ -4494,6 +4650,37 @@
    "keywords": [
     "12345",
     "egk"
+   ]
+  },
+  {
+   "word": "ein",
+   "recognizers": [
+    "UsProviderTaxIdRecognizer"
+   ],
+   "text": "the ein is 12345",
+   "entity_start": 11,
+   "entity_end": 16,
+   "tokens": [
+    "the",
+    "ein",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    8,
+    11
+   ],
+   "lemmas": [
+    "the",
+    "ein",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "ein"
    ]
   },
   {
@@ -7157,6 +7344,37 @@
    ]
   },
   {
+   "word": "infusion",
+   "recognizers": [
+    "UsReferralNumberRecognizer"
+   ],
+   "text": "the infusion is 12345",
+   "entity_start": 16,
+   "entity_end": 21,
+   "tokens": [
+    "the",
+    "infusion",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    13,
+    16
+   ],
+   "lemmas": [
+    "the",
+    "infusion",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "infusion"
+   ]
+  },
+  {
    "word": "instapayment",
    "recognizers": [
     "CreditCardRecognizer"
@@ -7185,6 +7403,37 @@
    "keywords": [
     "12345",
     "instapayment"
+   ]
+  },
+  {
+   "word": "insurance",
+   "recognizers": [
+    "UsHealthInsuranceMemberIdRecognizer"
+   ],
+   "text": "the insurance is 12345",
+   "entity_start": 17,
+   "entity_end": 22,
+   "tokens": [
+    "the",
+    "insurance",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    14,
+    17
+   ],
+   "lemmas": [
+    "the",
+    "insurance",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "insurance"
    ]
   },
   {
@@ -9078,6 +9327,37 @@
    ]
   },
   {
+   "word": "medication",
+   "recognizers": [
+    "UsPrescriptionNumberRecognizer"
+   ],
+   "text": "the medication is 12345",
+   "entity_start": 18,
+   "entity_end": 23,
+   "tokens": [
+    "the",
+    "medication",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    15,
+    18
+   ],
+   "lemmas": [
+    "the",
+    "medication",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "medication"
+   ]
+  },
+  {
    "word": "mehrwertsteuer",
    "recognizers": [
     "DeVatIdRecognizer"
@@ -9106,6 +9386,37 @@
    "keywords": [
     "12345",
     "mehrwertsteuer"
+   ]
+  },
+  {
+   "word": "member",
+   "recognizers": [
+    "UsHealthInsuranceMemberIdRecognizer"
+   ],
+   "text": "the member is 12345",
+   "entity_start": 14,
+   "entity_end": 19,
+   "tokens": [
+    "the",
+    "member",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    11,
+    14
+   ],
+   "lemmas": [
+    "the",
+    "member",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "member"
    ]
   },
   {
@@ -11543,6 +11854,37 @@
    ]
   },
   {
+   "word": "pharmacy",
+   "recognizers": [
+    "UsPrescriptionNumberRecognizer"
+   ],
+   "text": "the pharmacy is 12345",
+   "entity_start": 16,
+   "entity_end": 21,
+   "tokens": [
+    "the",
+    "pharmacy",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    13,
+    16
+   ],
+   "lemmas": [
+    "the",
+    "pharmacy",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "pharmacy"
+   ]
+  },
+  {
    "word": "philhealth",
    "recognizers": [
     "PhUmidRecognizer"
@@ -11971,6 +12313,37 @@
    ]
   },
   {
+   "word": "policy",
+   "recognizers": [
+    "UsHealthInsuranceMemberIdRecognizer"
+   ],
+   "text": "the policy is 12345",
+   "entity_start": 14,
+   "entity_end": 19,
+   "tokens": [
+    "the",
+    "policy",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    11,
+    14
+   ],
+   "lemmas": [
+    "the",
+    "policy",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "policy"
+   ]
+  },
+  {
    "word": "post code",
    "recognizers": [
     "UkPostcodeRecognizer"
@@ -12291,6 +12664,68 @@
    ]
   },
   {
+   "word": "preauthorization",
+   "recognizers": [
+    "UsPriorAuthorizationNumberRecognizer"
+   ],
+   "text": "the preauthorization is 12345",
+   "entity_start": 24,
+   "entity_end": 29,
+   "tokens": [
+    "the",
+    "preauthorization",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    21,
+    24
+   ],
+   "lemmas": [
+    "the",
+    "preauthorization",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "preauthorization"
+   ]
+  },
+  {
+   "word": "prescription",
+   "recognizers": [
+    "UsPrescriptionNumberRecognizer"
+   ],
+   "text": "the prescription is 12345",
+   "entity_start": 20,
+   "entity_end": 25,
+   "tokens": [
+    "the",
+    "prescription",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    17,
+    20
+   ],
+   "lemmas": [
+    "the",
+    "prescription",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "prescription"
+   ]
+  },
+  {
    "word": "provider",
    "recognizers": [
     "UsNpiRecognizer"
@@ -12516,6 +12951,68 @@
    "keywords": [
     "12345",
     "rechnungsadresse"
+   ]
+  },
+  {
+   "word": "referral",
+   "recognizers": [
+    "UsReferralNumberRecognizer"
+   ],
+   "text": "the referral is 12345",
+   "entity_start": 16,
+   "entity_end": 21,
+   "tokens": [
+    "the",
+    "referral",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    13,
+    16
+   ],
+   "lemmas": [
+    "the",
+    "referral",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "referral"
+   ]
+  },
+  {
+   "word": "referring",
+   "recognizers": [
+    "UsReferralNumberRecognizer"
+   ],
+   "text": "the referring is 12345",
+   "entity_start": 17,
+   "entity_end": 22,
+   "tokens": [
+    "the",
+    "referring",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    14,
+    17
+   ],
+   "lemmas": [
+    "the",
+    "referring",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "referring"
    ]
   },
   {
@@ -13770,6 +14267,37 @@
    ]
   },
   {
+   "word": "specialty",
+   "recognizers": [
+    "UsReferralNumberRecognizer"
+   ],
+   "text": "the specialty is 12345",
+   "entity_start": 17,
+   "entity_end": 22,
+   "tokens": [
+    "the",
+    "specialty",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    14,
+    17
+   ],
+   "lemmas": [
+    "the",
+    "specialty",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "specialty"
+   ]
+  },
+  {
    "word": "ssid",
    "recognizers": [
     "UsSsnRecognizer"
@@ -14529,6 +15057,37 @@
    ]
   },
   {
+   "word": "subscriber",
+   "recognizers": [
+    "UsHealthInsuranceMemberIdRecognizer"
+   ],
+   "text": "the subscriber is 12345",
+   "entity_start": 18,
+   "entity_end": 23,
+   "tokens": [
+    "the",
+    "subscriber",
+    "is",
+    "12345"
+   ],
+   "tokens_indices": [
+    0,
+    4,
+    15,
+    18
+   ],
+   "lemmas": [
+    "the",
+    "subscriber",
+    "be",
+    "12345"
+   ],
+   "keywords": [
+    "12345",
+    "subscriber"
+   ]
+  },
+  {
    "word": "sv-nummer",
    "recognizers": [
     "DeSocialSecurityRecognizer"
@@ -14673,7 +15232,8 @@
   {
    "word": "tax",
    "recognizers": [
-    "UsItinRecognizer"
+    "UsItinRecognizer",
+    "UsProviderTaxIdRecognizer"
    ],
    "text": "the tax is 12345",
    "entity_start": 11,
@@ -15398,7 +15958,8 @@
    "word": "tin",
    "recognizers": [
     "PhTinRecognizer",
-    "UsItinRecognizer"
+    "UsItinRecognizer",
+    "UsProviderTaxIdRecognizer"
    ],
    "text": "the tin is 12345",
    "entity_start": 11,

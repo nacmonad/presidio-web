@@ -1,0 +1,457 @@
+{
+  "case_count": 15,
+  "recognizer": "TransformersRecognizer",
+  "variant_count": 1,
+  "variants": [
+    {
+      "analyze_owner": "SpacyRecognizer",
+      "case_count": 15,
+      "cases": [
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9039164781570435,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9039164781570435,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.903916,
+              "start": 0
+            }
+          ],
+          "text": "Dan May has a bank account."
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 10,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9727192521095276,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9727192521095276,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.972719,
+              "start": 0
+            }
+          ],
+          "text": "Dan Tailor"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 23,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.9783233404159546,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9783233404159546,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.978323,
+              "start": 19
+            }
+          ],
+          "text": "I bought my car in 1972."
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 22,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.9540338516235352,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9540338516235352,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.954034,
+              "start": 19
+            }
+          ],
+          "text": "I bought my car in May."
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 32,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.999798059463501,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.999798059463501,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.999798,
+              "start": 19
+            }
+          ],
+          "text": "I bought my car on May 1st, 1977"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 11,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9994205832481384,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9994205832481384,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.999421,
+              "start": 0
+            }
+          ],
+          "text": "John Oliver is a comedian."
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.9932765960693359,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9932765960693359,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.993277,
+              "start": 0
+            }
+          ],
+          "text": "May 1st"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 13,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.9991442561149597,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9991442561149597,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.999144,
+              "start": 0
+            }
+          ],
+          "text": "May 1st, 1977"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 7,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9987121820449829,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9987121820449829,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.998712,
+              "start": 0
+            },
+            {
+              "end": 27,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.8877248764038086,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.8877248764038086,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.887725,
+              "start": 9
+            }
+          ],
+          "text": "Richard (Rick) C. Henderson"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 16,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9989417791366577,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9989417791366577,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.998942,
+              "start": 0
+            }
+          ],
+          "text": "Richard M. Nixon"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 21,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9982785582542419,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9982785582542419,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.998279,
+              "start": 0
+            }
+          ],
+          "text": "Richard Milhous Nixon"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 20,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.941845178604126,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.941845178604126,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.941845,
+              "start": 13
+            }
+          ],
+          "text": "They call me Mr. May"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 19,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.6605269312858582,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.6605269312858582,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.660527,
+              "start": 12
+            }
+          ],
+          "text": "his name is Mr. May"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 14,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9017205238342285,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.9017205238342285,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.901721,
+              "start": 11
+            }
+          ],
+          "text": "my name is Dan"
+        },
+        {
+          "entities_requested": [
+            "DATE_TIME",
+            "PERSON"
+          ],
+          "nlp_artifacts_present": true,
+          "results": [
+            {
+              "end": 9,
+              "entity_type": "DATE_TIME",
+              "explanation": {
+                "original_score": 0.5915425419807434,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "TransformersRecognizer",
+                "score": 0.5915425419807434,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as DATE_TIME by Transformers's Named Entity Recognition",
+                "validation_result": null
+              },
+              "score": 0.591543,
+              "start": 0
+            }
+          ],
+          "text": "year 1972"
+        }
+      ],
+      "config": {
+        "DEFAULT_EXPLANATION": "Identified as {} by Transformers's Named Entity Recognition",
+        "default_explanation": "Identified as {} by Transformers's Named Entity Recognition",
+        "is_loaded": true,
+        "ner_strength": 0.85,
+        "version": "0.0.1"
+      },
+      "config_hash": "82d7be51ff74",
+      "context_words": [],
+      "invalidate_owner": null,
+      "supported_entities": [
+        "AGE",
+        "DATE_TIME",
+        "EMAIL",
+        "ID",
+        "LOCATION",
+        "ORGANIZATION",
+        "PERSON",
+        "PHONE_NUMBER"
+      ],
+      "supported_language": "en",
+      "validate_owner": null
+    }
+  ]
+}

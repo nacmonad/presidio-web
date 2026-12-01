@@ -71,6 +71,7 @@
     "ThTninRecognizer": 39,
     "TrLicensePlateRecognizer": 18,
     "TrNationalIdRecognizer": 24,
+    "TransformersRecognizer": 15,
     "UkDrivingLicenceRecognizer": 21,
     "UkNinoRecognizer": 16,
     "UkPassportRecognizer": 13,
@@ -97,8 +98,8 @@
     "ZaTrafficRegisterNumberRecognizer": 5,
     "ZaVatNumberRecognizer": 8
   },
-  "context_case_count": 133,
-  "engine_case_count": 74,
+  "context_case_count": 250,
+  "engine_case_count": 198,
   "multi_variant_recognizers": {
     "ConcreteLMRecognizer": 2,
     "DeVatIdRecognizer": 2,
@@ -109,16 +110,13 @@
     "PhoneRecognizer": 7
   },
   "nondeterministic_cases": [
-    "AnalyzerEngine: \"Mr. John Smith's zip code is 10023\"",
     "HuggingFaceNerRecognizer: 'test'",
-    "LemmaContextAwareEnhancer: \"Mr. John Smith's zip code is 10023\"",
     "MedicalNERRecognizer: 'Diabetes is common.'"
   ],
-  "presidio_commit": "760d6c83ae89274a268e01aef3e6da7910664a83",
-  "quarantined_case_count": 79,
+  "presidio_commit": "211afc337241aee8bf495f282e83ef639a5d015f",
+  "quarantined_case_count": 75,
   "quarantined_tests": [
     "tests/test_analyzer_engine.py::test_ad_hoc_recognizer_uses_its_score_thresholds",
-    "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
     "tests/test_analyzer_engine.py::test_context_enhancement_runs_before_recognizer_threshold_filtering",
     "tests/test_analyzer_engine.py::test_duplicate_results_keep_recognizers_that_meet_their_thresholds",
     "tests/test_analyzer_engine.py::test_missing_or_unmatched_recognizer_identifier_uses_engine_default[None-Recognizer identifier is missing]",
@@ -142,9 +140,9 @@
     "tests/test_pattern_recognizer.py::test_when_regex_times_out_then_other_patterns_still_run",
     "tests/test_pattern_recognizer.py::test_when_regex_times_out_then_pattern_is_skipped"
   ],
-  "recognizer_case_count": 1835,
-  "recognizer_count": 96,
-  "total_case_count": 4206,
-  "validation_case_count": 2164,
-  "variant_count": 121
+  "recognizer_case_count": 1850,
+  "recognizer_count": 97,
+  "total_case_count": 4568,
+  "validation_case_count": 2270,
+  "variant_count": 122
 }

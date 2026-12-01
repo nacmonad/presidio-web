@@ -181,7 +181,14 @@ export function enhanceUsingContext(
   additionalContext: string[] = [],
   options: ContextEnhancerOptions = {},
 ): RecognizerResult[] {
-  const opts = { ...DEFAULTS, ...options };
+  const opts: Required<ContextEnhancerOptions> = {
+    contextSimilarityFactor: options.contextSimilarityFactor ?? DEFAULTS.contextSimilarityFactor,
+    minScoreWithContextSimilarity:
+      options.minScoreWithContextSimilarity ?? DEFAULTS.minScoreWithContextSimilarity,
+    contextPrefixCount: options.contextPrefixCount ?? DEFAULTS.contextPrefixCount,
+    contextSuffixCount: options.contextSuffixCount ?? DEFAULTS.contextSuffixCount,
+    contextMatchingMode: options.contextMatchingMode ?? DEFAULTS.contextMatchingMode,
+  };
   // Deep-copy: Presidio never mutates its input, and callers rely on that.
   const enhanced = results.map((r) => ({
     ...r,

@@ -24,13 +24,14 @@ def _key(rec: dict) -> tuple:
     if rec["kind"] == "validation":
         return (rec["kind"], rec["recognizer"], rec.get("config_hash"), rec["method"], rec["text"])
     if rec["kind"] == "context":
-        # Lemmas are an *input* to enhancement, not a property of the text: the suite
-        # runs the same sentence through spacy/stanza/transformers engines, which
-        # tokenize differently and so produce different scores. Omitting them makes
-        # identical-looking cases collide and get quarantined as irreproducible.
+        # Lemmas, enhancer config, and per-result recognizer contexts are all *inputs*
+        # to enhancement. Omitting any of them makes distinct runs (e.g. default vs
+        # configured context_suffix_count) collide and get quarantined as conflicts.
         return (
             rec["kind"],
             rec["enhancer"],
+            json.dumps(rec.get("config") or {}, sort_keys=True),
+            json.dumps(rec.get("result_contexts") or [], sort_keys=True),
             rec["text"],
             json.dumps(rec.get("lemmas") or [], sort_keys=True),
             json.dumps(rec.get("additional_context") or [], sort_keys=True),

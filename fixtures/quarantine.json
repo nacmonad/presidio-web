@@ -1,5 +1,5 @@
 {
-  "case_count": 79,
+  "case_count": 75,
   "cases": [
     {
       "entities_requested": [
@@ -192,68 +192,6 @@
       "results": [],
       "stage": "engine",
       "text": "John"
-    },
-    {
-      "entities_requested": [],
-      "nodeid": "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
-      "reason": "conflicting results",
-      "recognizer": "AnalyzerEngine",
-      "results": [
-        {
-          "end": 16,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.85,
-          "start": 4
-        },
-        {
-          "end": 34,
-          "entity_type": "DATE_TIME",
-          "explanation": null,
-          "score": 0.85,
-          "start": 29
-        },
-        {
-          "end": 34,
-          "entity_type": "ZIP",
-          "explanation": null,
-          "score": 0.01,
-          "start": 29
-        }
-      ],
-      "stage": "engine",
-      "text": "Mr. John Smith's zip code is 10023"
-    },
-    {
-      "entities_requested": [],
-      "nodeid": "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
-      "reason": "conflicting results",
-      "recognizer": "AnalyzerEngine",
-      "results": [
-        {
-          "end": 16,
-          "entity_type": "PERSON",
-          "explanation": null,
-          "score": 0.85,
-          "start": 4
-        },
-        {
-          "end": 34,
-          "entity_type": "DATE_TIME",
-          "explanation": null,
-          "score": 0.85,
-          "start": 29
-        },
-        {
-          "end": 34,
-          "entity_type": "ZIP",
-          "explanation": null,
-          "score": 0.4,
-          "start": 29
-        }
-      ],
-      "stage": "engine",
-      "text": "Mr. John Smith's zip code is 10023"
     },
     {
       "entities_requested": [
@@ -673,23 +611,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -705,6 +626,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -717,23 +655,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -749,6 +670,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -761,23 +699,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -793,6 +714,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -805,23 +743,6 @@
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
         {
-          "end": 33,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 14
-        },
-        {
           "end": 59,
           "entity_type": "PHONE_NUMBER",
           "explanation": {
@@ -837,6 +758,23 @@
           },
           "score": 0.4,
           "start": 48
+        },
+        {
+          "end": 33,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0,
+            "supportive_context_word": "",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 14
         }
       ],
       "stage": "context",
@@ -997,149 +935,10 @@
     },
     {
       "entities_requested": [],
-      "nodeid": "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
-      "reason": "conflicting results",
-      "recognizer": "LemmaContextAwareEnhancer",
-      "results": [
-        {
-          "end": 16,
-          "entity_type": "PERSON",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 4
-        },
-        {
-          "end": 34,
-          "entity_type": "DATE_TIME",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 29
-        },
-        {
-          "end": 34,
-          "entity_type": "ZIP",
-          "explanation": {
-            "original_score": 0.01,
-            "pattern": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
-            "pattern_name": "zip code (weak)",
-            "recognizer": "PatternRecognizer",
-            "score": 0.01,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Detected by `PatternRecognizer` using pattern `zip code (weak)`",
-            "validation_result": null
-          },
-          "score": 0.01,
-          "start": 29
-        }
-      ],
-      "stage": "context",
-      "text": "Mr. John Smith's zip code is 10023"
-    },
-    {
-      "entities_requested": [],
-      "nodeid": "tests/test_analyzer_engine.py::test_ad_hoc_with_context_support_higher_confidence",
-      "reason": "conflicting results",
-      "recognizer": "LemmaContextAwareEnhancer",
-      "results": [
-        {
-          "end": 16,
-          "entity_type": "PERSON",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as PERSON by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 4
-        },
-        {
-          "end": 34,
-          "entity_type": "DATE_TIME",
-          "explanation": {
-            "original_score": 0.85,
-            "pattern": null,
-            "pattern_name": null,
-            "recognizer": "SpacyRecognizer",
-            "score": 0.85,
-            "score_context_improvement": 0,
-            "supportive_context_word": "",
-            "textual_explanation": "Identified as DATE_TIME by Spacy's Named Entity Recognition",
-            "validation_result": null
-          },
-          "score": 0.85,
-          "start": 29
-        },
-        {
-          "end": 34,
-          "entity_type": "ZIP",
-          "explanation": {
-            "original_score": 0.01,
-            "pattern": "(\\b\\d{5}(?:\\-\\d{4})?\\b)",
-            "pattern_name": "zip code (weak)",
-            "recognizer": "PatternRecognizer",
-            "score": 0.4,
-            "score_context_improvement": 0.39,
-            "supportive_context_word": "zip",
-            "textual_explanation": "Detected by `PatternRecognizer` using pattern `zip code (weak)`",
-            "validation_result": null
-          },
-          "score": 0.4,
-          "start": 29
-        }
-      ],
-      "stage": "context",
-      "text": "Mr. John Smith's zip code is 10023"
-    },
-    {
-      "entities_requested": [],
       "nodeid": "tests/test_analyzer_engine.py::test_when_analyze_then_apptracer_has_value",
       "reason": "mocked test",
       "recognizer": "LemmaContextAwareEnhancer",
       "results": [
-        {
-          "end": 61,
-          "entity_type": "CREDIT_CARD",
-          "explanation": {
-            "original_score": 0.3,
-            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
-            "pattern_name": "All Credit Cards (weak)",
-            "recognizer": "CreditCardRecognizer",
-            "score": 1.0,
-            "score_context_improvement": 0.7,
-            "supportive_context_word": "credit",
-            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
-            "validation_result": true
-          },
-          "score": 1.0,
-          "start": 42
-        },
         {
           "end": 87,
           "entity_type": "PHONE_NUMBER",
@@ -1156,6 +955,23 @@
           },
           "score": 0.75,
           "start": 76
+        },
+        {
+          "end": 61,
+          "entity_type": "CREDIT_CARD",
+          "explanation": {
+            "original_score": 0.3,
+            "pattern": "\\b(?!1\\d{12}(?!\\d))((4\\d{3})|(5[0-5]\\d{2})|(6\\d{3})|(1\\d{3})|(3\\d{3}))[- ]?(\\d{3,4})[- ]?(\\d{3,4})[- ]?(\\d{3,5})\\b",
+            "pattern_name": "All Credit Cards (weak)",
+            "recognizer": "CreditCardRecognizer",
+            "score": 1.0,
+            "score_context_improvement": 0.7,
+            "supportive_context_word": "credit",
+            "textual_explanation": "Detected by `CreditCardRecognizer` using pattern `All Credit Cards (weak)`",
+            "validation_result": true
+          },
+          "score": 1.0,
+          "start": 42
         },
         {
           "end": 23,

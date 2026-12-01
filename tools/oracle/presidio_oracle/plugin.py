@@ -123,9 +123,17 @@ def _call_args(args: tuple, kwargs: dict) -> dict:
         if _json_safe(value):
             out[key] = value
         elif isinstance(value, (list, tuple)) and value:
-            # e.g. ad_hoc_recognizers -- identify by class name + config
+            # e.g. ad_hoc_recognizers -- capture full member spec so stage 5 can rebuild them
             out[key] = [
-                {"class": type(v).__name__, "config": _config(v)}
+                {
+                    "class": type(v).__name__,
+                    "config": _config(v),
+                    "supported_entities": sorted(getattr(v, "supported_entities", None) or []),
+                    "supported_language": getattr(v, "supported_language", None),
+                    "context_words": list(getattr(v, "context", None) or []),
+                    "score_thresholds": getattr(v, "score_thresholds", None) or {},
+                    "analyze_owner": _owner(v, "analyze"),
+                }
                 if hasattr(v, "supported_entities")
                 else str(v)
                 for v in value
@@ -271,14 +279,24 @@ def _wrap_engine(cls: type) -> None:
             # the spaCy-backed suites do boost. Without this the two are indistinguishable
             # and the port has to guess, which it will get wrong 3 cases out of 30.
             cfg["nlp_engine"] = type(getattr(self, "nlp_engine", None)).__name__
+            enhancer = getattr(self, "context_aware_enhancer", None)
+            if enhancer is not None:
+                cfg["context_aware_enhancer"] = {
+                    "class": type(enhancer).__name__,
+                    "config": {
+                        k: v
+                        for k, v in sorted(vars(enhancer).items())
+                        if not k.startswith("_") and _json_safe(v)
+                    },
+                }
             registry = getattr(getattr(self, "registry", None), "recognizers", []) or []
             # Registry composition changes results as much as any flag does.
             cfg["registry_recognizers"] = sorted(type(r).__name__ for r in registry)
-            # Class names alone do not identify a registry member. Two PatternRecognizers
-            # with different pattern sets share a name, and a class name cannot be looked
-            # up in fixtures/recognizers/<Name>.json when that file holds several config
-            # variants. Recording the same config fingerprint used for stage 3 makes each
-            # member resolvable to the exact variant whose behaviour is already captured.
+            # Class names alone do not identify a registry member, and recognizers tested
+            # only through AnalyzerEngine (such as the US healthcare recognizers added in
+            # 2.2.366) never produce a standalone stage 3 file. Record the member config
+            # and hook owners alongside the hash so stage 5 and regex-diff can exercise
+            # them directly rather than skipping them as test-only.
             members = []
             for r in registry:
                 member_cfg = _config(r)
@@ -286,6 +304,7 @@ def _wrap_engine(cls: type) -> None:
                     {
                         "class": type(r).__name__,
                         "config_hash": _config_hash(member_cfg),
+                        "config": member_cfg,
                         "supported_entities": sorted(getattr(r, "supported_entities", None) or []),
                         "supported_language": getattr(r, "supported_language", None),
                         "context_words": list(getattr(r, "context", None) or []),
@@ -294,9 +313,11 @@ def _wrap_engine(cls: type) -> None:
                         # engine's threshold resolution reads it before falling back to
                         # its own default, so it has to be captured explicitly.
                         "score_thresholds": getattr(r, "score_thresholds", None) or {},
-                        # Which class defines analyze(), so the port knows whether the
-                        # generic PatternRecognizer path applies -- as in stage 3.
+                        # Which class defines analyze()/validate/invalidate, so the port
+                        # knows whether the generic PatternRecognizer path applies.
                         "analyze_owner": _owner(r, "analyze"),
+                        "validate_owner": _owner(r, "validate_result"),
+                        "invalidate_owner": _owner(r, "invalidate_result"),
                     }
                 )
             cfg["registry_members"] = sorted(
