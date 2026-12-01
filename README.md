@@ -14,7 +14,7 @@ No install, no sign-up, no upload — open the page and analyze a document on yo
 
 [![npm](https://img.shields.io/npm/v/presidio-web?style=flat-square&color=4B83E6&labelColor=050B11&logo=npm&logoColor=white)](https://www.npmjs.com/package/presidio-web)
 [![CI](https://img.shields.io/github/actions/workflow/status/nacmonad/presidio-web/ci.yml?branch=main&style=flat-square&label=CI&color=36C6AD&labelColor=050B11)](https://github.com/nacmonad/presidio-web/actions/workflows/ci.yml)
-[![conformance](https://img.shields.io/badge/conformance-4%2C204%20cases%20%C2%B7%200%20mismatches-36C6AD?style=flat-square&labelColor=050B11)](#verified-against-presidio-not-asserted)
+[![conformance](https://img.shields.io/badge/conformance-4%2C568%20cases%20%C2%B7%200%20mismatches-36C6AD?style=flat-square&labelColor=050B11)](#verified-against-presidio-not-asserted)
 [![types](https://img.shields.io/badge/types-TypeScript-4B83E6?style=flat-square&labelColor=050B11)](packages/presidio-web/src/types.ts)
 [![license](https://img.shields.io/badge/license-MIT-4B83E6?style=flat-square&labelColor=050B11)](LICENSE)
 
@@ -110,27 +110,27 @@ anyway.
 ## Verified against Presidio, not asserted
 
 The port is held to Presidio's own behaviour by a corpus extracted from Presidio's test suite —
-**4,204 cases** captured at commit `760d6c8`, recorded per pipeline stage so a failure is
-attributable rather than merely detectable.
+**4,568 cases** captured at release **`2.2.366`** (`211afc33`), recorded per pipeline stage so a
+failure is attributable rather than merely detectable.
 
 | stage | what it checks | result |
 | --- | --- | --- |
-| 1 · regex translation | Python `regex` → JS `RegExp`, span for span | **3550 / 3550** |
+| 1 · regex translation | Python `regex` → JS `RegExp`, span for span | **4760 / 4760** |
 | 2 · validators | checksums and structural rules, 55 of 56 recognizers | **1069**, 0 mismatch |
 | 3 · recognizers | `analyze()` — matching, validation and scoring fused | **1740**, 0 mismatch |
-| 4a · context enhancement | score boosts from surrounding lemmas | **133**, 0 mismatch |
-| 4b · browser lemmatizer | replaces spaCy; measured across every declared context word | **338 / 340** (99.4%) |
-| 5 · analyzer engine | registry, thresholds, allow lists, deduplication | **30**, 0 mismatch |
+| 4a · context enhancement | score boosts from surrounding lemmas | **250**, 0 mismatch |
+| 4b · browser lemmatizer | replaces spaCy; measured across every declared context word | **356 / 358** (99.4%) |
+| 5 · analyzer engine | registry, thresholds, allow lists, deduplication | **156**, 0 mismatch |
 | GLiNER | vs the reference Python implementation, same model | **14 / 14** spans, score delta −0.000 |
 
-Plus 69 unit tests covering the branches the corpus provably cannot reach.
+Plus 72 unit tests covering the branches the corpus provably cannot reach.
 
 Reproduce any of it. Every gate but `regex-diff` runs from the committed corpus with no Python
 installed:
 
 ```bash
 pnpm install
-pnpm verify        # build · 69 unit tests · six conformance gates
+pnpm verify        # build · 72 unit tests · six conformance gates
 ```
 
 The seventh gate, `regex-diff`, needs Python once to dump reference spans, and `type-drift`
@@ -144,9 +144,9 @@ make regex-diff type-drift    # requires the Python oracle; see CONTRIBUTING.md
 quality in absolute terms — inheriting a faithful port means inheriting its false negatives too.
 Several gates are also narrower than their case counts suggest, and where that is true it is
 written down rather than glossed: the 329-case IBAN gate still passes at 327 with the mechanism it
-exists to test removed, and the 30 engine cases exercise no allow list, threshold or entity filter
-at all. Those paths are covered by hand-written tests instead, with expectations taken from running
-Presidio directly.
+exists to test removed, and the 156 engine cases still exercise no allow list at all (and only 2
+ad-hoc recognizer cases). Those paths are covered by hand-written tests instead, with expectations
+taken from running Presidio directly.
 
 ## What had to change to leave Python
 
@@ -155,7 +155,7 @@ measured rather than assumed:
 
 | Python | browser | evidence |
 | --- | --- | --- |
-| `regex` module | a translation layer to JS `RegExp` | 3550 / 3550 spans; `regex` accepts patterns JS rejects, so this cannot be a pass-through |
+| `regex` module | a translation layer to JS `RegExp` | 4760 / 4760 spans; `regex` accepts patterns JS rejects, so this cannot be a pass-through |
 | spaCy — tokens, lemmas, stopwords | [wink-nlp](https://winkjs.org/wink-nlp/) | 99.4% of declared context words still match; ~1 MB gzipped |
 | `phonenumbers` | [libphonenumber-js](https://github.com/catamphetamine/libphonenumber-js) | with `isNationalPrefixPresentIfRequired` ported in, which the JS library skips |
 | spaCy NER | [GLiNER](https://github.com/urchade/GLiNER) via ONNX | 14 / 14 exact spans against the reference |
@@ -197,9 +197,10 @@ Details, including the two things the corpus gets right that are easy to get wro
 Porting something carefully tends to surface things. Seven findings in Presidio, plus three in
 dependencies, are written up with reproductions in
 [docs/upstream-findings.md](docs/upstream-findings.md) — among them a regex missing a `[` that
-silently kills a US driver-licence branch, a `remove_duplicates` that returns tied results in
-nondeterministic order, and 201 of 541 declared context words that can never match under any
-tokenizer.
+silently kills a US driver-licence branch, an unreachable diplomatic-plate loop in
+`InVehicleRegistrationRecognizer`, and 201 of 559 declared context words that can never match under
+any tokenizer (a sixth, nondeterministic tie order in `remove_duplicates`, was fixed upstream in
+`2.2.366`).
 
 Each is reproduced faithfully in the port rather than quietly fixed, so the corpus stays honest.
 

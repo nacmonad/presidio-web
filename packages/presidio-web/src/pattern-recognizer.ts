@@ -213,8 +213,15 @@ export function removeDuplicates(results: RecognizerResult[]): RecognizerResult[
     unique.set(`${r.start} ${r.end} ${r.score} ${r.entityType}`, r);
   }
 
+  // Upstream 2.2.366 (e9895a51) sorts by `str(entity_type)` before grouping and then
+  // stably sorts by `(-score, start, -(end - start))`, so ties break alphabetically by
+  // `entityType`. Mirroring that total order here makes tie order deterministic.
   const sorted = [...unique.values()].sort(
-    (a, b) => b.score - a.score || a.start - b.start || b.end - b.start - (a.end - a.start),
+    (a, b) =>
+      b.score - a.score ||
+      a.start - b.start ||
+      b.end - b.start - (a.end - a.start) ||
+      a.entityType.localeCompare(b.entityType),
   );
 
   const kept: RecognizerResult[] = [];

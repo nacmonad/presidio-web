@@ -51,7 +51,7 @@ question — *does my file get uploaded?* — and should be able to answer it wi
 
 It is a port, not a reimplementation, and the distinction is enforced mechanically.
 
-Behaviour is held to a corpus of **4,204 cases extracted by running Presidio's own test suite**
+Behaviour is held to a corpus of **4,568 cases extracted by running Presidio's own test suite**
 under a capture plugin, recorded per pipeline stage so any disagreement is attributable to a
 specific stage rather than merely visible at the end. Fixtures are never hand-written. When
 Presidio changes, the corpus is regenerated and the diff *is* the behavioural change.
@@ -104,7 +104,7 @@ This project is independent. It is not affiliated with or endorsed by Microsoft.
 
 ## Status
 
-`0.1.0`. Stages 1–5 are ported and verified, the pipeline runs end to end, and the package is on
+`0.1.1`. Stages 1–5 are ported and verified, the pipeline runs end to end, and the package is on
 npm. The API will move before 1.0. Current limitations and the ranked work queue live in
 [TODO.md](TODO.md); the working method and the rules for changing any of this live in
 [CONTRIBUTING.md](CONTRIBUTING.md).

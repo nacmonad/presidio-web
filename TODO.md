@@ -13,16 +13,16 @@ make gliner-models && make gliner-diff   # needs ~220 MB of weights, gitignored
 
 | gate | result |
 | --- | --- |
-| stage 1 — regex translation | 3550 / 3550 |
+| stage 1 — regex translation | 4760 / 4760 |
 | stage 2 — validators (55 of 56 recognizers) | 1069 agreed, 0 mismatch |
 | stage 3 — `PatternRecognizer` + IBAN + phones | 1740 agreed, 0 mismatch, 4 unsupported |
-| stage 4a — context enhancer | 133 agreed, 0 mismatch |
-| stage 4b — browser lemmatizer, corpus | 44 / 44 cases, 34 / 34 boost cases |
-| stage 4b — browser lemmatizer, breadth | 338 / 340 context words kept (99.4%) |
-| stage 5 — `AnalyzerEngine` | 30 agreed, 0 mismatch (44 skipped, see below) |
+| stage 4a — context enhancer | 250 agreed, 0 mismatch |
+| stage 4b — browser lemmatizer, corpus | 128 / 128 cases, 91 / 91 boost cases |
+| stage 4b — browser lemmatizer, breadth | 356 / 358 context words kept (99.4%) |
+| stage 5 — `AnalyzerEngine` | 156 agreed, 0 mismatch (42 skipped: 35 nlp, 6 test-only, 1 mock) |
 | GLiNER vs reference `gliner` 0.2.28 | 14 / 14 spans, 0 spurious, score delta -0.000 |
 | type-drift | no drift |
-| unit tests | 69 pass |
+| unit tests | 72 pass |
 
 **The browser-detection premise now has a number behind it: a browser lemmatizer
 reproduces Presidio's context enhancement on 99.4% of the context words that work at
@@ -56,6 +56,15 @@ So `AnalyzerEngine.analyze` stays synchronous and every existing gate is untouch
 
 Adding `entities`/`scores` to `NlpArtifacts` also removed the last two `type-drift`
 exemptions — those fields now exist rather than being declared out of scope.
+
+**Synced to Presidio `2.2.366` (`211afc33`, latest tagged release).** Capturing inline
+registry member configs, `context_aware_enhancer` config, and full `ad_hoc_recognizers`
+specs brought all 118 engine cases from the 6 new US Healthcare recognizers (`#2159`) and
+the configurable suffix-context cases (`#2373`) into stage 5 (`156 agreed, 0 mismatch`)
+and their variable-length lookbehind patterns into `regex-diff` (`4760 / 4760`). Upstream
+`e9895a51` (`#2280`) also made `remove_duplicates` deterministic by `entity_type`, now
+mirrored in `removeDuplicates`. Next up (post-`2.2.366`): multi-word phrase context
+enhancement (`#2394`) and opt-in text normalization (`#2397`) from `05b60e1a` / `2.2.367`.
 
 **Issue #2 closed the `IpRecognizer` and `InVehicleRegistrationRecognizer` validator gaps**
 (`IpRecognizer.invalidate_result` now transcribes CPython's `ipaddress.ip_interface`, and

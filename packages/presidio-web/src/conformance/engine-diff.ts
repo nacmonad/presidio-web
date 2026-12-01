@@ -25,6 +25,7 @@ import { PatternRecognizer } from '../pattern-recognizer.js';
 import { specializedRecognizerFor } from '../recognizers/index.js';
 import { RecognizerRegistry, type RegisteredRecognizer } from '../registry.js';
 import type { Pattern, RecognizerResult } from '../types.js';
+import { validatorsFor } from '../validators/index.js';
 
 /** Replaced by GLiNER rather than ported, so their registries can never be rebuilt here. */
 const NLP_RECOGNIZERS = new Set([
@@ -37,11 +38,14 @@ const NLP_RECOGNIZERS = new Set([
 interface Member {
   class: string;
   config_hash: string;
+  config?: Record<string, unknown>;
   supported_entities: string[];
   supported_language: string | null;
   context_words: string[];
   score_thresholds: Record<string, number>;
   analyze_owner: string | null;
+  validate_owner?: string | null;
+  invalidate_owner?: string | null;
 }
 
 interface EngineConfig {
@@ -50,6 +54,10 @@ interface EngineConfig {
   supported_languages?: string[];
   /** Class name of the NLP engine backing the request. */
   nlp_engine?: string;
+  context_aware_enhancer?: {
+    class: string;
+    config: Record<string, unknown>;
+  };
 }
 
 /**
@@ -97,17 +105,51 @@ function loadVariants(fixturesDir: string): Map<string, Variant> {
   return variants;
 }
 
-function buildRecognizer(member: Member, variant: Variant): RegisteredRecognizer {
+function usesGenericAnalyze(member: Member): boolean {
+  return member.analyze_owner === 'PatternRecognizer' || member.analyze_owner === null;
+}
+
+function hasUnportableValidator(member: Member): boolean {
+  const owns = (o: string | null | undefined): boolean =>
+    o != null && o !== 'PatternRecognizer' && o !== 'EntityRecognizer';
+  if (!owns(member.validate_owner) && !owns(member.invalidate_owner)) return false;
+  return Object.keys(validatorsFor(member.class)).length === 0;
+}
+
+/** Resolve a member's config from stage 3 variants or inline member capture. */
+function resolveMemberConfig(
+  member: Member,
+  variants: Map<string, Variant>,
+): Record<string, unknown> | null {
+  const variant = variants.get(`${member.class}:${member.config_hash}`);
+  if (variant) return variant.config;
+
+  // Recognizers tested exclusively through AnalyzerEngine (e.g. the US healthcare
+  // recognizers added in 2.2.366) carry no standalone stage 3 file; build them from
+  // the inline config recorded on the registry member when they use a portable path.
+  if (!member.config) return null;
+  const specialized = specializedRecognizerFor(member.class);
+  if (!usesGenericAnalyze(member) && !specialized) return null;
+  if (hasUnportableValidator(member)) return null;
+  const hasPatterns =
+    Array.isArray(member.config.patterns) && member.config.patterns.length > 0;
+  const hasDenyList =
+    Array.isArray(member.config.deny_list) && member.config.deny_list.length > 0;
+  if (!specialized && !hasPatterns && !hasDenyList) return null;
+  return member.config;
+}
+
+function buildRecognizer(member: Member, config: Record<string, unknown>): RegisteredRecognizer {
   const options = {
     name: member.class,
-    supportedEntity: member.supported_entities[0] ?? variant.supported_entities[0],
-    patterns: (variant.config.patterns as Pattern[]) ?? [],
-    denyList: variant.config.deny_list as string[] | undefined,
-    denyListScore: variant.config.deny_list_score as number | undefined,
+    supportedEntity: member.supported_entities[0],
+    patterns: (config.patterns as Pattern[]) ?? [],
+    denyList: config.deny_list as string[] | undefined,
+    denyListScore: config.deny_list_score as number | undefined,
     context: member.context_words,
     supportedLanguage: member.supported_language ?? 'en',
-    globalRegexFlags: (variant.config.global_regex_flags as number) ?? 26,
-    config: variant.config,
+    globalRegexFlags: (config.global_regex_flags as number) ?? 26,
+    config,
   };
 
   const specialized = specializedRecognizerFor(member.class);
@@ -161,7 +203,8 @@ export function run(fixturesDir: string): number {
       continue;
     }
 
-    const missing = members.filter((m) => !variants.has(`${m.class}:${m.config_hash}`));
+    const resolvedConfigs = members.map((m) => resolveMemberConfig(m, variants));
+    const missing = members.filter((_, i) => resolvedConfigs[i] === null);
     if (missing.length > 0) {
       // A recognizer with no fixture file at all is defined in the test suite; one with a
       // file but no matching variant was constructed in a way the corpus never captured.
@@ -173,21 +216,65 @@ export function run(fixturesDir: string): number {
     }
 
     const registry = new RecognizerRegistry(
-      members.map((m) => buildRecognizer(m, variants.get(`${m.class}:${m.config_hash}`) as Variant)),
+      members.map((m, i) => buildRecognizer(m, resolvedConfigs[i] as Record<string, unknown>)),
     );
+    const enhCfg = config.context_aware_enhancer?.config;
     const engine = new AnalyzerEngine({
       registry,
       defaultScoreThreshold: config.default_score_threshold ?? 0,
       supportedLanguages: config.supported_languages ?? ['en'],
       lemmatizer,
+      contextEnhancerOptions: enhCfg
+        ? {
+            contextSimilarityFactor: enhCfg.context_similarity_factor as number | undefined,
+            minScoreWithContextSimilarity: enhCfg.min_score_with_context_similarity as
+              | number
+              | undefined,
+            contextPrefixCount: enhCfg.context_prefix_count as number | undefined,
+            contextSuffixCount: enhCfg.context_suffix_count as number | undefined,
+            contextMatchingMode: enhCfg.context_matching_mode as
+              | 'substring'
+              | 'whole_word'
+              | undefined,
+          }
+        : undefined,
     });
 
     const usesRealNlp = config.nlp_engine === 'SpacyNlpEngine';
 
     const args = testCase.call_args ?? {};
+    const rawAdHoc = (args.ad_hoc_recognizers as
+      | {
+          class: string;
+          config?: Record<string, unknown>;
+          supported_entities?: string[];
+          supported_language?: string | null;
+          context_words?: string[];
+          score_thresholds?: Record<string, number>;
+        }[]
+      | undefined) ?? [];
+    const adHocRecognizers: RegisteredRecognizer[] = rawAdHoc
+      .filter((r) => r.config)
+      .map((r) =>
+        buildRecognizer(
+          {
+            class: r.class,
+            config_hash: '',
+            config: r.config,
+            supported_entities: r.supported_entities ?? testCase.entities_requested,
+            supported_language: r.supported_language ?? testCase.language,
+            context_words: r.context_words ?? [],
+            score_thresholds: r.score_thresholds ?? {},
+            analyze_owner: 'PatternRecognizer',
+          },
+          r.config as Record<string, unknown>,
+        ),
+      );
+
     const actual: RecognizerResult[] = engine.analyze(testCase.text, testCase.language, {
       entities: testCase.entities_requested.length > 0 ? testCase.entities_requested : undefined,
       scoreThreshold: testCase.score_threshold ?? undefined,
+      adHocRecognizers: adHocRecognizers.length > 0 ? adHocRecognizers : undefined,
       context: args.context as string[] | undefined,
       allowList: args.allow_list as string[] | undefined,
       allowListMatch: (args.allow_list_match as 'exact' | 'regex') ?? 'exact',

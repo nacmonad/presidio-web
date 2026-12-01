@@ -17,7 +17,7 @@
       ],
       "config": {
         "aggregation_strategy": "simple",
-        "device": -1,
+        "device": 0,
         "is_loaded": true,
         "label_prefixes": [
           "B-",
@@ -30,7 +30,7 @@
         "tokenizer_name": "test-model",
         "version": "0.0.1"
       },
-      "config_hash": "50032e8d5ae4",
+      "config_hash": "01a97a5ed676",
       "context_words": [],
       "invalidate_owner": null,
       "supported_entities": [
@@ -38,118 +38,6 @@
         "LOCATION",
         "MISC",
         "ORGANIZATION",
-        "PERSON"
-      ],
-      "supported_language": "en",
-      "validate_owner": null
-    },
-    {
-      "analyze_owner": "HuggingFaceNerRecognizer",
-      "case_count": 1,
-      "cases": [
-        {
-          "entities_requested": [
-            "PERSON"
-          ],
-          "results": [
-            {
-              "end": 25,
-              "entity_type": "PERSON",
-              "explanation": {
-                "original_score": 0.9,
-                "pattern": null,
-                "pattern_name": null,
-                "recognizer": "HuggingFaceNerRecognizer",
-                "score": 0.9,
-                "score_context_improvement": 0,
-                "supportive_context_word": "",
-                "textual_explanation": "Identified as PERSON by dslim/bert-base-NER (label: PER)",
-                "validation_result": null
-              },
-              "score": 0.9,
-              "start": 17
-            }
-          ],
-          "text": "Taewoong Kim and Jane Doe"
-        }
-      ],
-      "config": {
-        "aggregation_strategy": "simple",
-        "device": -1,
-        "is_loaded": true,
-        "label_prefixes": [
-          "B-",
-          "I-",
-          "U-",
-          "L-"
-        ],
-        "model_name": "dslim/bert-base-NER",
-        "threshold": 0.5,
-        "tokenizer_name": "dslim/bert-base-NER",
-        "version": "0.0.1"
-      },
-      "config_hash": "5c2c5e4ca190",
-      "context_words": [],
-      "invalidate_owner": null,
-      "supported_entities": [
-        "DATE_TIME",
-        "LOCATION",
-        "MISC",
-        "ORGANIZATION",
-        "PERSON"
-      ],
-      "supported_language": "en",
-      "validate_owner": null
-    },
-    {
-      "analyze_owner": "HuggingFaceNerRecognizer",
-      "case_count": 1,
-      "cases": [
-        {
-          "entities_requested": [
-            "PERSON"
-          ],
-          "results": [
-            {
-              "end": 12,
-              "entity_type": "PERSON",
-              "explanation": {
-                "original_score": 0.9,
-                "pattern": null,
-                "pattern_name": null,
-                "recognizer": "HuggingFaceNerRecognizer",
-                "score": 0.9,
-                "score_context_improvement": 0,
-                "supportive_context_word": "",
-                "textual_explanation": "Identified as PERSON by custom/model (label: CUSTOM_PERSON)",
-                "validation_result": null
-              },
-              "score": 0.9,
-              "start": 0
-            }
-          ],
-          "text": "Taewoong Kim is here"
-        }
-      ],
-      "config": {
-        "aggregation_strategy": "simple",
-        "device": -1,
-        "is_loaded": true,
-        "label_prefixes": [
-          "B-",
-          "I-",
-          "U-",
-          "L-"
-        ],
-        "model_name": "custom/model",
-        "threshold": 0.3,
-        "tokenizer_name": "custom/model",
-        "version": "0.0.1"
-      },
-      "config_hash": "8bf7982185a6",
-      "context_words": [],
-      "invalidate_owner": null,
-      "supported_entities": [
         "PERSON"
       ],
       "supported_language": "en",
@@ -277,7 +165,7 @@
       ],
       "config": {
         "aggregation_strategy": "simple",
-        "device": -1,
+        "device": 0,
         "is_loaded": true,
         "label_prefixes": [
           "B-",
@@ -290,7 +178,7 @@
         "tokenizer_name": "dslim/bert-base-NER",
         "version": "0.0.1"
       },
-      "config_hash": "da9e2507fd39",
+      "config_hash": "9570bd8d5cf2",
       "context_words": [],
       "invalidate_owner": null,
       "supported_entities": [
@@ -298,6 +186,118 @@
         "LOCATION",
         "MISC",
         "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "en",
+      "validate_owner": null
+    },
+    {
+      "analyze_owner": "HuggingFaceNerRecognizer",
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 25,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by dslim/bert-base-NER (label: PER)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 17
+            }
+          ],
+          "text": "Taewoong Kim and Jane Doe"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": 0,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "dslim/bert-base-NER",
+        "threshold": 0.5,
+        "tokenizer_name": "dslim/bert-base-NER",
+        "version": "0.0.1"
+      },
+      "config_hash": "95c5c137e169",
+      "context_words": [],
+      "invalidate_owner": null,
+      "supported_entities": [
+        "DATE_TIME",
+        "LOCATION",
+        "MISC",
+        "ORGANIZATION",
+        "PERSON"
+      ],
+      "supported_language": "en",
+      "validate_owner": null
+    },
+    {
+      "analyze_owner": "HuggingFaceNerRecognizer",
+      "case_count": 1,
+      "cases": [
+        {
+          "entities_requested": [
+            "PERSON"
+          ],
+          "results": [
+            {
+              "end": 12,
+              "entity_type": "PERSON",
+              "explanation": {
+                "original_score": 0.9,
+                "pattern": null,
+                "pattern_name": null,
+                "recognizer": "HuggingFaceNerRecognizer",
+                "score": 0.9,
+                "score_context_improvement": 0,
+                "supportive_context_word": "",
+                "textual_explanation": "Identified as PERSON by custom/model (label: CUSTOM_PERSON)",
+                "validation_result": null
+              },
+              "score": 0.9,
+              "start": 0
+            }
+          ],
+          "text": "Taewoong Kim is here"
+        }
+      ],
+      "config": {
+        "aggregation_strategy": "simple",
+        "device": 0,
+        "is_loaded": true,
+        "label_prefixes": [
+          "B-",
+          "I-",
+          "U-",
+          "L-"
+        ],
+        "model_name": "custom/model",
+        "threshold": 0.3,
+        "tokenizer_name": "custom/model",
+        "version": "0.0.1"
+      },
+      "config_hash": "d0fd2bd8947f",
+      "context_words": [],
+      "invalidate_owner": null,
+      "supported_entities": [
         "PERSON"
       ],
       "supported_language": "en",
@@ -477,7 +477,7 @@
       ],
       "config": {
         "aggregation_strategy": "simple",
-        "device": -1,
+        "device": 0,
         "is_loaded": true,
         "label_prefixes": [
           "B-",
@@ -490,7 +490,7 @@
         "tokenizer_name": "test-sample-model",
         "version": "0.0.1"
       },
-      "config_hash": "fe786d55736d",
+      "config_hash": "eb23c66f0a9f",
       "context_words": [],
       "invalidate_owner": null,
       "supported_entities": [
