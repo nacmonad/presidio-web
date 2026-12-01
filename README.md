@@ -144,9 +144,9 @@ make regex-diff type-drift    # requires the Python oracle; see CONTRIBUTING.md
 quality in absolute terms — inheriting a faithful port means inheriting its false negatives too.
 Several gates are also narrower than their case counts suggest, and where that is true it is
 written down rather than glossed: the 329-case IBAN gate still passes at 327 with the mechanism it
-exists to test removed, and the 30 engine cases exercise no allow list, threshold or entity filter
-at all. Those paths are covered by hand-written tests instead, with expectations taken from running
-Presidio directly.
+exists to test removed, and the 156 engine cases still exercise no allow list at all (and only 2
+ad-hoc recognizer cases). Those paths are covered by hand-written tests instead, with expectations
+taken from running Presidio directly.
 
 ## What had to change to leave Python
 
@@ -197,9 +197,10 @@ Details, including the two things the corpus gets right that are easy to get wro
 Porting something carefully tends to surface things. Seven findings in Presidio, plus three in
 dependencies, are written up with reproductions in
 [docs/upstream-findings.md](docs/upstream-findings.md) — among them a regex missing a `[` that
-silently kills a US driver-licence branch, a `remove_duplicates` that returns tied results in
-nondeterministic order, and 201 of 541 declared context words that can never match under any
-tokenizer.
+silently kills a US driver-licence branch, an unreachable diplomatic-plate loop in
+`InVehicleRegistrationRecognizer`, and 201 of 559 declared context words that can never match under
+any tokenizer (a sixth, nondeterministic tie order in `remove_duplicates`, was fixed upstream in
+`2.2.366`).
 
 Each is reproduced faithfully in the port rather than quietly fixed, so the corpus stays honest.
 

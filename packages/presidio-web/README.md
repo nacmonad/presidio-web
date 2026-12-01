@@ -104,8 +104,8 @@ runs from the committed corpus with no Python installed, on every push.
 **What these numbers do not say.** Green gates measure agreement with Presidio, not detection
 quality in absolute terms — a faithful port inherits its false negatives too. Several gates are also
 narrower than their case counts suggest, and that is written down rather than glossed: the 329-case
-IBAN gate still passes at 327 with the mechanism it exists to test removed, and the 30 engine cases
-exercise no allow list, threshold or entity filter at all.
+IBAN gate still passes at 327 with the mechanism it exists to test removed, and the 156 engine cases
+still exercise no allow list at all.
 
 ## What had to change to leave Python
 
@@ -145,7 +145,7 @@ Two known refusals rather than silent wrong answers: phone-number leniency level
 
 ## More
 
-Method, per-stage corpus design, the divergence policy and nine defects reported upstream are in
+Method, per-stage corpus design, the divergence policy and ten findings recorded upstream are in
 the [repository](https://github.com/nacmonad/presidio-web) — start with
 [ABOUT](https://github.com/nacmonad/presidio-web/blob/main/ABOUT.md) or
 [CONTRIBUTING](https://github.com/nacmonad/presidio-web/blob/main/CONTRIBUTING.md).

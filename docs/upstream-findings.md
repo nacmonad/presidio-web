@@ -1,8 +1,10 @@
 # Upstream findings
 
-Issues discovered in Microsoft Presidio while building the port, at commit `760d6c8`.
+Issues discovered in Microsoft Presidio while building the port (originally at commit `760d6c8`,
+updated for release `2.2.366` / `211afc33`).
 Recorded here because each one constrains the port; §2 through §7 are also worth
-reporting upstream. A final section records findings in the libraries this port depends on.
+reporting upstream (§6 was fixed in `2.2.366`). A final section records findings in the libraries
+this port depends on.
 
 ---
 
@@ -85,7 +87,7 @@ JS flags. Behaviour is preserved; the fragility is not inherited.
 
 ---
 
-## 4. 201 of 541 declared context words can never match
+## 4. 201 of 559 declared context words can never match
 
 Context words are compared against `NlpArtifacts.keywords`, and keywords are built from
 lemmas — one entry per token, then split on `:`. A keyword is therefore always a single
@@ -97,14 +99,14 @@ if context_word in keyword:   # keyword is one token; context_word may not be
 ```
 
 So any context word containing a space or a hyphen can never be found, because no
-tokenizer emits it as one token. Measured across the 87 shipped recognizers that declare
-context (`make gen-context-words && make context-word-diff`):
+tokenizer emits it as one token. Measured across the shipped recognizers that declare
+context at `2.2.366` (`make gen-context-words && make context-word-diff`):
 
 | | |
 | --- | --- |
-| Distinct context words declared | 541 |
-| Matchable — spaCy produces a keyword containing them | 340 |
-| Inert — multi-token, unmatchable by any engine | 201 (37%) |
+| Distinct context words declared | 559 |
+| Matchable — spaCy produces a keyword containing them | 358 |
+| Inert — multi-token, unmatchable by any engine | 201 (36%) |
 
 Examples: `"social insurance number"` (`CaSinRecognizer`), `"australian business number"`
 (`AuAbnRecognizer`), `"kv-nummer"` (`DeBsnrRecognizer`, `DeLanrRecognizer`),
@@ -123,8 +125,8 @@ the same way, so multi-word entries there are equally inert.
 single keywords, or split declared context words on whitespace at registration.
 
 **Port decision:** reproduce the behaviour. It is recorded here because it changes how the
-port must be *evaluated* — 37% of context words failing is the upstream baseline, so a
-browser lemmatizer must be scored against the 340 matchable ones, not all 541.
+port must be *evaluated* — 36% of context words failing is the upstream baseline, so a
+browser lemmatizer must be scored against the 358 matchable ones, not all 559.
 
 ---
 

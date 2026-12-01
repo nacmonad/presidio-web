@@ -26,7 +26,7 @@ pnpm install
 make oracle          # installs Presidio from the pinned submodule and regenerates fixtures
 ```
 
-Expect `39 failed, 3166 passed, 18 errors` from the upstream suite. The failures are
+Expect `37 failed, 3391 passed, 56 skipped, 29 errors` from the upstream suite (at `2.2.366`). The failures are
 confined to Azure, langextract and `nlp_engine_provider` tests — components this port
 replaces rather than ports — and to spaCy models that are not installed.
 
